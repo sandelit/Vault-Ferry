@@ -1,0 +1,47 @@
+---
+type: soul
+status: drafted
+room: "[[Outer deck]]"
+chains:
+  - "[[Smoker - the gun]]"
+  - "[[Bleeding Heart]]"
+tags: [cast]
+---
+
+# The Smoker
+
+Soul. "The Heartbroken Smoker."
+
+## The truth
+
+Her partner was killed through corporate negligence: [[The Businessman]]'s company. She has a gun.
+
+## On the ship
+
+- At the railing on the [[Outer deck]].
+- Every loop at ~T+300 she walks into the [[Lounge]] and shoots the Businessman. The loop resets.
+- The gun is in her jacket.
+
+## Clues
+
+- Talking to her: her partner's death.
+- Talking to him: his role and company.
+- Connecting the two explains the shooting, which looks motiveless at first.
+
+## Chains
+
+- [[Smoker - the gun]]
+- [[Bleeding Heart]] (the plant's name fits her)
+
+## Traps of mercy
+
+- Throwing the gun overboard: mercy, or taking the one thing she crossed over to do? In a later loop she's at the railing with nothing to hold.
+
+## Ideas
+
+- When the Groomsman comes to the railing to throw up, she drapes her jacket over him. She's still capable of kindness, and the gun is in the pocket.
+- Without the gun, she finally talks about the night her partner died, and gives a date the player will see again.
+
+## Open
+
+- The old idea of "let it happen and watch what it does to her" only works if his death doesn't reset the loop.

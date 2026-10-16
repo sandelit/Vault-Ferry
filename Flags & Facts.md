@@ -1,0 +1,43 @@
+# Flags & Facts
+
+Every flag and fact in the game, in one list. Names here must match the code exactly. Back to [[GDD]].
+
+- **Fact:** something the player knows. Boolean. Shows up as a dialogue option only with the person it concerns.
+- **World:** a permanent change to the ship. Boolean.
+- **Counter:** an integer. Only `loop_count` for now.
+
+**Where / when** is where and when in the loop the player can get it. A fact that can only be learned after T+300 needs the shooting prevented first.
+
+Status: **in use** (from the old GDD), **proposed** (from later design, not wired up yet).
+
+## Counter
+
+| Name | Set by | Where / when | Read by | Status |
+| --- | --- | --- | --- | --- |
+| `loop_count` | `LoopManager`, each reset | — | The Elder's scarf; ideas: coin tin, lifeboats in the fog, the Elder's lines | in use |
+
+## World flags
+
+| Name | Set by | Where / when | Read by | Status |
+| --- | --- | --- | --- | --- |
+| `gun_overboard` | Throwing the gun overboard ([[Smoker - the gun]]) | Outer deck railing, holding the gun | The Smoker's schedule (no shooting), her dialogue | in use |
+| `lifeboat_launched_empty` | Launching the lifeboat with nobody in it | Outer deck, the davit, before Henrik reaches it at ~T+380 | [[Captain Henrik]] (no escape at T+400) | in use, see Open |
+
+## Facts
+
+| Name | Set by | Where / when | Read by | Status |
+| --- | --- | --- | --- | --- |
+| `plant_name_seen` | Examining the plant ([[Bleeding Heart]]) | Lounge, the kiosk counter, any time | Smoker, Kiosk Worker dialogue | in use |
+| `smoker_opened_up` | Talking to the Smoker | Outer deck, before she leaves at ~T+300 | Smoker ↔ Businessman connection | in use |
+| `businessman_name` | Talking to the Businessman | Lounge, before ~T+300 and outside his toilet break (T+240–280) | Smoker ↔ Businessman connection | in use |
+| `henrik_takes_lifeboat_witnessed` | Watching Henrik leave at ~T+380 | Outer deck, ~T+380. Only once the shooting is prevented | Henrik dialogue | in use |
+| `smoker_partner_company` | Connecting her story to his company | Anywhere, once both halves are known | Smoker and Businessman dialogue | proposed |
+| `sobriety_chip_seen` | Picking up or examining the chip | Wherever the Groomsman drops it, after he's woken | Groomsman dialogue | proposed |
+| `deckhand_panel_seen` | Watching from hiding on the car deck ([[Deckhand's panel]]) | Car deck, hidden behind the boxes, T+? | Deckhand dialogue | proposed |
+| `panel_opened` | Opening the panel | Car deck, with the screwdriver, T+? | Deckhand and Elder dialogue | proposed |
+| `henrik_logbook_read` | Reading his logbook on the [[Bridge]] | Bridge, T+? | Henrik dialogue, the left-behind reveal | proposed |
+
+## Open
+
+- `lifeboat_launched_empty`: launching the lifeboat empty is allowed, but if it turns out to be a loop solution only (the lifeboat is back next loop), this stops being a world flag. See [[Captain Henrik]].
+- Do resolved souls need a flag each (for example `groomsman_resolved`)? Probably, since resolution swaps dialogue and the final-minute reaction.

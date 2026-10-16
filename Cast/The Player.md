@@ -1,0 +1,35 @@
+---
+type: player
+status: drafted
+room: "[[Lounge]]"
+chains: []
+tags: [cast]
+---
+
+# The Player
+
+## The truth
+
+Dead, and doesn't know it. Who they were and how they died is open.
+
+## On the ship
+
+- Wakes in the [[Lounge]] at T+0 with no idea where they are.
+- Keeps their knowledge between loops. No one else does.
+- Every jump overboard is a drowning they keep running from.
+
+## Leaning (not locked): left behind
+
+- A passenger on [[Captain Henrik]]'s real ship, left behind when he took the lifeboat. Waiting on that deck ever since.
+- **Clues:** the lost-and-found tickets in their name are for a different ship on a different date; every entry in Henrik's logbook has that date; Henrik avoids them all game; his vignette shows someone waving in the water.
+- **The lifeboat rereads.** The player's own lifeboat run, rowing back to the ship at T+0, is what Henrik should have done.
+
+## Echoes of yourself
+
+- **The figure on the roof.** The first time the player leaves the lounge, they see themselves on the [[Lounge roof]], from the loop before the game began.
+- **The lifeboat at the reset.** When the player jumps, a lifeboat sits at the edge of the screen just as the loop resets. Take it and you row back to the ship at T+0, just in time to see someone jump.
+
+## Open
+
+- Who were they, and how did they die?
+- Is their death linked to one soul, or to several?

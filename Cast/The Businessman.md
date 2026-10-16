@@ -1,0 +1,43 @@
+---
+type: soul
+status: drafted
+room: "[[Lounge]]"
+chains:
+  - "[[Smoker - the gun]]"
+  - "[[Groomsman - the toilet]]"
+tags: [cast]
+---
+
+# The Businessman
+
+Soul.
+
+## The truth
+
+Regional director. Died of a heart attack in the middle of writing an email. His company's negligence killed [[The Smoker]]'s partner.
+
+## On the ship
+
+- Paces the [[Lounge]] and the kiosk.
+- Toilet break T+240–280, then back to pacing.
+- Shot by the Smoker at ~T+300, every loop.
+
+## Clues
+
+- His name and his company (from talking to him).
+- The company newsletter, with [[The Elder]] in the background.
+
+## Chains
+
+- [[Smoker - the gun]]
+- [[Groomsman - the toilet]] (him being in the toilet reroutes the Groomsman)
+
+## Traps of mercy
+
+- Saving him was never obviously good. His company killed her partner.
+
+## Ideas
+
+- He can't be told he's dead. Over several loops the player arranges what he sees until he reaches it himself.
+- Resolved: he stops checking his phone, and sits calmly during the sinking instead of clutching his chest.
+- [[The Joyrider]] stole his company's car.

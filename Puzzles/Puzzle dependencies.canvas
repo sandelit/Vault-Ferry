@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {"id": "f1", "type": "text", "x": 0, "y": 0, "width": 280, "height": 90, "text": "**Fact:** the Smoker's partner died through corporate negligence\n`smoker_opened_up`"},
+    {"id": "f2", "type": "text", "x": 0, "y": 140, "width": 280, "height": 90, "text": "**Fact:** the Businessman's name and company\n`businessman_name`"},
+    {"id": "c1", "type": "text", "x": 420, "y": 70, "width": 280, "height": 90, "text": "**Connection:** his company killed her partner\n`smoker_partner_company`"},
+    {"id": "n1", "type": "text", "x": 0, "y": 360, "width": 280, "height": 90, "text": "**Action:** sound the horn on the [[Bridge]] in the window"},
+    {"id": "g1", "type": "text", "x": 420, "y": 360, "width": 280, "height": 70, "text": "Groomsman wakes"},
+    {"id": "t1", "type": "text", "x": 0, "y": 520, "width": 280, "height": 90, "text": "**Action:** get the Businessman into the toilet"},
+    {"id": "t2", "type": "text", "x": 0, "y": 660, "width": 280, "height": 90, "text": "**Action:** hide in the toilet yourself"},
+    {"id": "t3", "type": "text", "x": 420, "y": 590, "width": 280, "height": 70, "text": "Toilet occupied"},
+    {"id": "g2", "type": "text", "x": 840, "y": 470, "width": 280, "height": 70, "text": "Groomsman goes to the railing"},
+    {"id": "b1", "type": "text", "x": 840, "y": 720, "width": 280, "height": 90, "text": "Businessman out of reach at ~T+300\n*(timing to verify)*", "color": "3"},
+    {"id": "s1", "type": "text", "x": 1260, "y": 470, "width": 280, "height": 90, "text": "Smoker drapes her jacket over him\n*(proposed)*", "color": "3"},
+    {"id": "gun", "type": "text", "x": 1680, "y": 470, "width": 240, "height": 70, "text": "**Take the gun**"},
+    {"id": "safe", "type": "text", "x": 2080, "y": 620, "width": 280, "height": 70, "text": "No shooting this loop"},
+    {"id": "ovr", "type": "text", "x": 2080, "y": 360, "width": 280, "height": 90, "text": "**Permanent:** throw the gun overboard\n`gun_overboard`", "color": "4"}
+  ],
+  "edges": [
+    {"id": "e1", "fromNode": "f1", "fromSide": "right", "toNode": "c1", "toSide": "left"},
+    {"id": "e2", "fromNode": "f2", "fromSide": "right", "toNode": "c1", "toSide": "left"},
+    {"id": "e3", "fromNode": "n1", "fromSide": "right", "toNode": "g1", "toSide": "left"},
+    {"id": "e4", "fromNode": "g1", "fromSide": "right", "toNode": "g2", "toSide": "left"},
+    {"id": "e5", "fromNode": "t1", "fromSide": "right", "toNode": "t3", "toSide": "left", "label": "route A"},
+    {"id": "e6", "fromNode": "t2", "fromSide": "right", "toNode": "t3", "toSide": "left", "label": "route B"},
+    {"id": "e7", "fromNode": "t3", "fromSide": "right", "toNode": "g2", "toSide": "left"},
+    {"id": "e8", "fromNode": "t1", "fromSide": "bottom", "toNode": "b1", "toSide": "left"},
+    {"id": "e9", "fromNode": "b1", "fromSide": "right", "toNode": "safe", "toSide": "bottom"},
+    {"id": "e10", "fromNode": "g2", "fromSide": "right", "toNode": "s1", "toSide": "left"},
+    {"id": "e11", "fromNode": "s1", "fromSide": "right", "toNode": "gun", "toSide": "left"},
+    {"id": "e12", "fromNode": "gun", "fromSide": "right", "toNode": "safe", "toSide": "left"},
+    {"id": "e13", "fromNode": "gun", "fromSide": "right", "toNode": "ovr", "toSide": "left"},
+    {"id": "e14", "fromNode": "c1", "fromSide": "right", "toNode": "ovr", "toSide": "top", "label": "explains the shooting"}
+  ]
+}

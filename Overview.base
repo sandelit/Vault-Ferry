@@ -1,0 +1,41 @@
+filters:
+  and:
+    - '!file.inFolder("_Templates")'
+views:
+  - type: table
+    name: Chains
+    filters:
+      and:
+        - 'type == "chain"'
+    order:
+      - file.name
+      - status
+      - cast
+      - rooms
+      - flags
+    sort:
+      - property: status
+        direction: ASC
+  - type: table
+    name: Cast
+    filters:
+      and:
+        - file.hasTag("cast")
+    order:
+      - file.name
+      - type
+      - status
+      - room
+      - chains
+    sort:
+      - property: room
+        direction: ASC
+  - type: table
+    name: Rooms
+    filters:
+      and:
+        - 'type == "room"'
+    order:
+      - file.name
+      - status
+      - visibility
