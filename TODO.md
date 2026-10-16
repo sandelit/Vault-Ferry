@@ -51,9 +51,12 @@ Design: [[Room visibility]].
 
 **Rooms**
 
-- [ ] Check that glTF extras come through as node metadata on 4.7, before building anything on them.
-- [ ] The Blender script groups the ship per room (lounge, lounge roof, bridge, outer deck, car deck, toilet). Each room has a volume and a `mode` (isolated, open, gradient). The car deck gets `fade_start` and `fade_end` markers; the bridge roof is its own object.
-- [ ] Room volumes, spawn points and lights go in the Blender model as named empties, and the rooms are built from them on import. Then moving a room in Blender never means editing Godot code. The removed ship test's hard-coded numbers are a starting point (see [[Tech notes#Removed test beds]]).
+- [x] Check that glTF extras come through as node metadata on 4.7, before building anything on them. They do, under the `extras` meta key.
+- [x] The Blender script groups the ship per room (lounge, lounge roof, bridge, outer deck, car deck, toilet). Each room has a volume and a `mode` (isolated, open, gradient). The car deck gets `fade_start` and `fade_end` markers; the bridge roof is its own object.
+- [x] Room volumes and lights go in the Blender model as named empties, so moving a room in Blender never means editing Godot code. Spawn points are placed in Godot instead.
+- [ ] Build the rooms from those markers on import.
+- [x] `Ferry.glb` is a "dumb" shell: everything bolted down, tables and fixed seating included. Loose things (chairs, the Elder's armchair, the Deckhand's panel) are Godot scenes; the Blender versions stay in the .blend (`Ferry_Dressing`) but aren't exported.
+- [x] Lounge layout from the user's concept: kiosk with a back room behind the front wall, long fixed bench under the right windows, booths round the back and by the left door, round tables with loose chairs in the middle, one door (left) to the outer deck.
 - [ ] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient driven by the player's position.
 - [ ] Debug key: show every room.
 - [ ] `room_visibility` instance uniform in the prop, wall and emissive shaders, fading to black. Rooms at 0 are switched off.
