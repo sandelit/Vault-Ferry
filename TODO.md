@@ -11,7 +11,7 @@ The ship test (`ferry_test.tscn`) and the baked lightmap variant are gone. The m
 - [x] Retire the ship test, `main_baked`, the lightmap files and the code that only served them. Their findings are in [[Tech notes#Removed test beds]].
 - [ ] Decide what else survives from the art test. Proposal: keep the shaders, the palette and materials (`props.gd`), the stand-ins (`stand_ins.gd`), the loop clock, flicker, the camera rig and the player. `room.gd` is rewritten for [[Room visibility]]. Retire the generated lounge, the wall cutaway script and the art-test debug keys.
 - [ ] Before deleting the rest, write the art test's findings into [[Tech notes]]: volumetric fog in ortho, prop-cost numbers, tuned values.
-- [x] Build a greybox ship scene from `models/Ferry.glb` and make it the main scene: rooms and lights from the markers, loose props as scenes, spawn points, click-to-move.
+- [x] Build a greybox ship scene from `ship/Ferry.glb` and make it the main scene: rooms and lights from the markers, loose props as scenes, spawn points, click-to-move.
 - [ ] Give the ship scene the art test's look.
 - [ ] Move the look (environment, clock curves, grade) out of `main.tscn` into its own scene or resource, so the ship scene uses it instead of a copy.
 - [ ] Remove the rest of the dead code and files, and keep `CLAUDE.md` in step.
