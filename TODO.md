@@ -6,12 +6,13 @@ The road to the [[GDD#Vertical slice|vertical slice]]: one full loop on the real
 
 _As the developer, I want one ship scene that everything builds on, so I'm not keeping two worlds in sync._
 
-The ship test (`ferry_test.tscn`) and the baked lightmap variant are gone. What's left is the lounge art test (`main.tscn` and `level_builder.gd`), and the ship (`models/Ferry.glb`) isn't in any scene yet.
+The ship test (`ferry_test.tscn`) and the baked lightmap variant are gone. The main scene is the greybox ship (`ship/ship.tscn`, plain materials, no shaders). The lounge art test is parked in `art_test/` and still runs on its own.
 
 - [x] Retire the ship test, `main_baked`, the lightmap files and the code that only served them. Their findings are in [[Tech notes#Removed test beds]].
 - [ ] Decide what else survives from the art test. Proposal: keep the shaders, the palette and materials (`props.gd`), the stand-ins (`stand_ins.gd`), the loop clock, flicker, the camera rig and the player. `room.gd` is rewritten for [[Room visibility]]. Retire the generated lounge, the wall cutaway script and the art-test debug keys.
 - [ ] Before deleting the rest, write the art test's findings into [[Tech notes]]: volumetric fog in ortho, prop-cost numbers, tuned values.
-- [ ] Build the ship scene from `models/Ferry.glb` in the art test's look, and make it the main scene, named for the game rather than a test.
+- [x] Build a greybox ship scene from `models/Ferry.glb` and make it the main scene: rooms and lights from the markers, loose props as scenes, spawn points, click-to-move.
+- [ ] Give the ship scene the art test's look.
 - [ ] Move the look (environment, clock curves, grade) out of `main.tscn` into its own scene or resource, so the ship scene uses it instead of a copy.
 - [ ] Remove the rest of the dead code and files, and keep `CLAUDE.md` in step.
 
@@ -54,7 +55,7 @@ Design: [[Room visibility]].
 - [x] Check that glTF extras come through as node metadata on 4.7, before building anything on them. They do, under the `extras` meta key.
 - [x] The Blender script groups the ship per room (lounge, lounge roof, bridge, outer deck, car deck, toilet). Each room has a volume and a `mode` (isolated, open, gradient). The car deck gets `fade_start` and `fade_end` markers; the bridge roof is its own object.
 - [x] Room volumes and lights go in the Blender model as named empties, so moving a room in Blender never means editing Godot code. Spawn points are placed in Godot instead.
-- [ ] Build the rooms from those markers on import.
+- [x] Build the rooms from those markers on import (`ship/ferry_import.gd`).
 - [x] `Ferry.glb` is a "dumb" shell: everything bolted down, tables and fixed seating included. Loose things (chairs, the Elder's armchair, the Deckhand's panel) are Godot scenes; the Blender versions stay in the .blend (`Ferry_Dressing`) but aren't exported.
 - [x] Lounge layout from the user's concept: kiosk with a back room behind the front wall, long fixed bench under the right windows, booths round the back and by the left door, round tables with loose chairs in the middle, one door (left) to the outer deck.
 - [ ] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient driven by the player's position.
