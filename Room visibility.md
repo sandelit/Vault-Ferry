@@ -19,7 +19,7 @@ What the camera shows depends on the room the player is in.
 
 - **Isolated:** the current room at full visibility, everything else at 0.
 - **Open:** everything at full visibility, minus the room's hide list. The bridge's hide list is the bridge roof.
-- **Gradient:** the car deck. Two markers along the ship's long axis, `fade_start` and `fade_end`. The rest of the ship fades from 1 to 0 as the player moves from one to the other (smoothstep on the player's position projected onto the axis).
+- **Gradient:** the car deck. Two markers along the ship's long axis, `fade_start` and `fade_end`. The rest of the ship fades from 1 to 0 as the player moves from one to the other (smoothstep on the player's position projected onto the axis). It only counts down on the car deck floor: on the stairs down from the outer deck the whole ship stays visible.
 
 **The lead on the car deck.** From the open rear, the decks above hide the enclosed floor, so the player can't click it. The fade has to be done before the player needs to click into the enclosed part, so `fade_end` sits at or slightly aft of where the enclosure starts. Tune by playing.
 
@@ -36,7 +36,7 @@ That one value drives everything:
 
 | What     | How                                                                                                                                                                                                                                          |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Geometry | `instance uniform float room_visibility` in `prop_flat`, `wall_cutaway` and an emissive shader for bulbs and tubes. Albedo and emission fade toward black into the void. At 0, the room's root is set invisible, which also cuts draw calls. |
+| Geometry | Albedo, specular and emission fade toward black into the void. On the greybox each room gets its own copies of its materials, darkened by the value; with the art test's shaders it becomes `instance uniform float room_visibility`. At 0, the room's root is set invisible, which also cuts draw calls. |
 | Lights   | Energy × visibility, multiplied on top of the loop clock. Base energies stored at startup. Replaces `room.gd`'s 15% dimming.                                                                                                                 |
 | NPCs     | Each NPC belongs to the room it's standing in and takes that room's visibility.                                                                                                                                                              |
 | Exterior | Sea plane and deck `FogVolume` fade with the exterior value.                                                                                                                                                                                 |

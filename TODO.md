@@ -45,14 +45,16 @@ Design: [[Room visibility]].
 - [x] Lounge layout from the user's concept: kiosk with a back room behind the front wall, long fixed bench under the right windows, booths round the back and by the left door, round tables with loose chairs in the middle, one door (left) to the outer deck.
 - [x] `doorway` markers in the Blender script, on every door out of an isolated room.
 - [x] Room walls split one object per wall, each facing out of its room, ready for the camera-facing cut. The lounge's round end steps its volume round the curve, so the deck outside never counts as the lounge.
-- [ ] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient and the doorway fades driven by the player's position. No timed fades.
-- [ ] Debug key: show every room.
-- [ ] Rooms fade to black by their visibility. Rooms at 0 are switched off.
+- [x] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient and the doorway fades driven by the player's position. No timed fades.
+- [x] Debug key: show every room (F3).
+- [x] Rooms fade to black by their visibility. Rooms at 0 are switched off.
 - [ ] Lights and NPCs follow their room's visibility.
-- [ ] The click raycast ignores rooms below 0.5 visibility.
+- [x] The click raycast ignores rooms below 0.5 visibility.
 - [ ] Doors out of isolated rooms are click-to-exit interactions.
+- [ ] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
+- [ ] Clicking the void outside rooms should path to the point closest in the current room
 - [ ] The current room opens (roof hidden, camera-facing walls cut); other visible rooms render closed.
-- [ ] Tune the car deck markers so the enclosed floor is visible before you need to click it.
+- [ ] Tune the car deck markers so the enclosed floor is visible before you need to click it. `fade_start` sits behind the foot of the stairs down from the outer deck, so arriving down them dims the ship to about 0.85.
 
 **Later in the story**
 
