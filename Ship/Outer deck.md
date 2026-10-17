@@ -18,7 +18,7 @@ The smoking deck. Open air, wind, a view of the hull and the sea.
 
 ## Objects and hooks
 
-- **The railing.** Gaze to fast-forward; jump to reset.
+- **The railing.** Gaze to fast-forward; jump to reset. You can jump at two spots, one on each side beside the [[Lounge]].
 - The Groomsman's alternate route. See [[Groomsman - the toilet]].
 - The lifeboat davit (not on the model yet; it needs to be clearly visible from the camera). See [[Captain Henrik]].
 

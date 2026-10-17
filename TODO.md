@@ -30,9 +30,10 @@ Design: [[Room visibility]].
 
 **Walking**
 
-- [ ] Simple collision for the decks, separate from the visual mesh.
+- [x] Simple collision for the decks, separate from the visual mesh: per room a walk body (floors, stair slopes; the only thing clicks land on) and a block body (walls, railings, furniture).
 - [ ] Bake navigation from that collision. The player walks around obstacles and up stairs instead of in a straight line.
-- [ ] Railings block walking, except at marked spots where you can jump.
+- [x] Railings block walking. `jump` markers mark the spots where you can jump: one on each side of the outer deck, beside the lounge.
+- [ ] Click a `jump` spot to jump overboard: a death, which resets the loop.
 
 **Rooms**
 
@@ -42,7 +43,8 @@ Design: [[Room visibility]].
 - [x] Build the rooms from those markers on import (`ship/ferry_import.gd`).
 - [x] `Ferry.glb` is a "dumb" shell: everything bolted down, tables and fixed seating included. Loose things (chairs, the Elder's armchair, the Deckhand's panel) are Godot scenes; the Blender versions stay in the .blend (`Ferry_Dressing`) but aren't exported.
 - [x] Lounge layout from the user's concept: kiosk with a back room behind the front wall, long fixed bench under the right windows, booths round the back and by the left door, round tables with loose chairs in the middle, one door (left) to the outer deck.
-- [ ] `doorway` markers in the Blender script, on every door out of an isolated room.
+- [x] `doorway` markers in the Blender script, on every door out of an isolated room.
+- [x] Room walls split one object per wall, each facing out of its room, ready for the camera-facing cut. The lounge's round end steps its volume round the curve, so the deck outside never counts as the lounge.
 - [ ] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient and the doorway fades driven by the player's position. No timed fades.
 - [ ] Debug key: show every room.
 - [ ] Rooms fade to black by their visibility. Rooms at 0 are switched off.

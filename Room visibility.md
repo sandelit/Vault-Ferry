@@ -56,10 +56,12 @@ That one value drives everything:
 
 Per room, in its own collection (the per-room split is already planned in [[Tech notes]]):
 
-- Visual meshes, simplified collision, and a box empty for the room volume.
+- Visual meshes, and simplified collision in two parts: walk (floors and stair slopes, the only thing clicks land on) and block (walls, railings, furniture).
+- The room volume as box empties. A curved wall gets boxes stepping round it, inside it for the room and outside it for the room beyond, so standing outside a wall never counts as being inside.
+- Walls: one object per wall, facing out of the room, so the camera-facing ones can be cut.
 - Custom properties: `mode` (`isolated`, `open`, `gradient`).
 - Car deck: `fade_start` and `fade_end` empties.
-- Doors out of isolated rooms: a `doorway` empty on the threshold. Its facing gives the direction through the door.
+- Doors out of isolated rooms: a `doorway` empty on the threshold, with the room on the other side (`to`) and the door's size. It faces out of its room.
 - Bridge roof: its own object, named so the bridge can list it as hidden.
 
 
