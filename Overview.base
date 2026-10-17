@@ -6,7 +6,7 @@ views:
     name: Chains
     filters:
       and:
-        - 'type == "chain"'
+        - type == "chain"
     order:
       - file.name
       - status
@@ -34,7 +34,7 @@ views:
     name: Rooms
     filters:
       and:
-        - 'type == "room"'
+        - type == "room"
     order:
       - file.name
       - status

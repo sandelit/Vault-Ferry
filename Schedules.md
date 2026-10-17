@@ -15,7 +15,7 @@ Nothing after ~T+300 happens in the baseline, because the shooting resets the lo
 | [[The Kiosk Worker]] | Lounge, behind the counter | counter | counter | counter | counter | ? |
 | [[The Joyrider]] | Car deck, in his car, music blasting | car | car | car | car | ? |
 | [[The Motorhome Couple]] | Car deck, inside the motorhome, never seen | motorhome | motorhome | motorhome | motorhome | ? |
-| [[The Hiker]] | ? | ? | ? | ? | ? | ? (idea: loses her footing on the tilting deck) |
+| [[The Hiker]] | ? | ? | ? | ? | ? | ? (idea: loses his footing on the tilting deck) |
 
 ## Triggered, not timed
 

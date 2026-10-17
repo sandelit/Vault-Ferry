@@ -22,7 +22,7 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 
 ## End of the loop
 
-- **Maybe: Each soul relives their death in the sinking.** The Businessman clutches his chest, the Hiker loses her footing, the Groomsman is too drunk to notice, Henrik takes the lifeboat. A player who watches each soul at the end slowly realises how each one died.
+- **Maybe: Each soul relives their death in the sinking.** The Businessman clutches his chest, the Hiker loses his footing, the Groomsman is too drunk to notice, Henrik takes the lifeboat. A player who watches each soul at the end slowly realises how each one died.
 - **Maybe: Watching the reset from the railing.** The shore lights come up, and they're the harbour you left.
 
 ## They thought of that
@@ -58,6 +58,10 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 - **Maybe: Each soul's one true thing.** Something a soul needs to hear or hold before they can let go. Often another soul, or an object tied to one, so finding connections and finding these become the same work.
 - **Parked: The Joyrider and your own death.** Same crash, both sides. Conflicts with the player being Henrik's passenger.
 - **Parked: Henrik's last crossing before retirement.** Superseded by the Sisyphus version.
+
+## The ship's look
+
+- **Maybe: Real views through the windows of isolated rooms.** From the lounge, the far windows show the actual deck, sea and souls walking past, while the rest stays void. Done with the stencil buffer: the glass marks its pixels and the outside renders only there. Worth it if a puzzle needs it (watching someone on deck from inside). Builds on the per-room visibility value in [[Room visibility]]; until then the glass just glows.
 
 ## Questions to plant
 

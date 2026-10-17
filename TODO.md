@@ -41,7 +41,8 @@ Design: [[Room visibility]].
 - [x] Build the rooms from those markers on import (`ship/ferry_import.gd`).
 - [x] `Ferry.glb` is a "dumb" shell: everything bolted down, tables and fixed seating included. Loose things (chairs, the Elder's armchair, the Deckhand's panel) are Godot scenes; the Blender versions stay in the .blend (`Ferry_Dressing`) but aren't exported.
 - [x] Lounge layout from the user's concept: kiosk with a back room behind the front wall, long fixed bench under the right windows, booths round the back and by the left door, round tables with loose chairs in the middle, one door (left) to the outer deck.
-- [ ] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient driven by the player's position.
+- [ ] `doorway` markers in the Blender script, on every door out of an isolated room.
+- [ ] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient and the doorway fades driven by the player's position. No timed fades.
 - [ ] Debug key: show every room.
 - [ ] Rooms fade to black by their visibility. Rooms at 0 are switched off.
 - [ ] Lights and NPCs follow their room's visibility.
@@ -54,7 +55,7 @@ Design: [[Room visibility]].
 
 - [ ] Put the lifeboat on the model, clearly visible from the camera.
 
-**Done when** you can walk from the lounge to the bridge and down to the car deck by clicking, without getting stuck; the lounge and toilet show only themselves; and walking forward on the car deck fades the ship out while the floor ahead stays clickable.
+**Done when** you can walk from the lounge to the bridge and down to the car deck by clicking, without getting stuck; the lounge and toilet show only themselves; stepping in and out of the lounge door fades smoothly both ways; and walking forward on the car deck fades the ship out while the floor ahead stays clickable.
 
 ## 4. Souls on a schedule
 
@@ -110,6 +111,6 @@ _As the player, what I learned last loop lets me change this one._
 Not needed for the slice:
 
 - The [[Deckhand's panel]] chain, the [[Bleeding Heart]] chain, the ending.
-- The art test's look, shelved in `art_test/`: the shaders and grunge, the palette materials, the fog, the grade and the look driven by the loop clock. Bring it to the ship once the rooms stop moving.
+- The art test's look, shelved in `art_test/`: the shaders and grunge, the palette materials, the fog, the grade and the look driven by the loop clock. Bring it to the ship once the rooms stop moving. That includes the window glass glowing with the clock's fog colour, so isolated rooms' windows don't read as flat black.
 - The painterly shading test and baked lighting: revisit once the rooms stop moving. The baked variant is removed; its findings are in [[Tech notes#Removed test beds]].
 - The toilet's own camera.
