@@ -2,22 +2,6 @@
 
 The road to the [[GDD#Vertical slice|vertical slice]]: one full loop on the real ship, with the Groomsman and Smoker chains playable. Architecture is in [[Tech notes]]. Work top to bottom; each story ends with something you can play. Stories and tasks are ordered by priority and effort: cheap, high-value work comes first, as far as dependencies allow.
 
-## 1. One game, not two test beds
-
-_As the developer, I want one ship scene that everything builds on, so I'm not keeping two worlds in sync._
-
-The ship test (`ferry_test.tscn`) and the baked lightmap variant are gone. The main scene is the greybox ship (`ship/ship.tscn`, plain materials, no shaders). The lounge art test is parked in `art_test/` and still runs on its own.
-
-- [x] Retire the ship test, `main_baked`, the lightmap files and the code that only served them. Their findings are in [[Tech notes#Removed test beds]].
-- [ ] Decide what else survives from the art test. Proposal: keep the shaders, the palette and materials (`props.gd`), the stand-ins (`stand_ins.gd`), the loop clock, flicker, the camera rig and the player. `room.gd` is rewritten for [[Room visibility]]. Retire the generated lounge, the wall cutaway script and the art-test debug keys.
-- [ ] Before deleting the rest, write the art test's findings into [[Tech notes]]: volumetric fog in ortho, prop-cost numbers, tuned values.
-- [x] Build a greybox ship scene from `ship/Ferry.glb` and make it the main scene: rooms and lights from the markers, loose props as scenes, spawn points, click-to-move.
-- [ ] Give the ship scene the art test's look.
-- [ ] Move the look (environment, clock curves, grade) out of `main.tscn` into its own scene or resource, so the ship scene uses it instead of a copy.
-- [ ] Remove the rest of the dead code and files, and keep `CLAUDE.md` in step.
-
-**Done when** the project has one main scene, the headless check is clean, and the ship looks the way the ship test did (`ae1c31e`).
-
 ## 2. The loop
 
 _As the player, the crossing restarts when someone dies, and what I learned stays with me._
@@ -28,7 +12,6 @@ _As the player, the crossing restarts when someone dies, and what I learned stay
 - [ ] Debug overlay with the current second, `loop_count` and the active flags.
 - [ ] A ×10 speed key (the same mechanism as gazing at the railing later).
 - [ ] Debug: toggle any flag or fact by hand.
-- [ ] The loop clock reads time from `LoopManager` instead of owning it.
 - [ ] End-of-loop beats: a freeze for a death, a placeholder sinking at T+400. The cut to waking is a few seconds at most.
 
 **Done when** waiting 400 s (40 s at ×10) or triggering a test death resets the ship, and a flag toggled before the reset is still set afterwards.
@@ -60,8 +43,8 @@ Design: [[Room visibility]].
 - [x] Lounge layout from the user's concept: kiosk with a back room behind the front wall, long fixed bench under the right windows, booths round the back and by the left door, round tables with loose chairs in the middle, one door (left) to the outer deck.
 - [ ] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient driven by the player's position.
 - [ ] Debug key: show every room.
-- [ ] `room_visibility` instance uniform in the prop, wall and emissive shaders, fading to black. Rooms at 0 are switched off.
-- [ ] Lights, NPCs, the sea and the deck fog follow their room's visibility. This replaces the old 15% dimming.
+- [ ] Rooms fade to black by their visibility. Rooms at 0 are switched off.
+- [ ] Lights and NPCs follow their room's visibility.
 - [ ] The click raycast ignores rooms below 0.5 visibility.
 - [ ] Doors out of isolated rooms are click-to-exit interactions.
 - [ ] The current room opens (roof hidden, camera-facing walls cut); other visible rooms render closed.
@@ -127,5 +110,6 @@ _As the player, what I learned last loop lets me change this one._
 Not needed for the slice:
 
 - The [[Deckhand's panel]] chain, the [[Bleeding Heart]] chain, the ending.
+- The art test's look, shelved in `art_test/`: the shaders and grunge, the palette materials, the fog, the grade and the look driven by the loop clock. Bring it to the ship once the rooms stop moving.
 - The painterly shading test and baked lighting: revisit once the rooms stop moving. The baked variant is removed; its findings are in [[Tech notes#Removed test beds]].
 - The toilet's own camera.

@@ -1,5 +1,7 @@
 # Art Test Plan — Ferry Lounge Cutaway (Godot 4.7)
 
+The art test is built and parked in `ferry/art_test/`, beside the greybox ship that is now the main scene. Its root scene is `art_test.tscn` (called `main.tscn` below), and the paths below are inside that folder.
+
 ## Goal
 
 Build a small, self-contained look-dev test:

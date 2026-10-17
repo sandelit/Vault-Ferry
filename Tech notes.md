@@ -29,12 +29,50 @@ Back to [[GDD]].
 
 ## Importing the ship
 
-- **Split the model per room** in Blender before export (lounge interior, lounge roof, bridge roof, and so on), so each room can hide or fade its own roof when the player is inside. The lounge is the tricky one: its roof is also a walkable room.
+- **The model is a shell split per room.** `ship/Ferry.glb` holds only what's bolted down, grouped under one node per room (car deck, outer deck, lounge, toilet, lounge roof, bridge), so each room can hide or fade on its own. The lounge is the tricky one: its roof is also a walkable room. Loose things are Godot scenes placed in their room.
+- **Rooms and lights come from markers in Blender.** The import script (`ship/ferry_import.gd`) turns them into room areas and lights, so moving a room in Blender never means editing Godot. Spawn points are placed in Godot. Details are in `../CLAUDE.md`.
 - **Simplified collision** for the decks, not the visual mesh. Bake navigation from that.
 - **Railings are walls for navigation.** Mark the spots where jumping is allowed separately.
 - **One ship root node**, so the list in the final minute is just rotating it a few degrees while the camera stays level.
 - The lifeboat isn't on the model yet and needs to be clearly visible from the camera angle.
 - Check the [[Lounge roof]] sightline with the real camera before relying on the roof-figure idea.
+
+## Art test findings
+
+The lounge art test is parked in `ferry/art_test/` (plan: `ART_TEST_PLAN.md`). This is what it settled, so the values survive if it is ever deleted.
+
+**Volumetric fog works in ortho.**
+
+- The lantern carves a warm halo and the water gets a cold haze. It looks the same as in the FOV 12° perspective mode, so the ortho camera stays.
+- Keep the global `volumetric_fog_density` at 0. With the camera 40 m back, global fog fills that whole 40 m and greys the frame. The ship-wide fog is a box `FogVolume` around the ship instead (`AmbientFog`, density 0.010 → 0.055 over the loop), plus the deck `FogVolume` with its noise shader.
+- `volumetric_fog_length` is 80, so the fog reaches past the ship from 40 m back.
+- Thin fog barely shows light, so lights that should glow in it get a high `light_volumetric_fog_energy` (the lantern has 6.0 at a light energy of 1.6).
+- Cost: about 0.1 ms GPU and 0.2 ms CPU.
+
+**Prop cost.** Measured at 1920×1080 on an RX 6900 XT with everything on, from the default camera:
+
+| | Art test (lounge, toilet, deck strip) | Greybox ship (all of it) |
+|---|---|---|
+| Mesh instances | 732: lounge 500, toilet 62, deck 109, 52 shadow proxies, the sea | 72 |
+| Lights (with shadows) | 18 (10) | 41 (33) |
+| Objects in frame | 2,313 | 174 |
+| Draw calls | 2,005 | 77 |
+| Primitives | 119k | 60k |
+| Render time GPU / CPU | 2.1 / 1.7 ms | 1.1 / 0.1 ms |
+
+- The cost of this style is draw calls, not triangles. Each prop is a stack of primitive meshes, so three small rooms cost 26 times the draw calls of the whole greybox ship. When the art comes to the ship, a prop should be one merged mesh (from Blender, or a `MultiMesh` for repeats), not one node per primitive.
+- SSAO and SSIL cost nothing measurable. SDFGI adds 0.4 ms GPU on the art test and 1.1 ms on the ship. Perspective costs the same as ortho.
+
+**Tuned values.** Where the test ended up. The plan has the starting values.
+
+- **Environment:** AgX, exposure 1.3. Ambient colour `161E22` at energy 3.0 (the plan had 0.1). SSAO radius 0.8, intensity 2.5. SSIL radius 3.0, intensity 0.8. Glow levels 2/3/4 at 0.4/1.0/0.6, intensity 0.8, bloom 0.02, soft light. Saturation 0.85, contrast 1.05. A cold directional key `8FA6BF` at 0.03 stops full black.
+- **Lights:** fills 1.5 with range 12 and attenuation 0.35 (Godot's default attenuation of 1.0 is roughly inverse square, so the plan's 0.2–0.3 at that falloff didn't reach). Lounge fill `5F7E96`, deck fill `4E6A82`, the deck one low over the water. Sconces 1.6, range 3.0, attenuation 1.6. Lantern 1.6, range 4.5, attenuation 1.4. Tube 0.8, range 2.5. Exit signs 0.3, range 1.5. Ember 0.3, range 0.6.
+- **Fog:** albedo `8C9EB3`, GI inject 0.2, detail spread 1.0. Deck fog: base density 0.3 times 0.4 → 1.2 over the loop, noise scale 0.07, drift (−0.7, 0, 0.05) m/s, 35% as dense at deck height as at the water.
+- **Loop clock** (from → to over the 400 s): the fog density eases in, reaching only 12% of its rise by mid-loop. Glass emission 0.06 → 0 holds until late, with 90% of the drop done by three quarters. Fill energy ×1.0 → 0.55, fill colour `5F7E96` → `4A5F78`, exposure ×1.0 → 0.88, background `0B0F14` → `050607`, practicals ×1.0 → 0.95.
+- **Grade:** saturation 0.80 → 0.62 and vignette 0.55 → 0.8 over the loop, shadow tint `CCF7FF` → `B8E0FF`, highlight tint `FFEDD4`, black lift 0.025, grain 0.05, aberration 0.0015.
+- **Cutaway and rooms:** camera-facing walls cut to 0.4 m over 0.25 s (facing threshold 0.3). Rooms the player isn't in dim to 15% over 0.6 s.
+- **Grunge:** the texture and a master strength are global shader uniforms (`grunge_tex`, `grunge_master`), not a texture on every material. Noise frequency 0.008 with 6 octaves; per material, strength and scale 0.35.
+- **Rendering:** TAA plus 2× MSAA, soft shadow quality High.
 
 ## Removed test beds
 
