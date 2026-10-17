@@ -31,7 +31,7 @@ Design: [[Room visibility]].
 **Walking**
 
 - [x] Simple collision for the decks, separate from the visual mesh: per room a walk body (floors, stair slopes; the only thing clicks land on) and a block body (walls, railings, furniture).
-- [ ] Bake navigation from that collision. The player walks around obstacles and up stairs instead of in a straight line.
+- [x] Bake navigation from that collision. The player walks around obstacles and up stairs instead of in a straight line.
 - [x] Railings block walking. `jump` markers mark the spots where you can jump: one on each side of the outer deck, beside the lounge.
 - [ ] Click a `jump` spot to jump overboard: a death, which resets the loop.
 

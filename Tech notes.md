@@ -35,7 +35,7 @@ Back to [[GDD]].
 
 - **The model is a shell split per room.** `ship/Ferry.glb` holds only what's bolted down, grouped under one node per room (car deck, outer deck, lounge, toilet, lounge roof, bridge), so each room can hide or fade on its own. The lounge is the tricky one: its roof is also a walkable room. Loose things are Godot scenes placed in their room.
 - **Rooms and lights come from markers in Blender.** The import script (`ship/ferry_import.gd`) turns them into room areas and lights, so moving a room in Blender never means editing Godot. Spawn points are placed in Godot. Details are in `../CLAUDE.md`.
-- **Simplified collision** for the decks, not the visual mesh. Bake navigation from that.
+- **Simplified collision** for the decks, not the visual mesh. Navigation is baked from it on import, in the ship's own space, so paths don't move while the ship rocks.
 - **Railings are walls for navigation.** Mark the spots where jumping is allowed separately.
 - The lifeboat isn't on the model yet and needs to be clearly visible from the camera angle.
 - Check the [[Lounge roof]] sightline with the real camera before relying on the roof-figure idea.
