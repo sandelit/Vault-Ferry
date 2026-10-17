@@ -6,13 +6,15 @@ The road to the [[GDD#Vertical slice|vertical slice]]: one full loop on the real
 
 _As the player, the crossing restarts when someone dies, and what I learned stays with me._
 
-- [ ] `GameState` autoload: facts, world flags and `loop_count`, as names from [[Flags & Facts]].
-- [ ] `LoopManager` autoload: owns the clock and the loop length (400 s, exported), listens for the single death signal, plays the end beat, increments `loop_count` and reloads the ship scene.
-- [ ] The player wakes in the lounge each loop.
-- [ ] Debug overlay with the current second, `loop_count` and the active flags.
-- [ ] A ×10 speed key (the same mechanism as gazing at the railing later).
-- [ ] Debug: toggle any flag or fact by hand.
-- [ ] End-of-loop beats: a freeze for a death, a placeholder sinking at T+400. The cut to waking is a few seconds at most.
+- [x] `GameState` autoload: facts, world flags and `loop_count`, as names from [[Flags & Facts]].
+- [x] `LoopManager` autoload: owns the clock and the loop length (400 s, exported), listens for the single death signal, plays the end beat, increments `loop_count` and reloads the ship scene.
+- [x] The player wakes in the lounge each loop.
+- [x] Debug overlay with the current second, `loop_count` and the active flags.
+- [x] A ×10 speed key (the same mechanism as gazing at the railing later).
+- [x] Debug: toggle any flag or fact by hand.
+- [x] End-of-loop beats: a freeze for a death, a placeholder sinking at T+400. The cut to waking is a few seconds at most.
+- [x] One ship root node (`Afloat`), so the final-minute tilt is a single rotation.
+- [x] The ship always rocks gently on the swell. Over the final minute (T+340–400) it lists (slight, then the tilt), settles lower and rocks harder; T+400 is only the fade.
 
 **Done when** waiting 400 s (40 s at ×10) or triggering a test death resets the ship, and a flag toggled before the reset is still set afterwards.
 
@@ -24,7 +26,6 @@ Design: [[Room visibility]].
 
 **Ship**
 
-- [ ] One ship root node, so the final-minute tilt is a single rotation.
 - [ ] Check the roof figure from the outer deck with the real camera.
 
 **Walking**

@@ -10,6 +10,8 @@ Every flag and fact in the game, in one list. Names here must match the code exa
 
 Status: **in use** (from the old GDD), **proposed** (from later design, not wired up yet).
 
+The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (`ferry/globals/game_state.gd`) and refuses any other name, so a new flag goes in both places.
+
 ## Counter
 
 | Name | Set by | Where / when | Read by | Status |
@@ -25,17 +27,17 @@ Status: **in use** (from the old GDD), **proposed** (from later design, not wire
 
 ## Facts
 
-| Name | Set by | Where / when | Read by | Status |
-| --- | --- | --- | --- | --- |
-| `plant_name_seen` | Examining the plant ([[Bleeding Heart]]) | Lounge, the kiosk counter, any time | Smoker, Kiosk Worker dialogue | in use |
-| `smoker_opened_up` | Talking to the Smoker | Outer deck, before she leaves at ~T+300 | Smoker ↔ Businessman connection | in use |
-| `businessman_name` | Talking to the Businessman | Lounge, before ~T+300 and outside his toilet break (T+240–280) | Smoker ↔ Businessman connection | in use |
-| `henrik_takes_lifeboat_witnessed` | Watching Henrik leave at ~T+380 | Outer deck, ~T+380. Only once the shooting is prevented | Henrik dialogue | in use |
-| `smoker_partner_company` | Connecting her story to his company | Anywhere, once both halves are known | Smoker and Businessman dialogue | proposed |
-| `sobriety_chip_seen` | Picking up or examining the chip | Wherever the Groomsman drops it, after he's woken | Groomsman dialogue | proposed |
-| `deckhand_panel_seen` | Watching from hiding on the car deck ([[Deckhand's panel]]) | Car deck, hidden behind the boxes, T+? | Deckhand dialogue | proposed |
-| `panel_opened` | Opening the panel | Car deck, with the screwdriver, T+? | Deckhand and Elder dialogue | proposed |
-| `henrik_logbook_read` | Reading his logbook on the [[Bridge]] | Bridge, T+? | Henrik dialogue, the left-behind reveal | proposed |
+| Name                              | Set by                                                      | Where / when                                                   | Read by                         | Status   |
+| --------------------------------- | ----------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------- | -------- |
+| `plant_name_seen`                 | Examining the plant ([[Bleeding Heart]])                    | Lounge, the kiosk counter, any time                            | Smoker, Kiosk Worker dialogue   | in use   |
+| `smoker_opened_up`                | Talking to the Smoker                                       | Outer deck, before she leaves at ~T+300                        | Smoker ↔ Businessman connection | in use   |
+| `businessman_name`                | Talking to the Businessman                                  | Lounge, before ~T+300 and outside his toilet break (T+240–280) | Smoker ↔ Businessman connection | in use   |
+| `henrik_takes_lifeboat_witnessed` | Watching Henrik leave at ~T+380                             | Outer deck, ~T+380. Only once the shooting is prevented        | Henrik dialogue                 | in use   |
+| `smoker_partner_company`          | Connecting her story to his company                         | Anywhere, once both halves are known                           | Smoker and Businessman dialogue | proposed |
+| `sobriety_chip_seen`              | Picking up or examining the chip                            | Wherever the Groomsman drops it, after he's woken              | Groomsman dialogue              | proposed |
+| `deckhand_panel_seen`             | Watching from hiding on the car deck ([[Deckhand's panel]]) | Car deck, hidden behind the boxes, T+?                         | Deckhand dialogue               | proposed |
+| `panel_opened`                    | Opening the panel                                           | Car deck, with the screwdriver, T+?                            | Deckhand and Elder dialogue     | proposed |
+
 
 ## Open
 

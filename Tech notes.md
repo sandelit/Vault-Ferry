@@ -10,6 +10,9 @@ Back to [[GDD]].
 - **Reset by reloading the scene.** Autoloads survive `reload_current_scene()`, so the world resets for free while knowledge and flags carry over.
 - **One death signal.** The sinking, the jump and the shooting all emit the same event. `LoopManager` picks the reset style (sinking or death freeze) from what caused it.
 - **Loop length is a single exported value.** 400 s now; can grow.
+- **The ship scene starts the clock** (`LoopManager.start()` in its `_ready()`), so other scenes never reset.
+- **End beats:** a death freezes everything, holds for a beat and cuts to black. The sinking is the final minute itself, so at T+400 there's only a short fade to sea. Either way the reset takes about 2–3 s, and ×10 drops back to normal speed for it.
+- **The ship afloat.** Ferry, the spawns and the player sit under one root, `Afloat` (`ship/afloat.gd`), which is the only thing that moves it: a gentle swell all loop, and over the final minute the list, the settling and a rougher swell. Its motion is a function of the loop time, so it's the same every loop. The camera and the sun stay outside, level.
 - **Vignettes pause the clock** and return the player to the same second.
 
 ## NPC schedules
@@ -21,9 +24,10 @@ Back to [[GDD]].
 
 ## Debug tools (build early)
 
-- Overlay showing the current second and `loop_count`.
-- Toggle any flag or fact by hand.
-- A key that sets `Engine.time_scale` to 10. Same mechanism as the railing gaze.
+- Overlay showing the current second, `loop_count` and the set flags (F1 hides it).
+- Toggle any flag or fact by hand (F2 opens a checkbox panel).
+- F sets `Engine.time_scale` to 10 (`LoopManager.fast`). Same mechanism as the railing gaze.
+- K emits a test death.
 - Jump to a given second. This later ships as a player mechanic (the clock in the [[Deckhand's panel]] rolls time back and forward), so build it properly, not as a hack. Schedules are deterministic, so jumping can be a reload plus a fast simulation up to the target second, with permanent flags applied.
 - **Empty-loop test:** run a loop with no input and assert the [[GDD#Baseline timeline|baseline timeline]]. Add a line for every new chain.
 
@@ -33,7 +37,6 @@ Back to [[GDD]].
 - **Rooms and lights come from markers in Blender.** The import script (`ship/ferry_import.gd`) turns them into room areas and lights, so moving a room in Blender never means editing Godot. Spawn points are placed in Godot. Details are in `../CLAUDE.md`.
 - **Simplified collision** for the decks, not the visual mesh. Bake navigation from that.
 - **Railings are walls for navigation.** Mark the spots where jumping is allowed separately.
-- **One ship root node**, so the list in the final minute is just rotating it a few degrees while the camera stays level.
 - The lifeboat isn't on the model yet and needs to be clearly visible from the camera angle.
 - Check the [[Lounge roof]] sightline with the real camera before relying on the roof-figure idea.
 

@@ -8,11 +8,12 @@ Back to [[GDD]].
 - Volumetric fog, a colour grade (LUT or `Environment` adjustments), grain and vignette.
 - Flat colour per prop plus one shared triplanar grunge overlay. No per-prop texturing.
 - Grade and fog animate across the 400 s: the look is the clock.
+- The ship always rocks gently on the swell, while the camera stays level.
 - The current model is cream superstructure, red hull and dark slate decks. It reads as an ordinary Nordic ferry, which is pillar 1.
 
 ## The final minute
 
-- Visual: a slight list, cups sliding along the kiosk counter, lights flickering, then the tilt.
+- Visual: a slight list, cups sliding along the kiosk counter, lights flickering, then the tilt. The ship settles lower and rocks harder as it lists, so it has already gone over when the loop ends.
 - Audio: hull groans, a horn blast from the bridge, water. Music that starts before the end and lets the player keep acting, like the music before the sun explodes in Outer Wilds.
 - General chaos
 - The cut to waking up stays short.
