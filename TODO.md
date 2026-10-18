@@ -71,7 +71,7 @@ _As the player, the passengers go about their morning whether or not I'm there, 
 - [x] Stand-ins for the slice cast: Businessman, Smoker, Groomsman (asleep in the lounge), the Elder (seated, knitting).
 - [x] NPCs follow their room's visibility (as the room's lights do).
 - [ ] The toilet door has a state: free, occupied, locked.
-- [ ] A schedule `Resource` (a list of "at T+n, go to X, do Y") and one NPC script that every soul uses. Reactions to flags sit on top; resolution never edits the schedule.
+- [x] A schedule `Resource` (a list of "at T+n, go to X, do Y") and one NPC script that every soul uses. Reactions to flags sit on top; resolution never edits the schedule.
 - [ ] Baseline: the Businessman paces, takes a toilet break at T+240–280, then paces again.
 - [ ] Baseline: at T+300 the Smoker walks into the lounge and shoots the Businessman. Everyone freezes, the Elder stops knitting, and the loop resets. The shot is heard all over the ship.
 - [ ] Empty-loop test: a headless run with no input that checks the [[GDD#Baseline timeline|baseline timeline]], with lines for all of the above. This becomes the project's test suite, and every new chain adds a line to it.
