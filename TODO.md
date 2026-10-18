@@ -32,8 +32,8 @@ Design: [[Room visibility]].
 
 - [x] Simple collision for the decks, separate from the visual mesh: per room a walk body (floors, stair slopes; the only thing clicks land on) and a block body (walls, railings, furniture).
 - [x] Bake navigation from that collision. The player walks around obstacles and up stairs instead of in a straight line.
-- [x] Railings block walking. `jump` markers mark the spots where you can jump: one on each side of the outer deck, beside the lounge.
-- [ ] Click a `jump` spot to jump overboard: a death, which resets the loop.
+- [x] Railings block walking. `railing` markers mark where you can lean or jump: the railing beside the lounge, on both sides of the outer deck.
+- [x] Click the railing beside the lounge to lean (time ×10 until you move) or jump overboard (a death, which resets the loop). You walk to the rail, then a plain menu offers the two; story 6's verbs replace it.
 
 **Rooms**
 
