@@ -19,7 +19,7 @@ What the camera shows depends on the room the player is in.
 
 - **Isolated:** the current room at full visibility, everything else at 0.
 - **Open:** everything at full visibility, minus the room's hide list. The bridge's hide list is the bridge roof.
-- **Gradient:** the car deck. Two markers along the ship's long axis, `fade_start` and `fade_end`. The rest of the ship fades from 1 to 0 as the player moves from one to the other (smoothstep on the player's position projected onto the axis). It only counts down on the car deck floor: on the stairs down from the outer deck the whole ship stays visible.
+- **Gradient:** the car deck. Two markers along the ship's long axis, `fade_start` and `fade_end`. The rest of the ship fades from 1 to 0 as the player moves from one to the other (smoothstep on the player's position projected onto the axis). The stairs down from the outer deck are part of the outer deck's volume all the way to their foot, so the whole ship stays visible on them; the car deck starts as you step off. `fade_start` sits a few metres forward of the stair foot, `fade_end` 1 m aft of the enclosed part.
 
 **The lead on the car deck.** From the open rear, the decks above hide the enclosed floor, so the player can't click it. The fade has to be done before the player needs to click into the enclosed part, so `fade_end` sits at or slightly aft of where the enclosure starts. Tune by playing.
 
@@ -72,7 +72,6 @@ Per room, in its own collection (the per-room split is already planned in [[Tech
 - Whether fade to black holds up or dither is better.
 - The room opening (roof hidden, walls cut) still switches at the volume line. Does it pop in a doorway? If so, drive it with the doorway value too.
 - **Isolated rooms' windows** look onto the void. The glass glows with the loop clock's fog colour (art pass, see [[TODO]]). Real views out are in [[Ideas#The ship's look|Ideas]].
-- Car deck marker placement.
 - Global volumetric fog inside isolated rooms: keep it, or thin it there?
 - Shadows on the car deck as the decks above fade out. Hidden geometry stops casting shadows.
 - The hiding-box second camera on the car deck: does it follow the same rules?
