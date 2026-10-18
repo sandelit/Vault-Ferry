@@ -58,6 +58,7 @@ _As the player, what I learned last loop lets me change this one._
 - [ ] Hide captains bridge roof antenna radar thing when roof is hidden.
 - [ ] Captains bridge<-> Lounge roof volume are wrong. captains brdige should be when you go through door, not when you go up the stairs
 - [ ] Hiding of captains bridge roof needs to be gradual as well
+- [x] Hook up the toilet door model (`ship/toilet_door/ToiletDoor.glb`, from `art/tools/build_toilet_door.py`): `toilet_door.gd` instances it on the doorway marker in place of its box lamp, recolours `ToiletDoor_Lamp` (teal free, red taken) and swings `ToiletDoor_Leaf` open into the toilet when someone goes in or out, turning `ToiletDoor_Lock` when it's locked.
 ## Parked
 
 Not needed for the slice:

@@ -2,7 +2,7 @@
 
 Every model the notes call for, as a shopping list for Blender sessions. Back to [[Art & Audio]].
 
-Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`). Everything else is a primitive stand-in or missing.
+Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`). Everything else is a primitive stand-in or missing.
 
 ## How each one gets made
 
@@ -30,7 +30,7 @@ What [[TODO]] story 6 needs. Do these first.
 - [ ] **The sobriety chip.** A coin with a raised ring and text, dropped on the lounge floor. Has to read when examined close up.
 - [ ] **His speech**, folded paper sheets from his pocket.
 - [ ] **His phone**, for the wedding photo.
-- [ ] **The toilet door**, on its hinge, with a lock and an engaged/vacant indicator (red/teal, the lamp's colours now). The doorway marker gives the size, 0.8 m wide. The door stays open-able by script, so the leaf is its own object.
+- [x] **The toilet door**, on its hinge, with a lock and an engaged/vacant indicator (red/teal, the lamp's colours now). The doorway marker gives the size, 0.8 m wide. The door stays open-able by script, so the leaf is its own object.
 
 **[[Noise]]**
 
@@ -46,10 +46,10 @@ What [[TODO]] story 6 needs. Do these first.
 
 ## 2. Doors
 
-The shell has openings and no doors, and every one leaks a spill of floor for now ([[Room visibility]]). Each door: frame, leaf on its hinge pivot, handle, a window where it fits. `~/Pictures/door1.png`–`door5.png` may be references.
+The shell has openings and no doors, and every one leaks a spill of floor for now ([[Room visibility]]). Each door: frame, leaf on its hinge pivot, handle, a window where it fits.
 
 - [ ] The lounge's doors to the [[Outer deck]], both sides.
-- [ ] The toilet door (above).
+- [x] The toilet door (above).
 - [ ] The door from the [[Lounge roof]] into the [[Bridge]].
 - [ ] A heavy steel door with dogs (lever clamps) for the stairs down to the [[Car deck]], if it gets one.
 
