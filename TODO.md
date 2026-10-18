@@ -68,8 +68,8 @@ Design: [[Room visibility]].
 
 _As the player, the passengers go about their morning whether or not I'm there, and the same way every time._
 
-- [ ] Stand-ins for the slice cast: Businessman, Smoker, Groomsman (asleep in the lounge), the Elder (seated, knitting).
-- [ ] NPCs follow their room's visibility (as the room's lights do).
+- [x] Stand-ins for the slice cast: Businessman, Smoker, Groomsman (asleep in the lounge), the Elder (seated, knitting).
+- [x] NPCs follow their room's visibility (as the room's lights do).
 - [ ] The toilet door has a state: free, occupied, locked.
 - [ ] A schedule `Resource` (a list of "at T+n, go to X, do Y") and one NPC script that every soul uses. Reactions to flags sit on top; resolution never edits the schedule.
 - [ ] Baseline: the Businessman paces, takes a toilet break at T+240–280, then paces again.
@@ -119,6 +119,7 @@ _As the player, what I learned last loop lets me change this one._
 ## Unspecified
 - [ ] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not)
 - [ ] One option interactables should not show the menu, instead just do the thing immediately 
+- [ ] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them.
 - [ ] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk)
 ## Parked
 
