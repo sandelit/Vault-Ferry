@@ -23,7 +23,7 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | Name | Set by | Where / when | Read by | Status |
 | --- | --- | --- | --- | --- |
 | `gun_overboard` | Throwing the gun overboard ([[Smoker - the gun]]) | Outer deck railing, holding the gun | The Smoker's schedule (no shooting), her dialogue | in use |
-| `lifeboat_launched_empty` | Launching the lifeboat with nobody in it | Outer deck, the davit, before Henrik reaches it at ~T+380 | [[Captain Henrik]] (no escape at T+400) | in use, see Open |
+| `lifeboat_launched_empty` | Launching the lifeboat with nobody in it | The lifeboat davits, on the walkway beside the crew block (reached from the [[Lounge roof]]), before Henrik reaches them at ~T+380 | [[Captain Henrik]] (no escape at T+400) | in use, see Open |
 
 ## Facts
 

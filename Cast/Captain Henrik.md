@@ -38,7 +38,7 @@ This ferry is not the ship he abandoned. The other souls aren't his original pas
 - The player was a passenger on his real ship, left behind when he took the lifeboat. See [[The Player]].
 - **He avoids the player all game.** Never looks at you, leaves the bridge when you arrive, curt in conversation. Most players won't notice until the reveal; then the whole game rereads itself.
 - **His promise.** As he lowered the boat, he told the passengers he'd come back for them. He never did.
-- **The lifeboat mechanic flips.** The player has spent the game rowing *back* to the ship at T+0, which is exactly what he never did.
+- **The lifeboat mechanic flips.** The player has spent the game steering the lifeboat *back* to the ship at T+0, which is exactly what he never did.
 - **The reset lifeboat is his.** The lifeboat at the edge of the screen when the loop resets is the one he escapes in.
 - His vignette is the one that doesn't pause: in the lifeboat, in the dark, someone in the water is waving. It's the player. If vignettes are cut, a radio log or inquiry report carries the same reveal.
 - His resolution could be choosing to go down with the ship at T+400, or finally turning the lifeboat around.

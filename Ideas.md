@@ -7,7 +7,7 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 ## Echoes of yourself
 
 - **Keen: The figure on the roof.** First time you leave the lounge, you see yourself on the [[Lounge roof]], from the loop before the game began. Gone by the time you climb up.
-- **Keen: The lifeboat at the reset.** Jump, and a lifeboat sits at the edge of the screen as the loop resets. Take it and you row back to the ship at T+0, just in time to see someone jump.
+- **Keen: The lifeboat at the reset.** Jump, and a lifeboat sits at the edge of the screen as the loop resets. Take it and you motor back to the ship at T+0, just in time to see someone jump.
 - **Maybe: Your last loop, replayed.** The echo repeats what you actually did last loop, maybe only for some objects or moments. Later, it walks routes you never took: you from before the loops you remember.
 - **Maybe: Standing where the figure stood.** Late game, a reason to be on the roof at that exact second.
 - **Maybe: Getting in your own way.** One scripted reaction if you block, follow or call out to the echo.

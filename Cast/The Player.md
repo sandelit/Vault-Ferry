@@ -22,12 +22,12 @@ Dead, and doesn't know it. Who they were and how they died is open.
 
 - A passenger on [[Captain Henrik]]'s real ship, left behind when he took the lifeboat. Waiting on that deck ever since.
 - **Clues:** the lost-and-found tickets in their name are for a different ship on a different date; every entry in Henrik's logbook has that date; Henrik avoids them all game; his vignette shows someone waving in the water.
-- **The lifeboat rereads.** The player's own lifeboat run, rowing back to the ship at T+0, is what Henrik should have done.
+- **The lifeboat rereads.** The player's own lifeboat run, motoring back to the ship at T+0, is what Henrik should have done.
 
 ## Echoes of yourself
 
 - **The figure on the roof.** The first time the player leaves the lounge, they see themselves on the [[Lounge roof]], from the loop before the game began.
-- **The lifeboat at the reset.** When the player jumps, a lifeboat sits at the edge of the screen just as the loop resets. Take it and you row back to the ship at T+0, just in time to see someone jump.
+- **The lifeboat at the reset.** When the player jumps, a lifeboat sits at the edge of the screen just as the loop resets. Take it and you motor back to the ship at T+0, just in time to see someone jump.
 
 ## Open
 

@@ -60,7 +60,7 @@ Design: [[Room visibility]].
 
 **Later in the story**
 
-- [ ] Put the lifeboat on the model, clearly visible from the camera.
+- [x] Put the lifeboat on the model, clearly visible from the camera. It hangs over the left side from the walkway beside the crew block, reached from the lounge roof through a gap in the railing; it's its own model, with the davits and the winch.
 
 **Done when** you can walk from the lounge to the bridge and down to the car deck by clicking, without getting stuck; the lounge and toilet show only themselves; stepping in and out of the lounge door fades smoothly both ways; and walking forward on the car deck fades the ship out while the floor ahead stays clickable.
 
