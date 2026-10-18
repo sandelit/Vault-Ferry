@@ -51,7 +51,8 @@ Design: [[Room visibility]].
 - [x] Rooms fade to black by their visibility. Rooms at 0 are switched off.
 - [x] Lights follow their room's visibility.
 - [x] The click raycast ignores rooms below 0.5 visibility.
-- [ ] Doors out of isolated rooms are click-to-exit interactions.
+- [x] Doors out of isolated rooms leak: a bit of the next room shows through them, fading into the void, and clicking it walks you through. Stands in for the doors until there are door meshes.
+- [ ] Entering the toilet from the lounge: its door is in the lounge's front wall, which faces away from the camera, so the toilet's leak is hidden and the door is hard to click.
 - [x] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
 - [x] Clicking the void outside rooms should path to the point closest in the current room
 - [x] Clicks on the hull from the decks above no longer walk down to the car deck behind it; from the car deck, clicks on or beside the hull by the stairs climb them.

@@ -5,8 +5,8 @@ What the camera shows depends on the room the player is in.
 
 | Room            | Mode     | What's visible                                                                                                                                               |
 | --------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [[Lounge]]      | Isolated | The lounge only. Everything else is black void.                                                                                                              |
-| [[Toilet]]      | Isolated | The toilet only. Everything else is black void.                                                                                                             |
+| [[Lounge]]      | Isolated | The lounge, and the bit of the next room through each door. Everything else is black void.                                                                  |
+| [[Toilet]]      | Isolated | The toilet, and the bit of lounge through its door. Everything else is black void.                                                                           |
 | [[Outer deck]]  | Open     | Everything.                                                                                                                                                  |
 | [[Lounge roof]] | Open     | Everything.                                                                                                                                                  |
 | [[Bridge]]      | Open     | Everything except the bridge roof.                                                                                                                           |
@@ -48,7 +48,7 @@ That one value drives everything:
 
 ## Doors and boundaries
 
-- **Exits from isolated rooms are doors you click.** From the lounge, the deck isn't rendered, so there's nothing to click on. Clicking a door means "walk through it."
+- **Doors leak.** From an isolated room, the floor just past each door shows (about 1.2 m past the wall), fading into the void, so you can see there's a door. Clicking it walks you through. For now that's every door out of the lounge and the toilet, both ways; once there are real doors, a closed one (the toilet's) may stop leaking.
 - **The current room changes when the player enters a different room volume**, not when they leave one. Standing in a doorway can't flicker between rooms.
 - Every walkable spot, stairs and doorways included, belongs to exactly one room volume.
 - **The fade doesn't depend on that switch.** It comes from the player's position across the doorway, so it's smooth even though the current room changes at one line.
