@@ -2,87 +2,21 @@
 
 The road to the [[GDD#Vertical slice|vertical slice]]: one full loop on the real ship, with the Groomsman and Smoker chains playable. Architecture is in [[Tech notes]]. Work top to bottom; each story ends with something you can play. Stories and tasks are ordered by priority and effort: cheap, high-value work comes first, as far as dependencies allow.
 
-## 2. The loop
+## Done
 
-_As the player, the crossing restarts when someone dies, and what I learned stays with me._
+**1. One game, not two test beds.** The greybox ship (`ship/ship.tscn`) is the main scene. The look-dev art test is parked in `art_test/`, and its findings are in [[Tech notes]].
 
-- [x] `GameState` autoload: facts, world flags and `loop_count`, as names from [[Flags & Facts]].
-- [x] `LoopManager` autoload: owns the clock and the loop length (400 s, exported), listens for the single death signal, plays the end beat, increments `loop_count` and reloads the ship scene.
-- [x] The player wakes in the lounge each loop.
-- [x] Debug overlay with the current second, `loop_count` and the active flags.
-- [x] A ×10 speed key (the same mechanism as gazing at the railing later).
-- [x] Debug: toggle any flag or fact by hand.
-- [x] End-of-loop beats: a freeze for a death, a placeholder sinking at T+400. The cut to waking is a few seconds at most.
-- [x] One ship root node (`Afloat`), so the final-minute tilt is a single rotation.
-- [x] The ship always rocks gently on the swell. Over the final minute (T+340–400) it lists (slight, then the tilt), settles lower and rocks harder; T+400 is only the fade.
+**2. The loop.** `GameState` keeps facts, world flags and `loop_count` across resets; `LoopManager` owns the 400 s clock and the one death signal, plays the end beat (a freeze for a death, a fade to sea at T+400) and reloads the ship. Debug overlay, ×10 and a flag panel. The ship rocks on the swell all loop and lists, settles and goes over in the final minute.
 
-**Done when** waiting 400 s (40 s at ×10) or triggering a test death resets the ship, and a flag toggled before the reset is still set afterwards.
+**3. Walk the real ship.** Rooms, lights, doorways and railings come from Blender markers, built on import, with per-room collision and a baked navmesh. Click anywhere to walk, with the awkward cases handled (walls, the void, the hull, doorways). [[Room visibility]] fades rooms, their lights and the cast to black, doors leak a bit of the next room, and the current room opens. Lean on or jump over the railing; the lifeboat hangs off the crew block walkway.
 
-## 3. Walk the real ship
-
-_As the player, I click anywhere I can see and walk there, and the ship shows me what my room lets me see._
-
-Design: [[Room visibility]].
-
-**Ship**
-
-- [x] Check the roof figure from the outer deck with the real camera.
-
-**Walking**
-
-- [x] Simple collision for the decks, separate from the visual mesh: per room a walk body (floors, stair slopes; the only thing clicks land on) and a block body (walls, railings, furniture).
-- [x] Bake navigation from that collision. The player walks around obstacles and up stairs instead of in a straight line.
-- [x] Railings block walking. `railing` markers mark where you can lean or jump: the railing beside the lounge, on both sides of the outer deck.
-- [x] Click the railing beside the lounge to lean (time ×10 until you move) or jump overboard (a death, which resets the loop). You walk to the rail, then a plain menu offers the two; story 6's verbs replace it.
-
-**Rooms**
-
-- [x] Check that glTF extras come through as node metadata on 4.7, before building anything on them. They do, under the `extras` meta key.
-- [x] The Blender script groups the ship per room (lounge, lounge roof, bridge, outer deck, car deck, toilet). Each room has a volume and a `mode` (isolated, open, gradient). The car deck gets `fade_start` and `fade_end` markers; the bridge roof is its own object.
-- [x] Room volumes and lights go in the Blender model as named empties, so moving a room in Blender never means editing Godot code. Spawn points are placed in Godot instead.
-- [x] Build the rooms from those markers on import (`ship/ferry_import.gd`).
-- [x] `Ferry.glb` is a "dumb" shell: everything bolted down, tables and fixed seating included. Loose things (chairs, the Elder's armchair, the Deckhand's panel) are Godot scenes; the Blender versions stay in the .blend (`Ferry_Dressing`) but aren't exported.
-- [x] Lounge layout from the user's concept: kiosk with a back room behind the front wall, long fixed bench under the right windows, booths round the back and by the left door, round tables with loose chairs in the middle, one door (left) to the outer deck.
-- [x] `doorway` markers in the Blender script, on every door out of an isolated room.
-- [x] Room walls split one object per wall, each facing out of its room, ready for the camera-facing cut. The lounge's round end steps its volume round the curve, so the deck outside never counts as the lounge.
-- [x] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient and the doorway fades driven by the player's position. No timed fades.
-- [x] Debug key: show every room (F3).
-- [x] Rooms fade to black by their visibility. Rooms at 0 are switched off.
-- [x] Lights follow their room's visibility.
-- [x] The click raycast ignores rooms below 0.5 visibility.
-- [x] Doors out of isolated rooms leak: a bit of the next room shows through them, fading into the void, and clicking it walks you through. Stands in for the doors until there are door meshes.
-- [x] Entering the toilet from the lounge: the click worked, but the walk ended inside the door, half in both rooms. A walk now never ends in a doorway's blend: through the door, or just short of it.
-- [x] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
-- [x] Clicking the void outside rooms should path to the point closest in the current room
-- [x] Clicks on the hull from the decks above no longer walk down to the car deck behind it; from the car deck, clicks on or beside the hull by the stairs climb them.
-- [x] The current room opens (roof hidden, camera-facing walls cut); other visible rooms render closed.
-- [x] Tune the car deck markers so the enclosed floor is visible before you need to click it. The stairs down are outer deck to their foot, and the fade runs over 3 m, ending 1 m before the enclosed part.
-
-**Later in the story**
-
-- [x] Put the lifeboat on the model, clearly visible from the camera. It hangs over the left side from the walkway beside the crew block, reached from the lounge roof through a gap in the railing; it's its own model, with the davits and the winch.
-
-**Done when** you can walk from the lounge to the bridge and down to the car deck by clicking, without getting stuck; the lounge and toilet show only themselves; stepping in and out of the lounge door fades smoothly both ways; and walking forward on the car deck fades the ship out while the floor ahead stays clickable.
-
-## 4. Souls on a schedule
-
-_As the player, the passengers go about their morning whether or not I'm there, and the same way every time._
-
-- [x] Stand-ins for the slice cast: Businessman, Smoker, Groomsman (asleep in the lounge), the Elder (seated, knitting).
-- [x] NPCs follow their room's visibility (as the room's lights do).
-- [x] The toilet door has a state: free, occupied, locked.
-- [x] A schedule `Resource` (a list of "at T+n, go to X, do Y") and one NPC script that every soul uses. Reactions to flags sit on top; resolution never edits the schedule.
-- [x] Baseline: the Businessman paces, takes a toilet break at T+240–280, then paces again.
-- [x] Baseline: at T+300 the Smoker walks into the lounge and shoots the Businessman. Everyone freezes, the Elder stops knitting, and the loop resets. The shot is heard all over the ship.
-- [x] Empty-loop test: a headless run with no input that checks the [[GDD#Baseline timeline|baseline timeline]], with lines for all of the above. This becomes the project's test suite, and every new chain adds a line to it.
-
-**Done when** an untouched loop plays out the baseline and resets at T+300, every time, and the empty-loop test runs from the command line.
+**4. Souls on a schedule.** Stand-ins for the slice cast, all driven by one Soul script and a schedule resource, so where everyone is is a function of the loop second. The toilet door is free, occupied or locked. The baseline plays out: the Businessman paces, takes his toilet break at T+240–280, and the Smoker shoots him at T+300. The empty-loop test (`ferry/tests/empty_loop.gd`) checks all of it.
 
 ## 5. Jump to any second
 
 _As the developer, I can get to any moment of any loop in seconds._
 
-- [ ] Jump to any second: reload, then simulate fast up to the target, with permanent flags applied. Build it properly, since it ships later as the panel clock.
+- [x] Jump to any second: a reload with the clock set to the target, with permanent flags applied; the player keeps their spot. Built to ship later as the panel clock. F4 for a slider and a box, `[` `]` for ±10 s; the debug jump skips events already due.
 
 **Done when** "jump to T+290" works.
 
@@ -121,6 +55,9 @@ _As the player, what I learned last loop lets me change this one._
 - [ ] One option interactables should not show the menu, instead just do the thing immediately 
 - [ ] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them.
 - [ ] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk)
+- [ ] Hide captains bridge roof antenna radar thing when roof is hidden.
+- [ ] Captains bridge<-> Lounge roof volume are wrong. captains brdige should be when you go through door, not when you go up the stairs
+- [ ] Hiding of captains bridge roof needs to be gradual as well
 ## Parked
 
 Not needed for the slice:

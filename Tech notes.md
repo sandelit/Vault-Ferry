@@ -22,7 +22,7 @@ Back to [[GDD]].
 - Resolution swaps dialogue and the final-minute reaction. It never edits the schedule.
 - The exact seconds live here in Godot. The cast notes describe routines in words only, so the two don't drift apart.
 - An entry names one place (walk there and stay) or several (a round, walked again and again with a pause at each: pacing). Places are markers in the ship scene, placed in Godot like the spawns.
-- **One-off events are acts.** The shooting is the Smoker's act turning to "shoot" at T+300. A jump past an event's second will fire it, so the jump has to know which events to skip or replay.
+- **One-off events are acts.** The shooting is the Smoker's act turning to "shoot" at T+300. A jump past an event's second fires it on arrival, as the event has already happened; the debug jump skips them instead (`LoopManager.skips()`), so you can look past them.
 - **The toilet door's state follows who is inside**: free, occupied, or locked once someone bolts it. A schedule that puts the Businessman in the toilet is all it takes to occupy it. Until there are door meshes, a lamp beside the door shows it and an invisible blocker keeps the player out while it's taken.
 - **Where a soul is, is a function of the loop second.** Each frame it works out which entry applies, where that entry started and how far along its path it is. No physics walking, so ×10 can't make anyone overshoot, and every loop is identical. Souls don't push against the player or each other.
 
@@ -32,8 +32,8 @@ Back to [[GDD]].
 - Toggle any flag or fact by hand (F2 opens a checkbox panel).
 - F sets `Engine.time_scale` to 10 (`LoopManager.fast`). Same mechanism as the railing gaze.
 - K emits a test death.
-- Jump to a given second. This later ships as a player mechanic (the clock in the [[Deckhand's panel]] rolls time back and forward), so build it properly, not as a hack. Schedules are a function of the loop second, so jumping can be a reload plus setting the clock to the target second, with permanent flags applied; reactions that have moved a soul off its schedule are what still needs simulating.
-- **Empty-loop test:** run a loop with no input and assert the [[GDD#Baseline timeline|baseline timeline]]. Add a line for every new chain.
+- **Jump to any second** (`LoopManager.jump_to()`; F4 for a slider and a box, `[` `]` for ±10 s). This later ships as a player mechanic (the clock in the [[Deckhand's panel]] rolls time back and forward). A jump is a reload with the clock set to the target, so permanent flags carry over and everything else starts fresh; it isn't a death, so `loop_count` stays, and the player keeps their spot on the ship. Nothing is simulated: everything aboard is a function of the loop second, so **a reaction must be too** (worked out from the second and the flags), or a jump can't place it. The debug jump skips events already due; the game's plays them.
+- **Empty-loop test** (`ferry/tests/empty_loop.gd`, headless): jumps through a loop with no input and checks the [[GDD#Baseline timeline|baseline timeline]]. Add a line for every new chain.
 
 ## Importing the ship
 
