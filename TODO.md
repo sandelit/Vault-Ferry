@@ -34,6 +34,7 @@ Design: [[Room visibility]].
 - [x] Bake navigation from that collision. The player walks around obstacles and up stairs instead of in a straight line.
 - [x] Railings block walking. `railing` markers mark where you can lean or jump: the railing beside the lounge, on both sides of the outer deck.
 - [x] Click the railing beside the lounge to lean (time ×10 until you move) or jump overboard (a death, which resets the loop). You walk to the rail, then a plain menu offers the two; story 6's verbs replace it.
+- [ ] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not)
 
 **Rooms**
 
@@ -48,7 +49,7 @@ Design: [[Room visibility]].
 - [x] Room visibility script: a 0–1 value per room from the current room and its mode, with the car deck gradient and the doorway fades driven by the player's position. No timed fades.
 - [x] Debug key: show every room (F3).
 - [x] Rooms fade to black by their visibility. Rooms at 0 are switched off.
-- [ ] Lights and NPCs follow their room's visibility.
+- [x] Lights follow their room's visibility.
 - [x] The click raycast ignores rooms below 0.5 visibility.
 - [ ] Doors out of isolated rooms are click-to-exit interactions.
 - [ ] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
@@ -67,6 +68,7 @@ Design: [[Room visibility]].
 _As the player, the passengers go about their morning whether or not I'm there, and the same way every time._
 
 - [ ] Stand-ins for the slice cast: Businessman, Smoker, Groomsman (asleep in the lounge), the Elder (seated, knitting).
+- [ ] NPCs follow their room's visibility (as the room's lights do).
 - [ ] The toilet door has a state: free, occupied, locked.
 - [ ] A schedule `Resource` (a list of "at T+n, go to X, do Y") and one NPC script that every soul uses. Reactions to flags sit on top; resolution never edits the schedule.
 - [ ] Baseline: the Businessman paces, takes a toilet break at T+240–280, then paces again.
