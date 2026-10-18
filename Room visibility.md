@@ -49,6 +49,7 @@ That one value drives everything:
 ## Doors and boundaries
 
 - **Doors leak.** From an isolated room, the floor just past each door shows (about 1.2 m past the wall), fading into the void, so you can see there's a door. Clicking it walks you through. For now that's every door out of the lounge and the toilet, both ways; once there are real doors, a closed one (the toilet's) may stop leaking.
+- **A walk never stops in a doorway.** A click that would end in a door's blend ends just clear of it, on the side clicked: the leak takes you through, your own floor by the door keeps you in. So the rooms always settle fully lit or fully dark.
 - **The current room changes when the player enters a different room volume**, not when they leave one. Standing in a doorway can't flicker between rooms.
 - Every walkable spot, stairs and doorways included, belongs to exactly one room volume.
 - **The fade doesn't depend on that switch.** It comes from the player's position across the doorway, so it's smooth even though the current room changes at one line.

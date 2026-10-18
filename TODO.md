@@ -34,7 +34,6 @@ Design: [[Room visibility]].
 - [x] Bake navigation from that collision. The player walks around obstacles and up stairs instead of in a straight line.
 - [x] Railings block walking. `railing` markers mark where you can lean or jump: the railing beside the lounge, on both sides of the outer deck.
 - [x] Click the railing beside the lounge to lean (time ×10 until you move) or jump overboard (a death, which resets the loop). You walk to the rail, then a plain menu offers the two; story 6's verbs replace it.
-- [ ] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not)
 
 **Rooms**
 
@@ -52,7 +51,7 @@ Design: [[Room visibility]].
 - [x] Lights follow their room's visibility.
 - [x] The click raycast ignores rooms below 0.5 visibility.
 - [x] Doors out of isolated rooms leak: a bit of the next room shows through them, fading into the void, and clicking it walks you through. Stands in for the doors until there are door meshes.
-- [ ] Entering the toilet from the lounge: its door is in the lounge's front wall, which faces away from the camera, so the toilet's leak is hidden and the door is hard to click.
+- [x] Entering the toilet from the lounge: the click worked, but the walk ended inside the door, half in both rooms. A walk now never ends in a doorway's blend: through the door, or just short of it.
 - [x] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
 - [x] Clicking the void outside rooms should path to the point closest in the current room
 - [x] Clicks on the hull from the decks above no longer walk down to the car deck behind it; from the car deck, clicks on or beside the hull by the stairs climb them.
@@ -115,6 +114,12 @@ _As the player, what I learned last loop lets me change this one._
 
 **Done when** a new player can solve both chains across a few loops, and the empty-loop test still passes.
 
+
+
+## Unspecified
+- [ ] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not)
+- [ ] One option interactables should not show the menu, instead just do the thing immediately 
+- [ ] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk)
 ## Parked
 
 Not needed for the slice:
