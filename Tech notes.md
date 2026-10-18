@@ -22,6 +22,8 @@ Back to [[GDD]].
 - Resolution swaps dialogue and the final-minute reaction. It never edits the schedule.
 - The exact seconds live here in Godot. The cast notes describe routines in words only, so the two don't drift apart.
 - An entry names one place (walk there and stay) or several (a round, walked again and again with a pause at each: pacing). Places are markers in the ship scene, placed in Godot like the spawns.
+- **One-off events are acts.** The shooting is the Smoker's act turning to "shoot" at T+300. A jump past an event's second will fire it, so the jump has to know which events to skip or replay.
+- **The toilet door's state follows who is inside**: free, occupied, or locked once someone bolts it. A schedule that puts the Businessman in the toilet is all it takes to occupy it. Until there are door meshes, a lamp beside the door shows it and an invisible blocker keeps the player out while it's taken.
 - **Where a soul is, is a function of the loop second.** Each frame it works out which entry applies, where that entry started and how far along its path it is. No physics walking, so ×10 can't make anyone overshoot, and every loop is identical. Souls don't push against the player or each other.
 
 ## Debug tools (build early)

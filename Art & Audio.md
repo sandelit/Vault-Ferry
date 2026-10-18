@@ -29,7 +29,7 @@ Every sound the notes call for, by where it plays. Nothing is in the project yet
 **Ship-wide**
 
 - [ ] Rain and wind, building across the 400 s: the look is the clock, and so is the weather.
-- [ ] The gunshot, heard all over the ship.
+- [ ] The gunshot, heard all over the ship. (A placeholder made in code plays for now.)
 - [ ] The horn, from the bridge.
 - [ ] The final minute: hull groans, water, and the music that starts before the end.
 - [ ] The death reset: silence.
