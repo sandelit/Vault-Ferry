@@ -52,8 +52,9 @@ Design: [[Room visibility]].
 - [x] Lights follow their room's visibility.
 - [x] The click raycast ignores rooms below 0.5 visibility.
 - [ ] Doors out of isolated rooms are click-to-exit interactions.
-- [ ] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
-- [ ] Clicking the void outside rooms should path to the point closest in the current room
+- [x] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
+- [x] Clicking the void outside rooms should path to the point closest in the current room
+- [x] Clicks on the hull stop there, instead of walking down to the car deck behind it.
 - [ ] The current room opens (roof hidden, camera-facing walls cut); other visible rooms render closed.
 - [ ] Tune the car deck markers so the enclosed floor is visible before you need to click it. `fade_start` sits behind the foot of the stairs down from the outer deck, so arriving down them dims the ship to about 0.85.
 
