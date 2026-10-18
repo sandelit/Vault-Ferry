@@ -36,6 +36,7 @@ the note in the same pass.
 | `Schedules.md` | Where every soul is across the loop | — |
 | `Ideas.md` | The inbox for anything undecided | — |
 | `Art & Audio.md`, `Tech notes.md`, `Room visibility.md` | Look, sound, and engine architecture | — |
+| `Model list.md` | Every model to build in Blender, as a checklist | — |
 | `TODO.md` | The road to the vertical slice, as user stories | — |
 | `Overview.base` | Bases views over the frontmatter below | — |
 

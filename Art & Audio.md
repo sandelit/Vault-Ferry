@@ -22,6 +22,10 @@ Back to [[GDD]].
 
 No water, no tilt, silence, cut.
 
+## Model list
+
+Every model the notes call for, slice first: [[Model list]].
+
 ## Sound list
 
 Every sound the notes call for, by where it plays. Nothing is in the project yet. Sound carries through isolated rooms ([[Room visibility]]), so the ship-wide sounds are how the player follows the loop from the lounge or the toilet.
