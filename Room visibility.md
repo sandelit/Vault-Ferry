@@ -12,8 +12,9 @@ What the camera shows depends on the room the player is in.
 | [[Bridge]]      | Open     | Everything except the bridge roof.                                                                                                                           |
 | [[Car deck]]    | Gradient | At the open rear: everything. Walking forward into the enclosed part: everything except the car deck fades out, until it's a room in a void like the lounge. |
 
-- **The room you're in opens:** its roof is hidden and its camera-facing walls are cut. Every other visible room renders closed, as the outside of a ship. (Proposed; see Open.)
-- **Wall cuts aren't a design decision.** Cut height can be tuned globally or per room. Some walls may stay full height where nothing important sits directly behind them.
+- **The room you're in opens:** its roof is hidden and its camera-facing walls are cut. Every other visible room renders closed, as the outside of a ship. The lounge's and toilet's ceilings belong to the rooms above them, which are dark while you're inside; the bridge hides its own roof.
+- **The opening follows the doorway** like the fades: across a door, the walls of the room you leave rise as the walls of the room you enter drop. Nothing pops.
+- **Wall cuts aren't a design decision.** One global cut height for now (0.4 m). Some walls may stay full height where nothing important sits directly behind them.
 
 ## The three modes
 
@@ -70,7 +71,6 @@ Per room, in its own collection (the per-room split is already planned in [[Tech
 - **Other rooms render closed when you're outside:** roofs on, walls intact, so from the deck the lounge is a superstructure, not a cutaway. Confirm.
 - Doorway fade width: 1 m to start, maybe 0.5 m.
 - Whether fade to black holds up or dither is better.
-- The room opening (roof hidden, walls cut) still switches at the volume line. Does it pop in a doorway? If so, drive it with the doorway value too.
 - **Isolated rooms' windows** look onto the void. The glass glows with the loop clock's fog colour (art pass, see [[TODO]]). Real views out are in [[Ideas#The ship's look|Ideas]].
 - Global volumetric fog inside isolated rooms: keep it, or thin it there?
 - Shadows on the car deck as the decks above fade out. Hidden geometry stops casting shadows.

@@ -55,7 +55,7 @@ Design: [[Room visibility]].
 - [x] Walking into a wall should stop before if click isnt "reachable", within an acceptable margin
 - [x] Clicking the void outside rooms should path to the point closest in the current room
 - [x] Clicks on the hull from the decks above no longer walk down to the car deck behind it; from the car deck, clicks on or beside the hull by the stairs climb them.
-- [ ] The current room opens (roof hidden, camera-facing walls cut); other visible rooms render closed.
+- [x] The current room opens (roof hidden, camera-facing walls cut); other visible rooms render closed.
 - [x] Tune the car deck markers so the enclosed floor is visible before you need to click it. The stairs down are outer deck to their foot, and the fade runs over 3 m, ending 1 m before the enclosed part.
 
 **Later in the story**
