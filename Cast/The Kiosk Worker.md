@@ -35,4 +35,3 @@ Liked, but semi-open.
 - She might not be dead: a coma, not a death. The one soul who could still go back, and a candidate trap of mercy.
 - She's looped so long she knows every line on the ship but can't remember her own name.
 - She served at the Groomsman's brother's wedding and remembers the speech that never happened.
-- The lost-and-found box behind her counter is full of tickets in the player's name. "People keep handing these in."

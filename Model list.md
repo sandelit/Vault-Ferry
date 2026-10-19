@@ -2,7 +2,7 @@
 
 Every model the notes call for, as a shopping list for Blender sessions. Back to [[Art & Audio]].
 
-Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`). Everything else is a primitive stand-in or missing.
+Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`), the gun (`build_gun.py`), the cigarette and lighter (`build_cigarette.py`), the lounge's props (section 4). Built, not hooked up yet: the sobriety chip (`build_sobriety_chip.py`), the horn and its lever (`build_horn.py`), the toilet's fittings (`build_toilet_fittings.py`), the lounge and bridge doors (`build_ship_doors.py`). Everything else is a primitive stand-in or missing.
 
 ## How each one gets made
 
@@ -21,21 +21,19 @@ What [[TODO]] story 6 needs. Do these first.
 
 **[[Smoker - the gun]]**
 
-- [ ] **The gun.** A small handgun (type `?`), in her jacket pocket and in her hand at T+294. Replaces `Visual/Gun` on the stand-in; the muzzle flash needs an empty at the barrel's end.
+- [x] **The gun.** An old small pistol, in her jacket pocket and in her hand at T+294. Replaces `Visual/Gun` on the stand-in; the muzzle flash needs an empty at the barrel's end.
 - [ ] **The Smoker's jacket**, twice: worn, and draped over someone's shoulders at the railing (route B). The pocket is where the gun is taken from, so it wants a clear pocket shape.
-- [ ] **A cigarette and lighter**, for her lean at the railing. Tiny; the ember light already exists.
+- [x] **A cigarette and lighter**, for her lean at the railing; the lighter an old flip-top one. Tiny; the ember light already exists.
 
 **[[Groomsman - the toilet]]**
 
-- [ ] **The sobriety chip.** A coin with a raised ring and text, dropped on the lounge floor. Has to read when examined close up.
-- [ ] **His speech**, folded paper sheets from his pocket.
-- [ ] **His phone**, for the wedding photo.
+- [x] **The sobriety chip.** Bronze, the game's own design, nothing of AA's: on the front Charon poling his boat across the water under a crescent moon, a lantern at the prow; a Greek key round both rims; on the back the count (6 months for now) and a blank engraving panel for a future clue; a reeded edge. Made for the turn-it-over inspect view.
 - [x] **The toilet door**, on its hinge, with a lock and an engaged/vacant indicator (red/teal, the lamp's colours now). The doorway marker gives the size, 0.8 m wide. The door stays open-able by script, so the leaf is its own object.
 
 **[[Noise]]**
 
-- [ ] **The horn control** on the bridge console: a pull lever or button, pivot at its axle.
-- [ ] **The horn itself**, on the mast or the bridge roof, for the final minute and route A.
+- [x] **The horn control** on the bridge console: a pull lever or button, pivot at its axle.
+- [x] **The horn itself**, on the mast or the bridge roof, for the final minute and route A.
 
 **The cast stand-ins**, replacing the capsules. Each needs a decision first (below, Open): posed or rigged.
 
@@ -48,9 +46,9 @@ What [[TODO]] story 6 needs. Do these first.
 
 The shell has openings and no doors, and every one leaks a spill of floor for now ([[Room visibility]]). Each door: frame, leaf on its hinge pivot, handle, a window where it fits.
 
-- [ ] The lounge's doors to the [[Outer deck]], both sides.
+- [x] The lounge's door to the [[Outer deck]] (the shell has one, on the left).
 - [x] The toilet door (above).
-- [ ] The door from the [[Lounge roof]] into the [[Bridge]].
+- [x] The door from the [[Lounge roof]] into the [[Bridge]].
 - [ ] A heavy steel door with dogs (lever clamps) for the stairs down to the [[Car deck]], if it gets one.
 
 ## 3. The rest of the cast
@@ -70,19 +68,19 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 **[[Lounge]]** (the shell has the kiosk block, seating, tables, pillars; the chairs and armchair are primitive scenes in `ferry/props/`)
 
-- [ ] **The kiosk**, properly: counter, till, coffee machine, cups, a menu board, a display fridge. The cups need to be separate objects: they slide in the final minute.
-- [ ] **The bleeding heart plant** in its pot, on the counter. Drooping heart-shaped flowers on arching stems: the one organic hero prop. See [[Bleeding Heart]].
-- [ ] **A vending coffee machine** (pillar 1 names it).
-- [ ] **The lounge chair**, replacing `props/chair.tscn`: chrome frame, padded seat. Loose, so no collision in the GLB.
-- [ ] **The Elder's armchair**, replacing `props/elder_chair.tscn`, sized for `Elder.glb`.
-- [ ] **The scarf**, already enormous: a stripe per loop, so it's built from repeated stripe segments the game can add one at a time from `loop_count`, trailing from her needles onto the floor.
-- [ ] **Wall sconces**, the fixtures for the sconce lights the import places.
-- [ ] **Pedestal tables and booths**, if the shell's blocks don't hold up close.
-- [ ] **Potted plants** besides the bleeding heart, so it doesn't stand out as the only one.
+- [x] **The kiosk**, properly: counter, till, coffee machine, cups, a menu board, a display fridge. The cups need to be separate objects: they slide in the final minute.
+- [x] **The bleeding heart plant** in its pot, on the counter. Drooping heart-shaped flowers on arching stems: the one organic hero prop. See [[Bleeding Heart]].
+- [x] **A vending coffee machine** (pillar 1 names it).
+- [x] **The lounge chair**, replacing `props/chair.tscn`: chrome frame, padded seat. Loose, so no collision in the GLB.
+- [x] **The Elder's armchair**, replacing `props/elder_chair.tscn`, sized for `Elder.glb`.
+- [x] **The scarf**, already enormous: a stripe per loop, so it's built from repeated stripe segments the game can add one at a time from `loop_count`, trailing from her needles onto the floor.
+- [x] **Wall sconces**, the fixtures for the sconce lights the import places.
+- [x] **Pedestal tables and booths**, if the shell's blocks don't hold up close.
+- [x] **Potted plants** besides the bleeding heart, so it doesn't stand out as the only one.
 
 **[[Toilet]]** (the shell has the fixtures)
 
-- [ ] Sink and mirror, paper dispenser, bin, hand dryer, a grab rail. Small and cramped, a few hundred triangles each.
+- [x] Sink and mirror, paper dispenser, bin, hand dryer, a grab rail (and the bowl and cistern, replacing the shell's blocks). Small and cramped, a few hundred triangles each.
 
 **[[Outer deck]]** (liferaft canisters and props are in the shell's dressing, not exported)
 
@@ -99,7 +97,7 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 - [ ] **The wheel** (or the small helm a ferry this size has), the captain's chair, the chart table.
 - [ ] **Henrik's logbook**, open and closed.
-- [ ] **The horn control** (above).
+- [x] **The horn control** (above).
 - [ ] **Instruments** for the console: radar screen, radio handset, throttles.
 
 **[[Car deck]]** (the shell has markings, casings and the hidden panel block)
@@ -117,9 +115,8 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for fun or for a pitch, and leave the design as it is.
 
-- [ ] The lost-and-found box, full of identical tickets.
 - [ ] The spinning top on a lounge table.
-- [ ] The Deckhand's booth and his coin tin.
+- [ ] The Deckhand's booth.
 - [ ] Gulls on the railing, perched and facing one way.
 - [ ] Bridge binoculars and the PA microphone.
 - [ ] Empty lifeboats drifting in the fog (the lifeboat, dropped and swamped: a variant, not a new model).

@@ -31,7 +31,6 @@ The main passenger lounge. Where every loop starts.
 
 ## Ideas
 
-- A lost-and-found box full of identical tickets in the player's name.
 - A spinning top on a table that never falls; knock it over and it's spinning again next loop.
 
 ## Build notes

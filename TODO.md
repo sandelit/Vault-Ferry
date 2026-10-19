@@ -29,6 +29,7 @@ _As the player, what I learned last loop lets me change this one._
 - [x] Click an object or person to interact: examine, talk, pick up, use. One verb per thing, acted on arrival; hovering names it; lines over the speaker's head. Placeholder lines on the four souls, the chairs, the panel, the lifeboat and its lever, and a cup to take on the kiosk counter.
 - [x] Inventory for stateful items (the gun). A strip along the bottom; click an item to hear what it is, drag it onto a thing to use it there; the railing throws anything overboard. The gun itself comes with its chain.
 - [ ] A minimal dialogue system: lines, choices, options unlocked by facts, and setting facts. Placeholder text is fine.
+- [ ] Inspect, Resident Evil style: examining a clue item (an inventory item, or one picked up from the world) brings its model up in the middle of the screen to turn over by dragging, both faces and the edge, with its line under it. The sobriety chip first.
 
 **[[Smoker - the gun]]**
 
@@ -51,16 +52,7 @@ _As the player, what I learned last loop lets me change this one._
 
 
 ## Unspecified
-- [x] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not) (a faint glow and thin outline, pale on hover, orange once clicked; pointing-hand cursor)
-- [x] One option interactables should not show the menu, instead just do the thing immediately (everything but the railing has one)
-- [x] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them. (They're solid now, and baked into the navmesh on the first load.)
-- [x] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk) (it shows the thing's name)
-- [x] Hide captains bridge roof antenna radar thing when roof is hidden.
-- [x] Captains bridge<-> Lounge roof volume are wrong. captains brdige should be when you go through door, not when you go up the stairs
-- [x] Hiding of captains bridge roof needs to be gradual as well
-- [x] Hook up the toilet door model (`ship/toilet_door/ToiletDoor.glb`, from `art/tools/build_toilet_door.py`): `toilet_door.gd` instances it on the doorway marker in place of its box lamp, recolours `ToiletDoor_Lamp` (teal free, red taken) and swings `ToiletDoor_Leaf` open into the toilet when someone goes in or out, turning `ToiletDoor_Lock` when it's locked.
-- [x] Hook up the gun model (`art/Gun.glb`, from `art/tools/build_gun.py`; copy it to `cast/smoker/`) in place of the Smoker's `Visual/Gun` box: the muzzle flash goes on `Gun_Muzzle`, and when she fires `Gun_Slide` kicks back and returns and `Gun_Hammer` drops. Life size, it's smaller than the box; scale it up if it doesn't read. The same for her cigarette and lighter (`art/Cigarette.glb`): the cigarette's `Cigarette_Ember` in place of the `Visual/Ember` sphere, the lighter's `Lighter_Lid` flipping open and `Lighter_Flame` shown while she lights up. (Gun ×1.8, cigarette and lighter ×2 to read at game scale; she lights up as her lean starts and every 120 s after.)
-- [x] Hook up the lounge's props (`art/`: `Kiosk`, `BleedingHeart`, `VendingMachine`, `LoungeChair`, `ElderArmchair`, `Scarf`, `Sconce`, `LoungeTables`, `PottedPlants`; each builder's docstring says where it goes). The kiosk and the tables replace shell blocks, so those move to the greybox's `DRESSING`; the sconces go on the sconce light markers; the scarf shows `loop_count` of its `Scarf_Stripe` pieces; the kiosk cups slide in the final minute. (Placed by `prop` markers from the greybox; the vending machine on the front wall right of the kiosk, the fig in the front right corner, the bush against the right wall where the curve begins, the snake plant by the left door.)
+- [ ] Hook up the toilet's fittings (`art/ToiletFittings.glb`: in the ship's axes, under the toilet at identity; the bowl replaces the shell's `Toilet_Fixtures`, so that moves to `DRESSING`; the bowl, rail and dispenser are on the cut-away left wall) and the doors (`art/ShipDoors.glb`: `LoungeDoor` on the lounge's doorway marker at identity, `BridgeDoor` in the wheelhouse's aft wall; both swing into their room on `<Door>_Leaf`, and the lounge door's leak spill can go once it's shut).
 ## Parked
 
 Not needed for the slice:

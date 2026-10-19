@@ -16,7 +16,7 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 
 | Name | Set by | Where / when | Read by | Status |
 | --- | --- | --- | --- | --- |
-| `loop_count` | `LoopManager`, each reset | — | The Elder's scarf; ideas: coin tin, lifeboats in the fog, the Elder's lines | in use |
+| `loop_count` | `LoopManager`, each reset | — | The Elder's scarf; ideas: lifeboats in the fog, the Elder's lines | in use |
 
 ## World flags
 

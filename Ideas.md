@@ -16,9 +16,7 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 
 - **Keen: The scarf is already enormous on loop one.** See [[The Elder]].
 - **Maybe: Empty lifeboats in the fog.** Each lifeboat run leaves one behind. Late on, the fog lifts or the bridge binoculars show dozens drifting. The Triangle lockets-and-gulls moment, caused by the player.
-- **Maybe: Lost-and-found tickets** in the player's name. See [[The Kiosk Worker]].
 - **Maybe: The gulls on the rail.** See [[Outer deck]].
-- **Maybe: Coin tin** in the Deckhand's booth, one coin per loop.
 
 ## End of the loop
 

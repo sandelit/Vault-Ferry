@@ -21,7 +21,7 @@ Dead, and doesn't know it. Who they were and how they died is open.
 ## Leaning (not locked): left behind
 
 - A passenger on [[Captain Henrik]]'s real ship, left behind when he took the lifeboat. Waiting on that deck ever since.
-- **Clues:** the lost-and-found tickets in their name are for a different ship on a different date; every entry in Henrik's logbook has that date; Henrik avoids them all game; his vignette shows someone waving in the water.
+- **Clues:** every entry in Henrik's logbook has the same date; Henrik avoids them all game; his vignette shows someone waving in the water.
 - **The lifeboat rereads.** The player's own lifeboat run, motoring back to the ship at T+0, is what Henrik should have done.
 
 ## Echoes of yourself

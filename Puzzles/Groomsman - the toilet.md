@@ -48,3 +48,4 @@ None.
 
 - **Timings to verify.** The Businessman's break ends at T+280 and the shooting is at ~T+300. For route A to save him, he needs to be in the toilet at T+300, which means the player sends him there, not his own break.
 - How is the Groomsman woken? See [[Noise]].
+- **The chip can carry a clue.** Its back has a blank engraving panel under the count (6 months, a placeholder). What it says, if anything, isn't designed.
