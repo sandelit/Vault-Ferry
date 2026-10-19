@@ -7,7 +7,7 @@ tags: [room]
 
 # Lounge roof
 
-The connecting area on top of the lounge, with benches and stairs up to the bridge.
+The connecting area on top of the lounge, with benches and stairs up to the bridge. The landing at the top of those stairs, outside the wheelhouse door, is still the lounge roof: the [[Bridge]] starts at its door.
 
 **Connects to:** [[Lounge]], [[Bridge]], the walkway beside the crew block
 
