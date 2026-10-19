@@ -19,7 +19,7 @@ What the camera shows depends on the room the player is in.
 ## The three modes
 
 - **Isolated:** the current room at full visibility, everything else at 0.
-- **Open:** everything at full visibility, minus the room's hide list. The bridge's hide list is the bridge roof and the radar mast on it.
+- **Open:** everything at full visibility, minus the room's hide list. The bridge's hide list is the bridge roof and the radar mast on it. They fade out across the wheelhouse door as the bridge opens, like the walls, and back in as you leave.
 - **Gradient:** the car deck. Two markers along the ship's long axis, `fade_start` and `fade_end`. The rest of the ship fades from 1 to 0 as the player moves from one to the other (smoothstep on the player's position projected onto the axis). The stairs down from the outer deck are part of the outer deck's volume all the way to their foot, so the whole ship stays visible on them; the car deck starts as you step off. `fade_start` sits a few metres forward of the stair foot, `fade_end` 1 m aft of the enclosed part.
 
 **The lead on the car deck.** From the open rear, the decks above hide the enclosed floor, so the player can't click it. The fade has to be done before the player needs to click into the enclosed part, so `fade_end` sits at or slightly aft of where the enclosure starts. Tune by playing.
@@ -63,7 +63,7 @@ Per room, in its own collection (the per-room split is already planned in [[Tech
 - Walls: one object per wall, facing out of the room, so the camera-facing ones can be cut.
 - Custom properties: `mode` (`isolated`, `open`, `gradient`).
 - Car deck: `fade_start` and `fade_end` empties.
-- Doors out of isolated rooms: a `doorway` empty on the threshold, with the room on the other side (`to`) and the door's size. It faces out of its room.
+- Doors out of isolated rooms, and the wheelhouse door (for the roof's fade; it doesn't leak): a `doorway` empty on the threshold, with the room on the other side (`to`) and the door's size. It faces out of its room.
 - Bridge roof and radar mast: their own objects in the bridge's collection, named so the bridge can list them as hidden.
 
 
