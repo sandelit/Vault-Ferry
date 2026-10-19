@@ -9,7 +9,7 @@ What the camera shows depends on the room the player is in.
 | [[Toilet]]      | Isolated | The toilet, and the bit of lounge through its door. Everything else is black void.                                                                           |
 | [[Outer deck]]  | Open     | Everything.                                                                                                                                                  |
 | [[Lounge roof]] | Open     | Everything.                                                                                                                                                  |
-| [[Bridge]]      | Open     | Everything except the bridge roof.                                                                                                                           |
+| [[Bridge]]      | Open     | Everything except the bridge roof and the radar mast on it.                                                                                                  |
 | [[Car deck]]    | Gradient | At the open rear: everything. Walking forward into the enclosed part: everything except the car deck fades out, until it's a room in a void like the lounge. |
 
 - **The room you're in opens:** its roof is hidden and its camera-facing walls are cut. Every other visible room renders closed, as the outside of a ship. The lounge's and toilet's ceilings belong to the rooms above them, which are dark while you're inside; the bridge hides its own roof.
@@ -19,7 +19,7 @@ What the camera shows depends on the room the player is in.
 ## The three modes
 
 - **Isolated:** the current room at full visibility, everything else at 0.
-- **Open:** everything at full visibility, minus the room's hide list. The bridge's hide list is the bridge roof.
+- **Open:** everything at full visibility, minus the room's hide list. The bridge's hide list is the bridge roof and the radar mast on it.
 - **Gradient:** the car deck. Two markers along the ship's long axis, `fade_start` and `fade_end`. The rest of the ship fades from 1 to 0 as the player moves from one to the other (smoothstep on the player's position projected onto the axis). The stairs down from the outer deck are part of the outer deck's volume all the way to their foot, so the whole ship stays visible on them; the car deck starts as you step off. `fade_start` sits a few metres forward of the stair foot, `fade_end` 1 m aft of the enclosed part.
 
 **The lead on the car deck.** From the open rear, the decks above hide the enclosed floor, so the player can't click it. The fade has to be done before the player needs to click into the enclosed part, so `fade_end` sits at or slightly aft of where the enclosure starts. Tune by playing.
@@ -64,7 +64,7 @@ Per room, in its own collection (the per-room split is already planned in [[Tech
 - Custom properties: `mode` (`isolated`, `open`, `gradient`).
 - Car deck: `fade_start` and `fade_end` empties.
 - Doors out of isolated rooms: a `doorway` empty on the threshold, with the room on the other side (`to`) and the door's size. It faces out of its room.
-- Bridge roof: its own object, named so the bridge can list it as hidden.
+- Bridge roof and radar mast: their own objects in the bridge's collection, named so the bridge can list them as hidden.
 
 
 ## Open

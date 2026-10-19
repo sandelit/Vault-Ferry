@@ -55,7 +55,7 @@ _As the player, what I learned last loop lets me change this one._
 - [x] One option interactables should not show the menu, instead just do the thing immediately (everything but the railing has one)
 - [x] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them. (They're solid now, and baked into the navmesh on the first load.)
 - [x] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk) (it shows the thing's name)
-- [ ] Hide captains bridge roof antenna radar thing when roof is hidden.
+- [x] Hide captains bridge roof antenna radar thing when roof is hidden.
 - [ ] Captains bridge<-> Lounge roof volume are wrong. captains brdige should be when you go through door, not when you go up the stairs
 - [ ] Hiding of captains bridge roof needs to be gradual as well
 - [x] Hook up the toilet door model (`ship/toilet_door/ToiletDoor.glb`, from `art/tools/build_toilet_door.py`): `toilet_door.gd` instances it on the doorway marker in place of its box lamp, recolours `ToiletDoor_Lamp` (teal free, red taken) and swings `ToiletDoor_Leaf` open into the toilet when someone goes in or out, turning `ToiletDoor_Lock` when it's locked.
