@@ -33,7 +33,8 @@ Back to [[GDD]].
 - **Lines float over the speaker's head**, the player's remarks and (until dialogue) a soul's one line alike, and fade with the speaker's room.
 - **Walls don't block clicks on things.** The camera-facing walls are cut down but their collision isn't, so the click ray for things tests floors and the hull only. The railing stands in front of whoever is at it, so it gives way to a thing just behind it.
 - **A walking soul is followed** if it has moved off by the time the player gets there.
-- **Taking is world state.** A taken item hides and goes into the player's `held` list, and a reset brings it back.
+- **Taking is world state.** A taken item hides and goes into the player's `held` list, and a reset (or a jump) brings it back.
+- **The inventory is a strip** along the bottom of the screen, shown while the player holds anything. Click an item and the player says what it is; drag it onto a thing to use it there. A thing that doesn't take it gets a refusal on the spot, without the walk. The railing takes anything: overboard.
 
 ## Debug tools (build early)
 
