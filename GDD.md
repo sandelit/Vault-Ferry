@@ -64,6 +64,8 @@ Facts and world flags are booleans. Facts appear as dialogue options only with t
 - Hide and watch.
 - **Late game:** roll the loop clock back or forward, once the player has the clock in the [[Deckhand's panel]].
 
+**One click, one verb.** Every thing does exactly one thing, so a click is enough: a person talks, a loose item is taken, a fixture is worked, and anything else gets a remark from the player (examining). Hovering names the thing. The railing is the one exception, with a choice of lean or jump. Using an item on something is a drag from the inventory.
+
 **Diegetic shortcuts**
 
 - Gaze at the railing to fast-forward.

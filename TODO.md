@@ -26,7 +26,7 @@ _As the player, what I learned last loop lets me change this one._
 
 **Verbs first**
 
-- [ ] Click an object or person to interact: examine, talk, pick up, use.
+- [x] Click an object or person to interact: examine, talk, pick up, use. One verb per thing, acted on arrival; hovering names it; lines over the speaker's head. Placeholder lines on the four souls, the chairs, the panel, the lifeboat and its lever, and a cup to take on the kiosk counter.
 - [ ] Inventory for stateful items (the gun).
 - [ ] A minimal dialogue system: lines, choices, options unlocked by facts, and setting facts. Placeholder text is fine.
 
@@ -52,9 +52,9 @@ _As the player, what I learned last loop lets me change this one._
 
 ## Unspecified
 - [ ] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not)
-- [ ] One option interactables should not show the menu, instead just do the thing immediately 
+- [x] One option interactables should not show the menu, instead just do the thing immediately (everything but the railing has one)
 - [ ] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them.
-- [ ] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk)
+- [x] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk) (it shows the thing's name)
 - [ ] Hide captains bridge roof antenna radar thing when roof is hidden.
 - [ ] Captains bridge<-> Lounge roof volume are wrong. captains brdige should be when you go through door, not when you go up the stairs
 - [ ] Hiding of captains bridge roof needs to be gradual as well

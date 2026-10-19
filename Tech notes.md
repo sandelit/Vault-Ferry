@@ -26,6 +26,15 @@ Back to [[GDD]].
 - **The toilet door's state follows who is inside**: free, occupied, or locked once someone bolts it. A schedule that puts the Businessman in the toilet is all it takes to occupy it. Until there are door meshes, a lamp beside the door shows it and an invisible blocker keeps the player out while it's taken.
 - **Where a soul is, is a function of the loop second.** Each frame it works out which entry applies, where that entry started and how far along its path it is. No physics walking, so ×10 can't make anyone overshoot, and every loop is identical. Souls don't push against the player or each other.
 
+## Interaction
+
+- **One thing, one verb.** Every clickable thing is an `Interactable` area with a single verb (talk, take, use, remark), so a click walks the player over and it acts on arrival, with no menu. The railing is the exception: lean or jump, from a small menu.
+- **Hovering names the thing** by the cursor. No highlight yet.
+- **Lines float over the speaker's head**, the player's remarks and (until dialogue) a soul's one line alike, and fade with the speaker's room.
+- **Walls don't block clicks on things.** The camera-facing walls are cut down but their collision isn't, so the click ray for things tests floors and the hull only. The railing stands in front of whoever is at it, so it gives way to a thing just behind it.
+- **A walking soul is followed** if it has moved off by the time the player gets there.
+- **Taking is world state.** A taken item hides and goes into the player's `held` list, and a reset brings it back.
+
 ## Debug tools (build early)
 
 - Overlay showing the current second, `loop_count` and the set flags (F1 hides it).
