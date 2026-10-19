@@ -53,13 +53,14 @@ _As the player, what I learned last loop lets me change this one._
 ## Unspecified
 - [x] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not) (a faint glow and thin outline, pale on hover, orange once clicked; pointing-hand cursor)
 - [x] One option interactables should not show the menu, instead just do the thing immediately (everything but the railing has one)
-- [ ] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them.
+- [x] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them. (They're solid now, and baked into the navmesh on the first load.)
 - [x] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk) (it shows the thing's name)
 - [ ] Hide captains bridge roof antenna radar thing when roof is hidden.
 - [ ] Captains bridge<-> Lounge roof volume are wrong. captains brdige should be when you go through door, not when you go up the stairs
 - [ ] Hiding of captains bridge roof needs to be gradual as well
 - [x] Hook up the toilet door model (`ship/toilet_door/ToiletDoor.glb`, from `art/tools/build_toilet_door.py`): `toilet_door.gd` instances it on the doorway marker in place of its box lamp, recolours `ToiletDoor_Lamp` (teal free, red taken) and swings `ToiletDoor_Leaf` open into the toilet when someone goes in or out, turning `ToiletDoor_Lock` when it's locked.
 - [ ] Hook up the gun model (`art/Gun.glb`, from `art/tools/build_gun.py`; copy it to `cast/smoker/`) in place of the Smoker's `Visual/Gun` box: the muzzle flash goes on `Gun_Muzzle`, and when she fires `Gun_Slide` kicks back and returns and `Gun_Hammer` drops. Life size, it's smaller than the box; scale it up if it doesn't read. The same for her cigarette and lighter (`art/Cigarette.glb`): the cigarette's `Cigarette_Ember` in place of the `Visual/Ember` sphere, the lighter's `Lighter_Lid` flipping open and `Lighter_Flame` shown while she lights up.
+- [ ] Hook up the lounge's props (`art/`: `Kiosk`, `BleedingHeart`, `VendingMachine`, `LoungeChair`, `ElderArmchair`, `Scarf`, `Sconce`, `LoungeTables`, `PottedPlants`; each builder's docstring says where it goes). The kiosk and the tables replace shell blocks, so those move to the greybox's `DRESSING`; the sconces go on the sconce light markers; the scarf shows `loop_count` of its `Scarf_Stripe` pieces; the kiosk cups slide in the final minute.
 ## Parked
 
 Not needed for the slice:
