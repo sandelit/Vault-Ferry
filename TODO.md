@@ -51,7 +51,7 @@ _As the player, what I learned last loop lets me change this one._
 
 
 ## Unspecified
-- [ ] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not)
+- [x] Interactable objects should highlight the objects when hovered and clicked (eg. player hovers railing, it highlights, then player clicks and it highlights in different way ) (this may or may not be combined with a cursor change, depending on if it feels good or not) (a faint glow and thin outline, pale on hover, orange once clicked; pointing-hand cursor)
 - [x] One option interactables should not show the menu, instead just do the thing immediately (everything but the railing has one)
 - [ ] Loose props (the lounge chairs, the Elder's armchair) have no collision, since the navmesh is baked from the GLB alone and a solid chair stops paths through it. Make paths go round them.
 - [x] The interactable objects hovered should show tooltip with the verb/action (if theres only 1 I think, listing multiple would probably not be graet idk) (it shows the thing's name)

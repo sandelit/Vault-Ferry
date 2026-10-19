@@ -29,7 +29,7 @@ Back to [[GDD]].
 ## Interaction
 
 - **One thing, one verb.** Every clickable thing is an `Interactable` area with a single verb (talk, take, use, remark), so a click walks the player over and it acts on arrival, with no menu. The railing is the exception: lean or jump, from a small menu.
-- **Hovering names the thing** by the cursor. No highlight yet.
+- **Hovering names the thing** by the cursor and lights it up: a faint glow and a thin outline, pale on hover, orange once clicked (flashing as it's clicked, held while the player walks over). The cursor turns to a pointing hand. The railing lights a bar along its handrail.
 - **Lines float over the speaker's head**, the player's remarks and (until dialogue) a soul's one line alike, and fade with the speaker's room.
 - **Walls don't block clicks on things.** The camera-facing walls are cut down but their collision isn't, so the click ray for things tests floors and the hull only. The railing stands in front of whoever is at it, so it gives way to a thing just behind it.
 - **A walking soul is followed** if it has moved off by the time the player gets there.
