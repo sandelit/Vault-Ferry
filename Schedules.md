@@ -21,5 +21,6 @@ Nothing after ~T+300 happens in the baseline, because the shooting resets the lo
 
 - **The Groomsman** wakes only to a loud noise ([[Noise]]). Then he bolts for the toilet, or for the railing on the outer deck if the toilet is taken. See [[Groomsman - the toilet]].
 - **The Deckhand** opens the panel only when he thinks nobody is watching. See [[Deckhand's panel]].
-- **The Smoker** drapes her jacket over the Groomsman when he comes to the railing.
+- **The Smoker** drapes her jacket over the Groomsman when he comes to the railing, and comes back for the gun in its pocket when her aim is due. If the Businessman is in the toilet when she'd shoot, she gives up and goes back to the railing.
+- **The Businessman** turns back from a taken or locked toilet and carries on pacing.
 - **The player** wakes in the lounge at T+0.

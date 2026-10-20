@@ -19,7 +19,7 @@ Regional director. Died of a heart attack in the middle of writing an email. His
 ## On the ship
 
 - Paces the [[Lounge]] and the kiosk.
-- Toilet break T+240–280, then back to pacing.
+- Toilet break T+240–280, then back to pacing. If the [[Toilet]] is taken or locked, he turns back at the door.
 - Shot by the Smoker at ~T+300, every loop.
 
 ## Clues

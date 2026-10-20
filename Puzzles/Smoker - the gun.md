@@ -32,8 +32,8 @@ Talk to her (partner killed by corporate negligence) and to him (regional direct
 
 ## Loop solutions
 
-- **Take the gun.** It's in her jacket. One route: when the Groomsman comes to the railing, she drapes the jacket over him (see [[Groomsman - the toilet]], route B).
-- **Send him to the toilet** before T+300. Saves him this loop only.
+- **Take the gun.** It's in her jacket. When the Groomsman comes to the railing, she drapes the jacket over him (see [[Groomsman - the toilet]]). When her aim is due she comes back to him for the gun, so it has to be taken before then.
+- **Send him to the toilet** before T+300. She can't reach him there, gives up and goes back to the railing. Saves him this loop only.
 
 ## Routes
 

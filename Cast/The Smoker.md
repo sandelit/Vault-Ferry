@@ -21,6 +21,8 @@ Her partner was killed through corporate negligence: [[The Businessman]]'s compa
 - At the railing on the [[Outer deck]].
 - Every loop at ~T+300 she walks into the [[Lounge]] and shoots the Businessman. The loop resets.
 - The gun is in her jacket.
+- Drapes her jacket over anyone being sick at the railing near her, and comes back for the gun when it's time.
+- Can't reach the Businessman in the [[Toilet]]: she gives up and goes back to the railing.
 
 ## Clues
 

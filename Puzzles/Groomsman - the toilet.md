@@ -46,4 +46,5 @@ None.
 
 ## Open
 
+- **Sending the Businessman.** How the player gets him into the toilet isn't designed. Once he's there, he stays about a minute, then goes back to pacing.
 - **The chip can carry a clue.** Its back has a blank engraving panel under the count (6 months, a placeholder). What it says, if anything, isn't designed.
