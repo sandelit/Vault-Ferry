@@ -33,8 +33,8 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | `smoker_opened_up`                | Talking to the Smoker                                       | Outer deck, before she leaves at ~T+300                        | Smoker ↔ Businessman connection | in use   |
 | `businessman_name`                | Talking to the Businessman                                  | Lounge, before ~T+300 and outside his toilet break (T+240–280) | Smoker ↔ Businessman connection | in use   |
 | `henrik_takes_lifeboat_witnessed` | Watching Henrik leave at ~T+380                             | Outer deck, ~T+380. Only once the shooting is prevented        | Henrik dialogue                 | in use   |
-| `smoker_partner_company`          | Connecting her story to his company                         | Anywhere, once both halves are known                           | Smoker and Businessman dialogue | proposed |
-| `sobriety_chip_seen`              | Picking up or examining the chip                            | Wherever the Groomsman drops it, after he's woken              | Groomsman dialogue              | proposed |
+| `smoker_partner_company`          | Connecting her story to his company                         | Anywhere, once both halves are known                           | Smoker and Businessman dialogue | in use   |
+| `sobriety_chip_seen`              | Picking up or examining the chip                            | Wherever the Groomsman drops it, after he's woken              | Groomsman dialogue              | in use   |
 | `deckhand_panel_seen`             | Watching from hiding on the car deck ([[Deckhand's panel]]) | Car deck, hidden behind the boxes, T+?                         | Deckhand dialogue               | proposed |
 | `panel_opened`                    | Opening the panel                                           | Car deck, with the screwdriver, T+?                            | Deckhand and Elder dialogue     | proposed |
 

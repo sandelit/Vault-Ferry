@@ -30,7 +30,8 @@ Back to [[GDD]].
 
 - **One thing, one verb.** Every clickable thing is an `Interactable` area with a single verb (talk, take, use, remark), so a click walks the player over and it acts on arrival, with no menu. The railing is the exception: lean or jump, from a small menu.
 - **Hovering names the thing** by the cursor and lights it up: a faint glow and a thin outline, pale on hover, orange once clicked (flashing as it's clicked, held while the player walks over). The cursor turns to a pointing hand. The railing lights a bar along its handrail.
-- **Lines float over the speaker's head**, the player's remarks and (until dialogue) a soul's one line alike, and fade with the speaker's room.
+- **Lines float over the speaker's head**, the player's remarks, a soul's one line and dialogue alike, and fade with the speaker's room.
+- **Dialogue is a text file per soul**, nodes of lines, choices, facts to set and jumps, any of them behind conditions (facts, world flags, or the soul's own state this loop, like the Smoker's missing gun). The loop clock stands still while you talk: everything aboard is a function of it, so the ship waits, and a conversation can't make you miss a beat.
 - **Walls don't block clicks on things.** The camera-facing walls are cut down but their collision isn't, so the click ray for things tests floors and the hull only. The railing stands in front of whoever is at it, so it gives way to a thing just behind it.
 - **A walking soul is followed** if it has moved off by the time the player gets there.
 - **Taking is world state.** A taken item hides and goes into the player's `held` list, and a reset (or a jump) brings it back.

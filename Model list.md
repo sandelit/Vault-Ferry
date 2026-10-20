@@ -131,6 +131,7 @@ What any ferry has on its walls, which no note asks for but every room needs to 
 - [x] **Light fixtures** for the light markers that aren't sconces (`build_light_fixtures.py`): the deck lanterns on posts, a caged bulkhead lamp over the crew and wheelhouse doors, the car deck's fluorescent battens and stern floodlights, the lounge's pendants over the round tables, the toilet's ceiling light. Each sits on its marker at identity, its glow its own material.
 - [x] **Lounge clutter** (`build_lounge_clutter.py`): a folded newspaper, a takeaway cup, a holdall, a furled umbrella, a paperback left face down. For the seats, tables and floor, so the lounge looks lived in.
 - [x] **Car deck services** (`build_car_deck_services.py`): 4 m sections of pipe run, cable tray and drencher line to repeat along the ceiling, a wall vent fan (its blades turn) and the car deck's sign, NO SMOKING over PASSENGERS ARE NOT PERMITTED ON THE CAR DECK DURING THE CROSSING.
+- [x] **Deck fittings** (`build_deck_fittings.py`): the slatted deck bench (for the lounge roof's benches and the crew's), the mushroom vents, a deck locker (its lid opens) and the landing's searchlight (its head turns and tilts), models for the shell's stand-in blocks.
 
 ## Open
 
