@@ -128,6 +128,7 @@ From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for 
 What any ferry has on its walls, which no note asks for but every room needs to read as a ship.
 
 - [x] **The safety kit** (`build_safety_kit.py`): a fire extinguisher in its bracket, a fire hose cabinet (its glass door opens), an evacuation plan, the muster station sign, a wall bin. All wall-mounted the same way, so each goes on a wall marker.
+- [x] **Light fixtures** for the light markers that aren't sconces (`build_light_fixtures.py`): the deck lanterns on posts, a caged bulkhead lamp over the crew and wheelhouse doors, the car deck's fluorescent battens and stern floodlights, the lounge's pendants over the round tables, the toilet's ceiling light. Each sits on its marker at identity, its glow its own material.
 
 ## Open
 
