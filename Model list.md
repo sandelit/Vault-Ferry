@@ -120,7 +120,7 @@ From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for 
 - [x] Gulls on the railing, perched and facing one way (`build_gull.py`: one gull, its head turning on its own pivot, so a rail of them can all look at the player).
 - [x] Bridge binoculars and the PA microphone (`build_bridge_extras.py`).
 - [ ] Empty lifeboats drifting in the fog (the lifeboat, dropped and swamped: a variant, not a new model).
-- [ ] The Elder's rowboat, for ending A, with oars on their pivots.
+- [x] The Elder's rowboat, for ending A, with oars on their pivots (`build_rowboat.py`: clinker-built, a lantern at the prow as on the chip).
 - [ ] A distant shore and harbour lights, as a silhouette strip.
 
 ## Open
