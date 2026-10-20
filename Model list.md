@@ -121,7 +121,7 @@ From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for 
 - [x] Bridge binoculars and the PA microphone (`build_bridge_extras.py`).
 - [ ] Empty lifeboats drifting in the fog (the lifeboat, dropped and swamped: a variant, not a new model).
 - [x] The Elder's rowboat, for ending A, with oars on their pivots (`build_rowboat.py`: clinker-built, a lantern at the prow as on the chip).
-- [ ] A distant shore and harbour lights, as a silhouette strip.
+- [x] A distant shore and harbour lights, as a silhouette strip (`build_shore.py`: the lights their own object, to bring up).
 
 ## Open
 
