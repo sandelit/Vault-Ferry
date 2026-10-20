@@ -115,7 +115,7 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for fun or for a pitch, and leave the design as it is.
 
-- [ ] The spinning top on a lounge table.
+- [x] The spinning top on a lounge table (`build_spinning_top.py`).
 - [ ] The Deckhand's booth.
 - [x] Gulls on the railing, perched and facing one way (`build_gull.py`: one gull, its head turning on its own pivot, so a rail of them can all look at the player).
 - [x] Bridge binoculars and the PA microphone (`build_bridge_extras.py`).
