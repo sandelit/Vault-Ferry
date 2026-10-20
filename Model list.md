@@ -123,6 +123,12 @@ From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for 
 - [x] The Elder's rowboat, for ending A, with oars on their pivots (`build_rowboat.py`: clinker-built, a lantern at the prow as on the chip).
 - [x] A distant shore and harbour lights, as a silhouette strip (`build_shore.py`: the lights their own object, to bring up).
 
+## 6. Ship dressing
+
+What any ferry has on its walls, which no note asks for but every room needs to read as a ship.
+
+- [x] **The safety kit** (`build_safety_kit.py`): a fire extinguisher in its bracket, a fire hose cabinet (its glass door opens), an evacuation plan, the muster station sign, a wall bin. All wall-mounted the same way, so each goes on a wall marker.
+
 ## Open
 
 - Do the lounge chairs and armchair stay loose scenes, or move into the shell once their collision is solved? See [[TODO]].
