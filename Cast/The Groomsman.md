@@ -19,7 +19,7 @@ Was supposed to give the speech at his brother's wedding. Drank instead, and die
 
 ## On the ship
 
-- Asleep in the [[Lounge]] until a loud noise wakes him.
+- Asleep in the [[Lounge]] until a loud noise wakes him: any blast of the horn, the final minute's alarm too.
 - Then he bolts for the [[Toilet]] to throw up, or the railing on the [[Outer deck]] if the toilet is taken.
 - Drops a sobriety chip as he runs.
 
@@ -39,7 +39,6 @@ Was supposed to give the speech at his brother's wedding. Drank instead, and die
 
 - His resolution is hearing his own speech. The loud noise that wakes him could *be* the speech, played over the bridge PA.
 - [[The Kiosk Worker]] served at the wedding and remembers the speech that never happened.
-- During the sinking, he's too drunk to notice.
 
 ## Open
 

@@ -10,7 +10,7 @@ Nothing after ~T+300 happens in the baseline, because the shooting resets the lo
 | [[The Deckhand]] | [[Car deck]], on patrol; opens the panel when unwatched, T+? | patrol | patrol | patrol | patrol | ? (idea: pulls on his gloves) |
 | [[The Businessman]] | Lounge, pacing | [[Toilet]], break | Lounge, pacing | shot in the lounge | ? | ? |
 | [[The Smoker]] | [[Outer deck]], at the railing | railing | railing | walks into the lounge and shoots him | ? | ? |
-| [[The Groomsman]] | Lounge, asleep | asleep | asleep | asleep | asleep | ? (idea: too drunk to notice) |
+| [[The Groomsman]] | Lounge, asleep | asleep | asleep | asleep | asleep | woken by the general alarm, if still asleep |
 | [[Captain Henrik]] | [[Bridge]], at the wheel | wheel | wheel | wheel | wheel | ~T+380: flees in the lifeboat |
 | [[The Kiosk Worker]] | Lounge, behind the counter | counter | counter | counter | counter | ? |
 | [[The Joyrider]] | Car deck, in his car, music blasting | car | car | car | car | ? |

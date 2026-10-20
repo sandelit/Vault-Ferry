@@ -21,14 +21,14 @@ tags: [chain]
 
 ## The problem
 
-Wake the Groomsman and he bolts into the toilet and locks himself in: a dead end for that loop. He drops a sobriety chip as he runs, which raises the question: how do I keep him out of the toilet?
+Any blast of the horn wakes the Groomsman, at any second, and he bolts into the toilet and locks himself in: a dead end for that loop. He drops a sobriety chip as he runs, whether or not the toilet turns out to be free, which raises the question: how do I keep him out of the toilet?
 
 ## Loop solution
 
-The toilet has to be occupied when he wakes. He finds it locked and runs to the railing to throw up instead. Two routes, so the player can't hard-lock:
+The toilet has to be occupied when he gets to it. He bangs on the door, whoever is inside, gives up and goes to the railing to throw up instead. Two routes, so the player can't hard-lock:
 
 - **Route A: the Businessman.** Get the Businessman into the toilet (his own break is T+240–280), then wake the Groomsman. **The click:** the move that reroutes the Groomsman also takes the Businessman out of the Smoker's reach. Saving his life, maybe.
-- **Route B: the player.** Hide in the toilet yourself. The Groomsman bangs on the door, gives up and goes to the railing. At the railing, the Smoker drapes her jacket over him, and the gun is in the pocket. Feeds [[Smoker - the gun]].
+- **Route B: the player.** Hide in the toilet yourself. At the railing, the Smoker drapes her jacket over him, and the gun is in the pocket. Feeds [[Smoker - the gun]].
 
 ## Routes
 
@@ -46,6 +46,4 @@ None.
 
 ## Open
 
-- **Timings to verify.** The Businessman's break ends at T+280 and the shooting is at ~T+300. For route A to save him, he needs to be in the toilet at T+300, which means the player sends him there, not his own break.
-- How is the Groomsman woken? See [[Noise]].
 - **The chip can carry a clue.** Its back has a blank engraving panel under the count (6 months, a placeholder). What it says, if anything, isn't designed.

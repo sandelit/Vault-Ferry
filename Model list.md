@@ -2,7 +2,7 @@
 
 Every model the notes call for, as a shopping list for Blender sessions. Back to [[Art & Audio]].
 
-Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`), the gun (`build_gun.py`), the cigarette and lighter (`build_cigarette.py`), the lounge's props (section 4). Built, not hooked up yet: the sobriety chip (`build_sobriety_chip.py`), the horn and its lever (`build_horn.py`), the toilet's fittings (`build_toilet_fittings.py`), the lounge and bridge doors (`build_ship_doors.py`). Everything else is a primitive stand-in or missing.
+Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`), the gun (`build_gun.py`), the cigarette and lighter (`build_cigarette.py`), the lounge's props (section 4), the sobriety chip (`build_sobriety_chip.py`), the horn and its lever (`build_horn.py`). Built, not hooked up yet: the toilet's fittings (`build_toilet_fittings.py`), the lounge and bridge doors (`build_ship_doors.py`), the outer deck's gear (`build_deck_gear.py`), the bridge's fittings (`build_bridge_fittings.py`). Everything else is a primitive stand-in or missing.
 
 ## How each one gets made
 
@@ -35,7 +35,7 @@ What [[TODO]] story 6 needs. Do these first.
 - [x] **The horn control** on the bridge console: a pull lever or button, pivot at its axle.
 - [x] **The horn itself**, on the mast or the bridge roof, for the final minute and route A.
 
-**The cast stand-ins**, replacing the capsules. Each needs a decision first (below, Open): posed or rigged.
+**The cast stand-ins**, replacing the capsules. All rigged, built on one base NPC for a shared style (the spike in [[TODO]] comes first): one shared walk and idle to start, each soul's own walk later (the Groomsman's hungover dash holding it in, the Businessman's stressed pacing, the Smoker's determined steps), and the player's the smoothest, as they're on screen all the time. Clothes are modelled on the body, except the Smoker's jacket, which comes off.
 
 - [ ] **[[The Smoker]]**: standing, leaning on a rail, aiming.
 - [ ] **[[The Businessman]]**: pacing, with his briefcase and phone. There's a `businessman.png` in `~/Pictures` to check.
@@ -84,9 +84,9 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 **[[Outer deck]]** (liferaft canisters and props are in the shell's dressing, not exported)
 
-- [ ] **The liferaft canisters** on their cradles, as a game model.
-- [ ] **A life ring** on a bracket, and a standing ashtray or bin by the Smoker's spot.
-- [ ] **Bollards and coiled rope** at the rear.
+- [x] **The liferaft canisters** on their cradles, as a game model.
+- [x] **A life ring** on a bracket
+- [x] **Bollards and coiled rope** at the rear.
 
 **[[Lounge roof]]** (benches and the lifejacket chest are in the shell)
 
@@ -95,10 +95,10 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 **[[Bridge]]** (the shell has the console and a radar on the roof)
 
-- [ ] **The wheel** (or the small helm a ferry this size has), the captain's chair, the chart table.
+- [x] **The wheel** (or the small helm a ferry this size has), the captain's chair, the chart table.
 - [ ] **Henrik's logbook**, open and closed.
 - [x] **The horn control** (above).
-- [ ] **Instruments** for the console: radar screen, radio handset, throttles.
+- [x] **Instruments** for the console: radar screen, radio handset, throttles.
 
 **[[Car deck]]** (the shell has markings, casings and the hidden panel block)
 
@@ -125,5 +125,4 @@ From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for 
 
 ## Open
 
-- **Posed or rigged cast?** The Elder is a static model with one bobbing part, which works because she never moves. The others walk. Either one shared rig with a few clips (walk, stand, sit, lie), or posed static models that slide and bob like the stand-ins do now. Decide before building any of the walking cast.
 - Do the lounge chairs and armchair stay loose scenes, or move into the shell once their collision is solved? See [[TODO]].

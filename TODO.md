@@ -42,17 +42,20 @@ _As the player, what I learned last loop lets me change this one._
 **[[Groomsman - the toilet]]**
 
 - [ ] Settle the open design first: how he's woken (one [[Noise]] route is enough for the slice: the horn on the bridge?), how the player sends the Businessman to the toilet, and the T+280/T+300 timing.
-- [ ] Woken with the toilet free: he bolts in and locks it, dropping the sobriety chip (`sobriety_chip_seen`).
-- [ ] Woken with the toilet occupied: he goes to the railing to throw up.
-- [ ] Route A: the Businessman is in the toilet at T+300, so the Smoker can't reach him.
-- [ ] Route B: the player hides in the toilet; the Groomsman bangs on the door and gives up; at the railing the Smoker drapes her jacket over him.
+- [x] Woken with the toilet free: he bolts in and locks it, dropping the sobriety chip (`sobriety_chip_seen`). Any blast of the horn wakes him, the final minute's alarm too.
+- [x] Woken with the toilet occupied: he goes to the railing to throw up. He bangs on the door first, whoever is inside.
+- [ ] The Businessman finds the toilet locked at T+240 (the Groomsman woken earlier) and goes back to pacing, instead of walking in through the locked door.
+- [ ] The Smoker can't reach the Businessman while he's in the toilet.
+- [ ] The Smoker drapes her jacket over the Groomsman when he comes to the railing.
 
 **Done when** a new player can solve both chains across a few loops, and the empty-loop test still passes.
 
 
 
 ## Unspecified
-- [ ] Hook up the toilet's fittings (`art/ToiletFittings.glb`: in the ship's axes, under the toilet at identity; the bowl replaces the shell's `Toilet_Fixtures`, so that moves to `DRESSING`; the bowl, rail and dispenser are on the cut-away left wall) and the doors (`art/ShipDoors.glb`: `LoungeDoor` on the lounge's doorway marker at identity, `BridgeDoor` in the wheelhouse's aft wall; both swing into their room on `<Door>_Leaf`, and the lounge door's leak spill can go once it's shut).
+- [ ] Hook up the toilet's fittings (`art/ToiletFittings.glb`: in the ship's axes, under the toilet at identity; the bowl replaces the shell's `Toilet_Fixtures`, so that moves to `DRESSING`; the bowl, rail and dispenser are on the cut-away left wall) and the doors (`art/ShipDoors.glb`: `LoungeDoor` on the lounge's doorway marker at identity, `BridgeDoor` in the wheelhouse's aft wall; both swing into their room on `<Door>_Leaf`, and the lounge door's leak spill can go once it's shut), the outer deck's gear (`art/DeckGear.glb`: `Liferaft`, `LifeRing`, `Bollard`, `RopeCoil`, each a root at the origin, so they want `prop` markers; the liferafts go where the shell's `OuterDeck_Liferafts` and the landing's canisters stand, the life ring on a railing, the bollards where `Mooring`'s posts are) and the bridge's fittings (`art/BridgeFittings.glb`: in the ship's axes, under the bridge at identity like the horn; they replace the shell's `Bridge_Console`, which moves to `DRESSING`, its collision staying).
+- [ ] Spike: one rigged base NPC, walking in Godot. Not needed for the slice (the chains play with capsules), but it decides how the whole cast gets made. A generated `art/tools/build_npc_base.py`: one base body in the cast's shared style (proportions, head, hands, about 10k triangles dressed), with body parameters (height, build, male or female base), a skeleton, weights done headless, and one shared walk clip and an idle, exported to GLB. In Godot it replaces one stand-in's capsule and walks its schedule. **Done when** a soul walks and stands on the base model with no foot sliding, and a jump mid-walk looks right. Where a soul is and what it's doing stay worked out from the loop second and the flags, but the body's animation doesn't have to be: blending, looking at the player and reacting can run live, and after a jump the clip just starts in the right act. If the spike holds, the cast in [[Model list]] are built on it.
+- [ ] Put the lounge's dressing in the scene, not at runtime. The models are Blender GLBs, but `ship/dressing.gd` places them on `_ready()`, so the editor shows a bare lounge. Do the placement at import (in `ferry_import.gd`, or a tool that writes them into `ship.tscn`) so the editor shows what the game shows.
 ## Parked
 
 Not needed for the slice:
