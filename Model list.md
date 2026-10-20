@@ -117,7 +117,7 @@ From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for 
 
 - [ ] The spinning top on a lounge table.
 - [ ] The Deckhand's booth.
-- [ ] Gulls on the railing, perched and facing one way.
+- [x] Gulls on the railing, perched and facing one way (`build_gull.py`: one gull, its head turning on its own pivot, so a rail of them can all look at the player).
 - [ ] Bridge binoculars and the PA microphone.
 - [ ] Empty lifeboats drifting in the fog (the lifeboat, dropped and swamped: a variant, not a new model).
 - [ ] The Elder's rowboat, for ending A, with oars on their pivots.
