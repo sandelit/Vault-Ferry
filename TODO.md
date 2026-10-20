@@ -33,9 +33,9 @@ _As the player, what I learned last loop lets me change this one._
 
 **[[Smoker - the gun]]**
 
-- [ ] Take the gun from the jacket. No gun means no shooting this loop.
-- [ ] Prevent the shooting and the loop runs on to the final minute and the sinking at T+400.
-- [ ] Throw it overboard: `gun_overboard`, and her schedule loses the shooting for good.
+- [x] Take the gun from the jacket. No gun means no shooting this loop: she comes for it, finds the pocket empty and goes back to the railing.
+- [x] Prevent the shooting and the loop runs on to the final minute and the sinking at T+400.
+- [x] Throw it overboard: `gun_overboard`, and her schedule loses the shooting for good.
 - [ ] Talks that set `smoker_opened_up`, `businessman_name` and `smoker_partner_company`.
 - [ ] Without the gun, she talks about the night her partner died.
 

@@ -49,7 +49,7 @@ The shell has openings and no doors, and every one leaks a spill of floor for no
 - [x] The lounge's door to the [[Outer deck]] (the shell has one, on the left).
 - [x] The toilet door (above).
 - [x] The door from the [[Lounge roof]] into the [[Bridge]].
-- [ ] A heavy steel door with dogs (lever clamps) for the stairs down to the [[Car deck]], if it gets one.
+- [x] A heavy steel door with dogs (lever clamps) for the stairs down to the [[Car deck]], if it gets one (`build_bulkhead_door.py`: built, not placed; the dogs turn one by one).
 
 ## 3. The rest of the cast
 
