@@ -2,7 +2,7 @@
 
 Every model the notes call for, as a shopping list for Blender sessions. Back to [[Art & Audio]].
 
-Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`), the gun (`build_gun.py`), the cigarette and lighter (`build_cigarette.py`), the lounge's props (section 4), the sobriety chip (`build_sobriety_chip.py`), the horn and its lever (`build_horn.py`). Built, not hooked up yet: the toilet's fittings (`build_toilet_fittings.py`), the lounge and bridge doors (`build_ship_doors.py`), the outer deck's gear (`build_deck_gear.py`), the bridge's fittings (`build_bridge_fittings.py`), the lifejacket chest and a lifejacket (`build_lifejacket_chest.py`), Henrik's logbook (`build_logbook.py`), the Deckhand's panel, its clock and his screwdriver (`build_hidden_panel.py`). Everything else is a primitive stand-in or missing.
+Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`), the gun (`build_gun.py`), the cigarette and lighter (`build_cigarette.py`), the lounge's props (section 4), the sobriety chip (`build_sobriety_chip.py`), the horn and its lever (`build_horn.py`). Built, not hooked up yet: the toilet's fittings (`build_toilet_fittings.py`), the lounge and bridge doors (`build_ship_doors.py`), the outer deck's gear (`build_deck_gear.py`), the bridge's fittings (`build_bridge_fittings.py`), the lifejacket chest and a lifejacket (`build_lifejacket_chest.py`), Henrik's logbook (`build_logbook.py`), the Deckhand's panel, its clock and his screwdriver (`build_hidden_panel.py`), the hiding boxes (`build_hiding_boxes.py`). Everything else is a primitive stand-in or missing.
 
 ## How each one gets made
 
@@ -102,7 +102,7 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 **[[Car deck]]** (the shell has markings, casings and the hidden panel block)
 
-- [ ] **The hiding boxes**: a stack of crates and cargo the player can stand behind, with a gap to watch through.
+- [x] **The hiding boxes**: a stack of crates and cargo the player can stand behind, with a gap to watch through.
 - [x] **The hidden wall panel**, replacing `props/deckhand_panel.tscn`: flush plate, its screws, the plate as its own object.
 - [x] **The clock inside the panel**: no hands, marked in 400 ticks, wound by the Deckhand. Late game, but the strangest object on the ship. See [[Deckhand's panel]].
 - [x] **The screwdriver.**
