@@ -27,7 +27,7 @@ Any blast of the horn wakes the Groomsman, at any second, and he bolts into the 
 
 The toilet has to be occupied when he gets to it. He bangs on the door, whoever is inside, gives up and goes to the railing to throw up instead. Two routes, so the player can't hard-lock:
 
-- **Route A: the Businessman.** Get the Businessman into the toilet (his own break is T+240–280), then wake the Groomsman. **The click:** the move that reroutes the Groomsman also takes the Businessman out of the Smoker's reach. Saving his life, maybe.
+- **Route A: the Businessman.** Get the Businessman into the toilet (his own break is T+240–280), then wake the Groomsman. Hand him a coffee (the cup on the kiosk counter) and about 10 s later he heads for the toilet, stays about a minute, then goes back to pacing. **The click:** the move that reroutes the Groomsman also takes the Businessman out of the Smoker's reach. Saving his life, maybe.
 - **Route B: the player.** Hide in the toilet yourself. At the railing, the Smoker drapes her jacket over him, and the gun is in the pocket. Feeds [[Smoker - the gun]].
 
 ## Routes
@@ -46,5 +46,4 @@ None.
 
 ## Open
 
-- **Sending the Businessman.** How the player gets him into the toilet isn't designed. Once he's there, he stays about a minute, then goes back to pacing.
 - **The chip can carry a clue.** Its back has a blank engraving panel under the count (6 months, a placeholder). What it says, if anything, isn't designed.

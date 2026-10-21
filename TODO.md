@@ -12,36 +12,18 @@ The road to the [[GDD#Vertical slice|vertical slice]]: one full loop on the real
 
 **4. Souls on a schedule.** Stand-ins for the slice cast, all driven by one Soul script and a schedule resource, so where everyone is is a function of the loop second. The toilet door is free, occupied or locked. The baseline plays out: the Businessman paces, takes his toilet break at T+240–280, and the Smoker shoots him at T+300. The empty-loop test (`ferry/tests/empty_loop.gd`) checks all of it.
 
-## 5. Jump to any second
-
-_As the developer, I can get to any moment of any loop in seconds._
-
-- [x] Jump to any second: a reload with the clock set to the target, with permanent flags applied; the player keeps their spot. Built to ship later as the panel clock. F4 for a slider and a box, `[` `]` for ±10 s; the debug jump skips events already due.
-
-**Done when** "jump to T+290" works.
+**5. Jump to any second** Done.
 
 ## 6. The two slice chains
 
-_As the player, what I learned last loop lets me change this one._
-
-**Verbs first**
-
-- [x] Click an object or person to interact: examine, talk, pick up, use. One verb per thing, acted on arrival; hovering names it; lines over the speaker's head. Placeholder lines on the four souls, the chairs, the panel, the lifeboat and its lever, and a cup to take on the kiosk counter.
-- [x] Inventory for stateful items (the gun). A strip along the bottom; click an item to hear what it is, drag it onto a thing to use it there; the railing throws anything overboard. The gun itself comes with its chain.
-- [x] A minimal dialogue system: lines, choices, options unlocked by facts, and setting facts. Placeholder text is fine. The loop clock stands still while you talk.
-- [x] Inspect, Resident Evil style: examining a clue item (an inventory item, or one picked up from the world) brings its model up in the middle of the screen to turn over by dragging, both faces and the edge, with its line under it. The sobriety chip first.
 
 **[[Smoker - the gun]]**
 
-- [x] Take the gun from the jacket. No gun means no shooting this loop: she comes for it, finds the pocket empty and goes back to the railing.
-- [x] Prevent the shooting and the loop runs on to the final minute and the sinking at T+400.
-- [x] Throw it overboard: `gun_overboard`, and her schedule loses the shooting for good.
-- [x] Talks that set `smoker_opened_up`, `businessman_name` and `smoker_partner_company`. Placeholder text; the story's lines are still to write.
-- [x] Without the gun, she talks about the night her partner died. Placeholder: the night and its date are still to write.
+- [x] Done
 
 **[[Groomsman - the toilet]]**
 
-- [ ] How the player sends the Businessman to the toilet. Not designed yet; once he's sent, he stays about a minute, then goes back to pacing.
+- [x] Hand the Businessman a coffee (the kiosk's cup) and about 10 s later he goes to the toilet, stays about a minute, then goes back to pacing. Given after T+230, it keeps him in there over the shot.
 - [x] Woken with the toilet free: he bolts in and locks it, dropping the sobriety chip (`sobriety_chip_seen`). Any blast of the horn wakes him, the final minute's alarm too.
 - [x] Woken with the toilet occupied: he goes to the railing to throw up. He bangs on the door first, whoever is inside.
 - [x] The Businessman finds the toilet taken or locked at his break and goes back to pacing.
@@ -53,8 +35,7 @@ _As the player, what I learned last loop lets me change this one._
 
 
 ## Unspecified
-- [x] Hook up the models. In place, in the ship's axes: the toilet's fittings, the bridge's fittings, the lifejacket chest and the Deckhand's panel (`ship/car_deck/hidden_panel.tscn`, replacing `props/deckhand_panel.tscn`), their shell stand-ins in `DRESSING` with their collision kept. On prop markers: the deck gear and fittings, the safety kit, the lounge clutter, the logbook on the chart table, the vehicles, the hiding boxes, the car deck kit and services. A lamp on every light marker but the fills and the console glow. The doors swing open for anyone by the doorway and never block it, so the lounge door's leak spill stays. Where things stand is a first pass, all in the greybox's constants to move: the vehicles' lanes (`VEHICLES`), the hiding boxes (`HIDING_BOXES`, turned to the panel), the clutter (`LOUNGE_CLUTTER`), the safety kit; the outer deck's lockers moved aft of the railing spots (`LOCKER_Y`), its aft lanterns out past the liferafts, and the car deck's services kept against the casings, as anything further out hangs in the air with the main deck hidden. Not used yet: the lifejacket, the open logbook, the screwdriver, and the moving parts (car doors, lids, the clock's pendulum).
-- [ ] Spike: one rigged base NPC, walking in Godot. Not needed for the slice (the chains play with capsules), but it decides how the whole cast gets made. A generated `art/tools/build_npc_base.py`: one base body in the cast's shared style (proportions, head, hands, about 10k triangles dressed), with body parameters (height, build, male or female base), a skeleton, weights done headless, and one shared walk clip and an idle, exported to GLB. In Godot it replaces one stand-in's capsule and walks its schedule. **Done when** a soul walks and stands on the base model with no foot sliding, and a jump mid-walk looks right. Where a soul is and what it's doing stay worked out from the loop second and the flags, but the body's animation doesn't have to be: blending, looking at the player and reacting can run live, and after a jump the clip just starts in the right act. If the spike holds, the cast in [[Model list]] are built on it.
+- [ ] Spike: one rigged base NPC, walking in Godot. Not needed for the slice (the chains play with capsules), but it decides how the whole cast gets made. The base is built: `art/tools/npc_base.py`, on MPFB, with body parameters, the `game_engine` rig and its weights, clothes grown from the skin, hair, and poses baked as one-frame animations. The Groomsman is on it in the game (about 22k triangles dressed), posed per act. The shared Walk, Run and Idle are baked into every soul's GLB, solved to the feet and seeked by the distance walked, and he runs for the toilet on his own DashRun. Still to do: his eyes closing while he sleeps, and stepping off the bench as he wakes (he stands inside it while groggy). **Done when** a soul walks and stands on the base model with no foot sliding, and a jump mid-walk looks right. Where a soul is and what it's doing stay worked out from the loop second and the flags, but the body's animation doesn't have to be: blending, looking at the player and reacting can run live, and after a jump the clip just starts in the right act. If the spike holds, the cast in [[Model list]] are built on it.
 - [ ] Put the ship's dressing in the scene, not at runtime. The models are Blender GLBs, but `ship/dressing.gd` places them on `_ready()`, so the editor shows a bare ship. Do the placement at import (in `ferry_import.gd`, or a tool that writes them into `ship.tscn`) so the editor shows what the game shows.
 ## Parked
 

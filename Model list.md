@@ -39,7 +39,7 @@ What [[TODO]] story 6 needs. Do these first.
 
 - [ ] **[[The Smoker]]**: standing, leaning on a rail, aiming.
 - [ ] **[[The Businessman]]**: pacing, with his briefcase and phone. There's a `businessman.png` in `~/Pictures` to check.
-- [ ] **[[The Groomsman]]**: asleep on the lounge's right bench, then up and running.
+- [x] **[[The Groomsman]]**: asleep on the lounge's right bench, then up and running. The first soul on the base NPC (`art/tools/build_groomsman.py`, on `npc_base.py`), in the game with a pose per act; his walk and run come with the base's walk cycle.
 - [ ] **[[The Player]]**: also the figure on the roof, so the same model twice.
 
 ## 2. Doors
