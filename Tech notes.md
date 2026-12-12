@@ -99,8 +99,8 @@ The lounge art test is deleted; `ferry/art_test/` is in `ferry/`'s history up to
 The ship's look is one preset, Faraway, in `ferry/look/` (engine detail in `../CLAUDE.md`); the switchable test with the other candidates is on the `look-test` branch. See [[Art & Audio#Open]].
 
 - **A preset is a resource**, its start values and its `late` values (T+400), blended along one curve by the loop second. The look is the clock without a separate clock script.
-- **Room visibility stays the only writer** of the material copies, the light energy and the background colour. The look treats the materials before room visibility copies them, and hands it the background colour to darken.
-- **Surfaces are treated once per load**, before room visibility copies the materials. On the test branch, changing them reloads the ship at the same second.
+- **Room visibility stays the only writer** of the material copies, the light energy and the background colour. The look hands it the background colour to darken.
+- **Surfaces are shared materials,** one file per palette material, which the ship's models use through their import settings, so the editor shows what the game does. The cast keeps its own. (The test branch still treats them on load, with a flat and a grunge-only switch.)
 - **Textures in object space:** world-space triplanar slides over the ship as it rocks.
 - **Grey detail under the palette:** greyscale photo textures with a fixed mean, and the palette colour divided by that mean, keep the six colours as the colours.
 - **The sea needs its ripples in its colour:** the orthographic camera sees one even reflection, so the normal map alone leaves it flat.
