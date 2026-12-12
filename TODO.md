@@ -6,12 +6,20 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
+- [[The look in the editor]]
+- [[The toilet as a room scene]]
+- [[Every room a scene]]
+- [[Retire the generators]]
+- [[Docs a person can read]]
+- [[A quality audit]]
+- [[Fade by transparency]]
 - [[Base NPC spike]]
-- [[Put the dressing in the scene]]
 
 ## In progress
 
 ## Under review
+
+- [[Clear out the leftovers]]
 
 ## Done
 

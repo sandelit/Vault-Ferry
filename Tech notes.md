@@ -35,7 +35,19 @@ Back to [[GDD]]. The decisions behind the engine, and why. How the code does it 
 - **The jump later ships as a player mechanic:** the clock in the [[Deckhand's panel]] rolls time back and forward. A jump is a reload with the clock set to the target, so permanent flags carry over and everything else starts fresh. It isn't a death, so `loop_count` stays and the player keeps their spot.
 - **Two headless tests** check the [[GDD#Baseline timeline|baseline timeline]]: the empty loop, and each chain played with its inputs. Every new chain adds lines to both.
 
+## Content lives in scenes
+
+Decided December 2026, to make the project something a person can find their way around and edit by hand; the move is on the [[TODO|board]].
+
+- **Content is files you can open, not code that builds it.** Anything placed, looked at, tuned or clicked lives in a scene or a `.blend`. Code builds only what is dynamic (room visibility's fades, the cutaway, the loop). If code must build something visible, it is a `@tool` script, so the editor shows it.
+- **The `.blend` is the master** of every model, edited by hand, and lives in `ferry/` beside its scene, imported directly. The build scripts are kept in an archive and write only to `art/wip/`, never to a master. The cast is the exception for now: its bodies, rig and poses stay script-built.
+- **One scene per room** at the ship's origin, beside the one shell model: its volume, lights, doorways, props, fixtures and interactables. Nothing sits under the model's own nodes, so a reimport can't strip it. The model is geometry and collision only.
+- **The editor shows the game's look:** the surfaces are real materials, not treated on load.
+- **Code is documented beside it:** a short README per folder, with the why; this vault keeps design and the engine decisions.
+
 ## Importing the ship
+
+Being replaced by [[#Content lives in scenes]]: rooms, lights and doorways move from Blender markers to Godot nodes.
 
 - **The model is a shell split per room,** so each room can hide or fade on its own. The lounge is the tricky one: its roof is also a walkable room.
 - **Rooms, lights, doorways and railings come from markers in Blender,** so moving a room in Blender never means editing Godot. Spawn points and the souls' places are placed in Godot.
@@ -47,7 +59,7 @@ Back to [[GDD]]. The decisions behind the engine, and why. How the code does it 
 
 ## Art test findings
 
-The lounge art test is parked in `ferry/art_test/`. This is what it settled, so the values survive if it is ever deleted.
+The lounge art test is deleted; `ferry/art_test/` is in `ferry/`'s history up to commit `8cc0a5c`. This is what it settled.
 
 **Volumetric fog works in ortho.**
 

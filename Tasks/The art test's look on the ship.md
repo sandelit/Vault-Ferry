@@ -5,7 +5,7 @@ tags: [task]
 
 # The art test's look on the ship
 
-The art test's look is shelved in `art_test/`: its grunge, fog, grade and clock were tried on the ship (the `look-test` branch); the ship has the Faraway look instead ([[Art & Audio#Open]]). Not needed for the slice.
+The art test's look is in `ferry/`'s history (`art_test/`, up to commit `8cc0a5c`): its grunge, fog, grade and clock were tried on the ship (the `look-test` branch); the ship has the Faraway look instead ([[Art & Audio#Open]]). Not needed for the slice.
 
 ## Notes
 
