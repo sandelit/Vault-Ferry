@@ -1,13 +1,13 @@
 ---
 type: room
-status: drafted
+status: prototyped
 visibility: gradient
 tags: [room]
 ---
 
 # Car deck
 
-Large but claustrophobic: dark at the front, open at the rear, with the stern ramp.
+Large but claustrophobic: dark at the front, open at the rear, with the rear ramp.
 
 **Connects to:** [[Outer deck]]
 

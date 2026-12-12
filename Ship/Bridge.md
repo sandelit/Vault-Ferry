@@ -1,13 +1,13 @@
 ---
 type: room
-status: drafted
+status: prototyped
 visibility: open
 tags: [room]
 ---
 
 # Bridge
 
-The captain's bridge. A view over the bow and the sea.
+The captain's bridge. A view over the front and the sea.
 
 **Connects to:** [[Lounge roof]]
 

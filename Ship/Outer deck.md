@@ -1,6 +1,6 @@
 ---
 type: room
-status: drafted
+status: prototyped
 visibility: open
 tags: [room]
 ---

@@ -1,6 +1,6 @@
 ---
 type: player
-status: drafted
+status: prototyped
 room: "[[Lounge]]"
 chains: []
 tags: [cast]

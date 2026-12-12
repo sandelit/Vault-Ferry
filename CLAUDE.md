@@ -49,7 +49,8 @@ the note in the same pass.
 - **Task:** `type: task`, `tags: [task]`. No `status`: the board says where a task stands.
 
 `status` describes the thing, not the work: `idea → drafted → designed → prototyped → in-game`, or
-`cut`. Work is tracked in `TODO.md`.
+`cut`. `prototyped` means it plays in the game with stand-ins (the greybox, capsules, placeholder
+lines); `in-game` means its final version is in. Work is tracked in `TODO.md`.
 
 ## The board
 

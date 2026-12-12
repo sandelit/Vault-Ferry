@@ -1,6 +1,6 @@
 ---
 type: soul
-status: drafted
+status: prototyped
 room: "[[Outer deck]]"
 chains:
   - "[[Smoker - the gun]]"

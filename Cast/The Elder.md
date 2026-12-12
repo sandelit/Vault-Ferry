@@ -1,6 +1,6 @@
 ---
 type: operator
-status: drafted
+status: prototyped
 room: "[[Lounge]]"
 chains:
   - "[[Deckhand's panel]]"

@@ -1,6 +1,6 @@
 ---
 type: room
-status: drafted
+status: prototyped
 visibility: isolated
 tags: [room]
 ---
@@ -15,14 +15,10 @@ Small, claustrophobic, dim. Off the lounge, with a lock.
 
 Nobody by default.
 
-- [[The Businessman]] uses it T+240–280.
+- [[The Businessman]] uses it T+240–280. If it's taken at his break, the player inside included, he turns back and goes on pacing.
 - [[The Groomsman]] bolts here when woken, unless it's occupied.
 
 ## Hooks
 
 - Whether the toilet is occupied when the Groomsman wakes decides where he goes. See [[Groomsman - the toilet]].
 - **Hiding here for a whole loop:** the hungover Groomsman wakes, needs to throw up, bangs on the door, gives up and goes to the railing. Nothing else happens. Started as a "they thought of that" gag; it's also a route into [[Smoker - the gun]].
-
-## Open
-
-- If the player is in the toilet at T+240, where does the Businessman take his break? For now he walks in anyway: souls don't react to anything yet.

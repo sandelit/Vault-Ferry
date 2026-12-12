@@ -1,6 +1,6 @@
 ---
 type: soul
-status: drafted
+status: prototyped
 room: "[[Lounge]]"
 chains:
   - "[[Groomsman - the toilet]]"
