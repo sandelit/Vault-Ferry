@@ -4,6 +4,7 @@ status: drafted
 room: "[[Lounge]]"
 chains:
   - "[[Deckhand's panel]]"
+  - "[[The scarf lock]]"
 tags: [cast]
 ---
 
@@ -20,7 +21,7 @@ Hades, disguised as a knitting grandma. She runs the crossing.
 - Sits in the corner of the [[Lounge]] all loop, knitting. Never gets up.
 - Her dialogue evolves with the loops.
 - She notices the player's cleverness at the moments they're most likely to feel it, and has seen it before.
-- **The scarf:** already enormous on loop one, one stripe longer every loop. A loop counter with no UI. Around the midpoint the player realises it grows per loop, does the arithmetic, and understands they've been here far longer than they remember. Reads from `loop_count`.
+- **The scarf:** already enormous on loop one, one stripe longer every loop. A loop counter with no UI. Around the midpoint the player realises it grows per loop, does the arithmetic, and understands they've been here far longer than they remember. Reads from `loop_count`. It's also a lock's combination: [[The scarf lock]].
 - **At a death reset,** she stops knitting. The only time she ever does.
 - **After a vignette,** she has added a stripe and is looking straight at the player.
 

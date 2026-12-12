@@ -136,6 +136,8 @@ Because the shooting is in the baseline, the player never sees the sinking until
 | [[Smoker - the gun]]       | Smoker, Businessman            | Take the gun, or get him into the toilet       | Throw the gun overboard |
 | [[Bleeding Heart]]         | Smoker, Kiosk Worker           | Not designed yet                               | —                       |
 | [[Deckhand's panel]]       | Deckhand, Elder                | Hide, get the screwdriver, open the panel      | —                       |
+| [[The scarf lock]]         | Elder                          | Read the scarf's stripe count, one try a loop  | —                       |
+| [[The chip]]               | Groomsman                      | Not designed yet                               | —                       |
 
 The dependencies are drawn in [[Puzzle dependencies.canvas|Puzzle dependencies]].
 

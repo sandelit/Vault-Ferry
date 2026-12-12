@@ -37,7 +37,8 @@ the note in the same pass.
 | `Ideas.md` | The inbox for anything undecided | — |
 | `Art & Audio.md`, `Tech notes.md`, `Room visibility.md` | Look, sound, and engine architecture | — |
 | `Model list.md` | Every model to build in Blender, as a checklist | — |
-| `TODO.md` | The road to the vertical slice, as user stories | — |
+| `TODO.md` | The board: one link per task in TODO, In progress, Under review, Done and Parked | — |
+| `Tasks/` | One note per task on the board | `_Templates/Task.md` |
 | `Overview.base` | Bases views over the frontmatter below | — |
 
 ## Frontmatter (keep exactly these keys)
@@ -45,9 +46,23 @@ the note in the same pass.
 - **Cast:** `type` (`soul` / `operator` / `player`), `status`, `room: "[[…]]"`, `chains: ["[[…]]"]`, `tags: [cast]`
 - **Chain:** `type: chain`, `status`, `cast: ["[[…]]"]`, `rooms: ["[[…]]"]`, `flags: [name]`, `tags: [chain]`
 - **Room:** `type: room`, `status`, `visibility` (`isolated` / `open` / `gradient`, from `Room visibility.md`), `tags: [room]`
+- **Task:** `type: task`, `tags: [task]`. No `status`: the board says where a task stands.
 
 `status` describes the thing, not the work: `idea → drafted → designed → prototyped → in-game`, or
 `cut`. Work is tracked in `TODO.md`.
+
+## The board
+
+`TODO.md` is a plain-Markdown board. Its columns are `##` sections and each card is a link,
+`- [[Task]]`, to a note in `Tasks/`. The board is the only place that says where a task stands,
+and a card's place in its column is its priority.
+
+- A new task gets its note and its card in the same pass.
+- Move a card by moving its line. When you start a task, move it to In progress. When you think
+  it's done, tick what you can in its note and move it to Under review. Only the user moves a card
+  to Done.
+- A task note says what the task is, ends that part with a **Done when** line where one is known,
+  and keeps its working notes under `## Notes`. Design goes in the design notes, not here.
 
 ## Version control
 

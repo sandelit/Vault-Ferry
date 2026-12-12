@@ -72,7 +72,7 @@ Per room, in its own collection (the per-room split is already planned in [[Tech
 - **Other rooms render closed when you're outside:** roofs on, walls intact, so from the deck the lounge is a superstructure, not a cutaway. Confirm.
 - Doorway fade width: 1 m to start, maybe 0.5 m.
 - Whether fade to black holds up or dither is better.
-- **Isolated rooms' windows** look onto the void. The glass glows with the loop clock's fog colour (art pass, see [[TODO]]). Real views out are in [[Ideas#The ship's look|Ideas]].
+- **Isolated rooms' windows** look onto the void. The glass glows with the loop clock's fog colour (art pass, see [[The art test's look on the ship]]). Real views out are in [[Ideas#The ship's look|Ideas]].
 - Global volumetric fog inside isolated rooms: keep it, or thin it there?
 - Shadows on the car deck as the decks above fade out. Hidden geometry stops casting shadows.
 - The hiding-box second camera on the car deck: does it follow the same rules?

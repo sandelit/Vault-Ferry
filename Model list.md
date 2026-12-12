@@ -17,7 +17,7 @@ The same recipe as the Elder and the lifeboat, so any item below can be handed t
 
 ## 1. The slice
 
-What [[TODO]] story 6 needs. Do these first.
+What [[The two slice chains]] needs. Do these first.
 
 **[[Smoker - the gun]]**
 
@@ -35,7 +35,7 @@ What [[TODO]] story 6 needs. Do these first.
 - [x] **The horn control** on the bridge console: a pull lever or button, pivot at its axle.
 - [x] **The horn itself**, on the mast or the bridge roof, for the final minute and route A.
 
-**The cast stand-ins**, replacing the capsules. All rigged, built on one base NPC for a shared style (the spike in [[TODO]] comes first): one shared walk and idle to start, each soul's own walk later (the Groomsman's hungover dash holding it in, the Businessman's stressed pacing, the Smoker's determined steps), and the player's the smoothest, as they're on screen all the time. Clothes are modelled on the body, except the Smoker's jacket, which comes off.
+**The cast stand-ins**, replacing the capsules. All rigged, built on one base NPC for a shared style (the [[Base NPC spike]] comes first): one shared walk and idle to start, each soul's own walk later (the Groomsman's hungover dash holding it in, the Businessman's stressed pacing, the Smoker's determined steps), and the player's the smoothest, as they're on screen all the time. Clothes are modelled on the body, except the Smoker's jacket, which comes off.
 
 - [ ] **[[The Smoker]]**: standing, leaning on a rail, aiming.
 - [ ] **[[The Businessman]]**: pacing, with his briefcase and phone. There's a `businessman.png` in `~/Pictures` to check.

@@ -46,4 +46,4 @@ None.
 
 ## Open
 
-- **The chip can carry a clue.** Its back has a blank engraving panel under the count (6 months, a placeholder). What it says, if anything, isn't designed.
+- **The chip can carry a clue.** Its back has a blank engraving panel under the count (6 months, a placeholder). What it says isn't designed; it's a clue in [[The chip]], which also uses the chip as a coin.

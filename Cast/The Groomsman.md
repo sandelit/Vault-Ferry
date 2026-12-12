@@ -6,6 +6,7 @@ chains:
   - "[[Groomsman - the toilet]]"
   - "[[Noise]]"
   - "[[Smoker - the gun]]"
+  - "[[The chip]]"
 tags: [cast]
 ---
 

@@ -95,6 +95,20 @@ The lounge art test is parked in `ferry/art_test/` (plan: `ART_TEST_PLAN.md`). T
 - **Grunge:** the texture and a master strength are global shader uniforms (`grunge_tex`, `grunge_master`), not a texture on every material. Noise frequency 0.008 with 6 octaves; per material, strength and scale 0.35.
 - **Rendering:** TAA plus 2× MSAA, soft shadow quality High.
 
+## The look on the ship
+
+The ship's look is one preset, Faraway, in `ferry/look/` (engine detail in `../CLAUDE.md`); the switchable test with the other candidates is on the `look-test` branch. See [[Art & Audio#Open]].
+
+- **A preset is a resource**, its start values and its `late` values (T+400), blended along one curve by the loop second. The look is the clock without a separate clock script.
+- **Room visibility stays the only writer** of the material copies, the light energy and the background colour. The look treats the materials before room visibility copies them, and hands it the background colour to darken.
+- **Surfaces are treated once per load**, before room visibility copies the materials. On the test branch, changing them reloads the ship at the same second.
+- **Textures in object space:** world-space triplanar slides over the ship as it rocks.
+- **Grey detail under the palette:** greyscale photo textures with a fixed mean, and the palette colour divided by that mean, keep the six colours as the colours.
+- **The sea needs its ripples in its colour:** the orthographic camera sees one even reflection, so the normal map alone leaves it flat.
+- **Fog boxes, not global fog**, as in the art test; densities above about 0.025 at the end of the loop wall the frame off.
+- **Not ported yet:** the fill lights cooling and dimming with the clock (room visibility owns light energy), and the window glass glowing with the fog colour.
+- The batch capture (`-- --look-capture`) saves the look at T+20, T+200 and T+370 from the lounge, the outer deck, the lounge roof and the car deck.
+
 ## Removed test beds
 
 The ship test (`ferry_test.tscn`) and the baked lightmap variant (`main_baked.tscn`) were removed in commit `51cd2d1` in `ferry/`. Both can be brought back from the commit before it, `ae1c31e`. What they taught:
@@ -106,7 +120,7 @@ The ship test (`ferry_test.tscn`) and the baked lightmap variant (`main_baked.ts
 - Cutaway: meshes starting more than 2.3 m above the player's deck were hidden, and everything on the camera side of the player was cut 0.6 m above that deck (the art test cuts at 0.4). As in the art test, `discard` drops shadows too, so every mesh needed an uncut shadow-only twin. [[Room visibility]] replaces this.
 - Room areas were split so that walking between any two spaces crossed into a box of the other one. That's the same idea as "every walkable spot belongs to exactly one room volume".
 - Tuned light values: fill `5F7E96`, deck fill `4E6A82`, fill energy 1.5 with attenuation 0.35, practicals 1.4, lantern fog energy 6.0, sconces 1.6 with range 3.0.
-- Room boxes, lights and spawn points were hard-coded in Blender coordinates. The plan now is to put them in the Blender model as named empties (see [[TODO]], story 3). The old numbers are a starting point.
+- Room boxes, lights and spawn points were hard-coded in Blender coordinates. The plan now is to put them in the Blender model as named empties (see [[Walk the real ship]]). The old numbers are a starting point.
 
 **Baked variant:** a saved snapshot of the generated lounge plus a `LightmapGI`.
 

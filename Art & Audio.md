@@ -11,6 +11,10 @@ Back to [[GDD]].
 - The ship always rocks gently on the swell, while the camera stays level.
 - The current model is cream superstructure, red hull and dark slate decks. It reads as an ordinary Nordic ferry, which is pillar 1.
 
+## Open
+
+- **The look is Faraway, for now:** after *My Beautiful Faraway*, a low warm dawn turning to overcast and rain over the 400 s, an olive-grey grade, halftone dots in the darks, grain, a sea, and grey photo wear under the palette colours ([[Tech notes#The look on the ship]]). The other candidates (the art test's look, a mix of the two, the greybox) are on the `look-test` branch in `ferry/`. Still open: whether the photo wear, which bends the no-texturing rule, stays.
+
 ## The final minute
 
 - Visual: a slight list, cups sliding along the kiosk counter, lights flickering, then the tilt. The ship settles lower and rocks harder as it lists, so it has already gone over when the loop ends.
