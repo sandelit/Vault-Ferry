@@ -2,16 +2,16 @@
 
 Every model the notes call for, as a shopping list for Blender sessions. Back to [[Art & Audio]].
 
-Built and in the game: the ship shell (`build_ferry_greybox.py`), [[The Elder]] (`build_elder.py`), the lifeboat (`build_lifeboat.py`), the toilet door (`build_toilet_door.py`), the gun (`build_gun.py`), the cigarette and lighter (`build_cigarette.py`), the lounge's props (section 4), the sobriety chip (`build_sobriety_chip.py`), the horn and its lever (`build_horn.py`), the toilet's fittings (`build_toilet_fittings.py`), the lounge and bridge doors (`build_ship_doors.py`), the outer deck's gear (`build_deck_gear.py`), the bridge's fittings (`build_bridge_fittings.py`), the lifejacket chest (`build_lifejacket_chest.py`), Henrik's logbook (`build_logbook.py`), the Deckhand's panel and its clock (`build_hidden_panel.py`), the hiding boxes (`build_hiding_boxes.py`), the Joyrider's car and the filler vehicles (`build_cars.py`), the motorhome (`build_motorhome.py`), the car deck's kit (`build_car_deck_kit.py`) and services (`build_car_deck_services.py`), the safety kit (`build_safety_kit.py`), the light fixtures (`build_light_fixtures.py`), the lounge clutter (`build_lounge_clutter.py`) and the deck fittings (`build_deck_fittings.py`). Built, in the game but not used yet: the lifejacket out of the chest, the open logbook and the Deckhand's screwdriver. Everything else is a primitive stand-in or missing.
+Built and in the game: the ship shell, [[The Elder]], the lifeboat, the toilet door, the gun, the cigarette and lighter, the lounge's props (section 4), the sobriety chip, the horn and its lever, the toilet's fittings, the lounge and bridge doors, the outer deck's gear, the bridge's fittings, the lifejacket chest, Henrik's logbook, the Deckhand's panel and its clock, the hiding boxes, the Joyrider's car and the filler vehicles, the motorhome, the car deck's kit and services, the safety kit, the light fixtures, the lounge clutter and the deck fittings, each with its master in `art/work/` (`art/CLAUDE.md` lists them). Built, in the game but not used yet: the lifejacket out of the chest, the open logbook and the Deckhand's screwdriver. Everything else is a primitive stand-in or missing.
 
 ## How each one gets made
 
-The same recipe as the Elder and the lifeboat, so any item below can be handed to a session on its own:
+Any item below can be handed to a session on its own. The pipeline is in `art/CLAUDE.md`:
 
-- One generated builder per asset, `art/tools/build_<name>.py`, run headless with `--factory-startup`, writing `art/<Name>.blend` and `art/<Name>.glb`, with `-- --preview out.png` for a 2x2 sheet. Change it by editing the script.
-- Ship things import `build_ferry_greybox.py` for its palette, helpers and bevels, as the lifeboat does. The cast take their colours from concept art, as the Elder does.
+- Each model's master is a `.blend` edited by hand, `art/work/<Name>/<Name>.blend`, whose collection exporter writes `<Name>.glb` beside it. A first version can be blocked out from code with `art/tools/prop_kit.py`, which writes to `art/wip/`, and then finished by hand. The models built so far were first made by scripts, now retired to `art/tools/archive/`; they're the examples.
+- Ship things use the ship's palette, helpers and bevels (through `prop_kit.py`). The cast take their colours from concept art, as the Elder does, and are still built by their scripts.
 - Anything that moves is its own object with its pivot in place (a door on its hinge, a lever at its axle, a lid at its back edge), named `<Asset>_<Part>`.
-- Copy the GLB next to the scene that uses it: `ferry/props/`, `ferry/cast/<soul>/`, `ferry/ship/<thing>/`.
+- A model stays in `art/` until a scene uses it; then copy the GLB next to that scene: `ferry/props/`, `ferry/cast/<soul>/`, `ferry/ship/<thing>/`.
 - Reference images give the type and the layout, never the dimensions.
 - Budgets: about 10k triangles for a person (the Elder is 9.9k), a few hundred to 2k for a prop. The camera is orthographic and fairly far out, so silhouette beats detail.
 

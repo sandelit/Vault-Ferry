@@ -6,7 +6,6 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Retire the generators]]
 - [[Docs a person can read]]
 - [[A quality audit]]
 - [[Fade by transparency]]
@@ -16,6 +15,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[Retire the generators]]
 - [[Every room a scene]]
 - [[The toilet as a room scene]]
 - [[The look in the editor]]
