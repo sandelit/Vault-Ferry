@@ -47,13 +47,13 @@ Decided December 2026, to make the project something a person can find their way
 
 ## Importing the ship
 
-Being replaced by [[#Content lives in scenes]]: rooms, lights and doorways move from Blender markers to Godot nodes.
+See also [[#Content lives in scenes]].
 
 - **The model is a shell split per room,** so each room can hide or fade on its own. The lounge is the tricky one: its roof is also a walkable room.
-- **Rooms, lights, doorways and railings come from markers in Blender,** so moving a room in Blender never means editing Godot. Spawn points and the souls' places are placed in Godot.
-- **Simplified collision** for the decks, not the visual mesh. The navmesh is in the ship's own space, so paths don't move while it rocks.
-- **Bolted-down models go on markers,** and the shell keeps their collision. **Loose things are Godot scenes** (the chairs, the armchair), as they move or change; paths go round them.
-- **Railings are walls for navigation.** The spots where jumping is allowed are marked separately.
+- **The model is geometry and collision only.** Each room's node in it is paired by name with the room's scene, which holds its volume, lights, doorways, railings and models as nodes. Spawn points and the souls' places are placed in Godot too.
+- **Simplified collision** for the decks, not the visual mesh. The navmesh is baked in the editor from it and saved with the ship; it's in the ship's own space, so paths don't move while it rocks.
+- **Bolted-down models are placed in their room's scene,** and the shell keeps their collision. **Loose things are Godot scenes** (the chairs, the armchair), as they move or change; paths go round them, as each has a footprint the navmesh is baked round.
+- **Railings are walls for navigation.** The stretches where you can lean or jump are `Railing` nodes in the outer deck's scene.
 - **The lifeboat is its own model,** since it gets launched and comes back each loop.
 - Check the [[Lounge roof]] sightline with the real camera before relying on the roof-figure idea.
 

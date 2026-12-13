@@ -14,10 +14,9 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## In progress
 
-- [[Every room a scene]]
-
 ## Under review
 
+- [[Every room a scene]]
 - [[The toilet as a room scene]]
 - [[The look in the editor]]
 - [[Clear out the leftovers]]
