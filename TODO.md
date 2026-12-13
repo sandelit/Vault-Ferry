@@ -1,6 +1,6 @@
 # TODO
 
-The road to the [[GDD#Vertical slice|vertical slice]]: one full loop on the real ship, with the Groomsman and Smoker chains playable. Architecture is in [[Tech notes]].
+The road to the [[GDD#Vertical slice|vertical slice]] (one full loop on the real ship, with the Groomsman and Smoker chains playable), and from there to release. Architecture is in [[Tech notes]].
 
 Each card is a note in `Tasks/`. A card's place in its column is its priority: cheap, high-value work first, as far as dependencies allow. Claude moves a card to Under review when it thinks the work is done; only Thomas moves it to Done.
 
@@ -10,6 +10,15 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[A quality audit]]
 - [[Fade by transparency]]
 - [[Base NPC spike]]
+- [[The story's spine]]
+- [[Sound and ambience]]
+- [[A tinkerable ship]]
+- [[The slice, played by strangers]]
+- [[Decide the art style]]
+- [[Every chain drafted]]
+- [[A store page]]
+- [[The whole game in greybox]]
+- [[Saving and the menus]]
 
 ## In progress
 
