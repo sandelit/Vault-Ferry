@@ -37,14 +37,22 @@ That one value drives everything:
 
 | What     | How                                                                                                                                                                                                                                          |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Geometry | Albedo, specular and emission fade toward black into the void. Each room gets its own copies of its materials, darkened by the value. At 0, the room's root is set invisible, which also cuts draw calls. |
+| Geometry | Albedo, specular and emission fade toward black into the void. Each room gets its own copies of its materials, darkened by the value. A room over or in front of the one you're going into fades by transparency instead (below). At 0, the room's root is set invisible, which also cuts draw calls. |
 | Lights   | Energy × visibility. Base energies stored at startup.                                                                                                                 |
 | NPCs     | Each NPC belongs to the room it's standing in and takes that room's visibility. Walking through a doorway, it fades across the doorway's blend, as the rooms do. |
 | Exterior | The sea, the fog and the rain fade with the exterior value, so an isolated room has no fog inside.                                                                                                                                           |
 | Clicks   | The click raycast skips hits in rooms below 0.5 visibility. Otherwise, clicking into the enclosed car deck hits the faded outer deck floor above it and sends the player upstairs.                                                           |
 | Audio    | Not affected. The gunshot, the horn and the Groomsman banging on the toilet door carry everywhere.                                                                                                                                           |
 
-**Fade style:** fade to black, since it blends straight into the void. Dither out (the art test's 4×4 Bayer `dither_fade`) is the fallback if the fade to black looks muddy halfway through.
+**Fade style:** a room you can't see into fades to black, since it blends straight into the void. Dither out (the art test's 4×4 Bayer `dither_fade`) is the fallback if the fade to black looks muddy halfway through.
+
+**Over or in front: see-through.** A room over the one you're going into, or in front of it from the camera, would go black across it before it disappeared: the lounge roof over the lounge, the decks above the car deck. Those fade by transparency instead, keeping their colours, so the room you're entering shows through them as they go. Which rooms they are is the room's own list, `see_through`:
+
+- [[Lounge]]: the [[Lounge roof]], and the exterior (the chimneys stand in front of the lounge's front windows).
+- [[Car deck]]: every other room and the exterior, since they're all above it.
+- Every other room: none. From the outer deck into the lounge, or from the lounge into the toilet, what fades is beside you, so it goes dark.
+
+In a doorway both sides' lists count, so a room never switches style while it's part faded. The cast take the style of the room they stand in. The bridge's hidden roof and mast already faded by transparency, and still do.
 
 ## Doors and boundaries
 
@@ -68,6 +76,7 @@ A room is two halves paired by name (see [[Tech notes#Importing the ship]]): its
 
 - The room's volume (`Volume`): box shapes, with the room's mode (`isolated`, `open`, `gradient`). A curved wall gets boxes stepping round it, inside it for the room and outside it for the room beyond, so standing outside a wall never counts as being inside.
 - The bridge's volume lists what it hides, by name: the roof and mast in the shell, the horn's trumpets in its own scene.
+- The volume lists the rooms that fade see-through on the way in (`see_through`): those over it or in front of it.
 - The car deck's volume points at its `FadeStart` and `FadeEnd` markers.
 - A `Doorway` on the threshold of each door out of an isolated room, and of the wheelhouse door (for the roof's fade; it doesn't leak), with the room on the other side (`to`) and the opening's size. It faces out of its room and draws its outline in the editor. Its `Spill` is the leak.
 - The lights, under their lamps, and a `WallMount` per wall saying what hangs on it, so it hides when the wall is cut.

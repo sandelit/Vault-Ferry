@@ -6,7 +6,9 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Fade by transparency]]
+- [[The audit's small fixes]]
+- [[Typed lookups and records]]
+- [[Split the two big scripts]]
 - [[Base NPC spike]]
 - [[The story's spine]]
 - [[Sound and ambience]]
@@ -20,10 +22,11 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## In progress
 
-- [[A quality audit]]
 
 ## Under review
 
+- [[Fade by transparency]]
+- [[A quality audit]]
 - [[Docs a person can read]]
 
 ## Done
@@ -50,3 +53,4 @@ Not needed for the slice.
 - [[The art test's look on the ship]]
 - [[Painterly shading and baked lighting]]
 - [[The toilet's own camera]]
+	
