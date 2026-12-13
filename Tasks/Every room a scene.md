@@ -16,3 +16,19 @@ tags: [task]
 No visible change per room, as in the pilot: headless check, both tests, a `--look-capture` set before and after. A bug in code being replaced gets fixed in passing and flagged.
 
 **Done when** every room's content shows and edits in its own scene, `dressing.gd` is gone, and the import builds nothing from markers.
+
+## Notes
+
+- **Started 2026-12-13**, on Thomas's go-ahead after the toilet pilot.
+- **The lounge** is `ferry/ship/lounge/lounge.tscn`, at `Afloat/Rooms/Lounge`; its `README.md` says what each node is. Nodes: `Volume` (six boxes), `Doorway` (to the outer deck) with its `Spill` and `Door`, `ToiletDoor` and `ToiletSpill` (moved in from `ship.tscn`), `Lamps` (seven sconces, four pendants, each with its `Light`, and the `Fill`), `Furniture`, `Clutter`, `SafetyKit`, `Loose` (the chairs, the Elder's armchair, the cup and the chip, moved in from `ship.tscn`), and `OnWall01`/`12`/`13`/`InWall01`. Built once by a script from the import's and the dressing's values, so nothing was retyped. `ship.tscn` lost every node it had under `Afloat/Ferry/Lounge`, so a reimport can no longer strip the lounge's props.
+- **What changed in code to make that work:**
+  - `ShipDoor` takes its model as a child (a `ModelPart`) and its width from its `doorway`, and sits under its `Doorway`.
+  - `WallMount` has `in_wall` for a door, which the cutaway reads instead of the `stands_in_wall` meta (still used by the dressing's bridge door).
+  - A sconce's `WallMount` part is its `Sconce` mesh, not the lamp, so its light (now the lamp's child) stays on while the lamp hides, as before.
+  - The toilet door can't point into the toilet's scene from the lounge's, so it finds the toilet by name: `Room.named()` and `Room.doorways()`. Rooms join their group on entering the tree, so the lookup works whichever scene is ready first.
+  - `ModelPart` cuts each part out of its file once in the game and keeps it, so the lounge's 30 parts (and later the car deck's 200) don't each instance their whole GLB, as the dressing's templates avoided.
+- **Dead code gone:** with both isolated rooms in scenes, the import builds no spills any more (`_add_spills` removed), nor the sconce light defaults. The dressing lost the lounge's props, the sconce and pendant fixtures and the lounge door.
+- **Checks:** the headless check is clean and both tests pass. A snapshot of the whole ship in the running game (every mesh, light, body, doorway and wall attachment, in ship space) is identical before and after. The only differences are that the outer deck spill's mesh is now built at load rather than on import, and that the lounge has two roots (shell and scene). Two capture sets match both baselines: 0 of 15 shots differ.
+- **Checked, not a bug:** the toilet floor's `GB_Glass` is the greybox's dark teal tile (`"#1D2B29"`), not glass, so the lounge's view into the toilet in it is right.
+- **Left where it is:** the lounge's `Places` markers stay under `Afloat/Places` in `ship.tscn`, with everyone else's, as they belong to the schedules.
+- **Next:** the outer deck.

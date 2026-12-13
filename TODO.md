@@ -6,7 +6,6 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Every room a scene]]
 - [[Retire the generators]]
 - [[Docs a person can read]]
 - [[A quality audit]]
@@ -14,6 +13,8 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[Base NPC spike]]
 
 ## In progress
+
+- [[Every room a scene]]
 
 ## Under review
 
