@@ -39,10 +39,22 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 - **Maybe: The trail and the road.** The Hiker's trail starts beside the road where the joyride ended.
 - **Maybe: The Kiosk Worker served at the wedding.**
 - **Maybe: The one vignette that doesn't pause.** Henrik's. See [[Captain Henrik]].
+- **Maybe: The phone that rings.** A soul's phone rings at the same second every loop. Answer it and it's someone living, mid-life, leaving the same voicemail: the Groomsman's brother at the reception, asking where he is. You can't change what they say; you can choose who hears it.
+
+## Clue devices
+
+- **Keen: The crossword.** A newspaper crossword aboard, the same every loop. A soul says something that doesn't quite make sense: it's a clue's wording, spoken aloud. The player connects the remark to the clue, solves it, and the answer is the hint. Nothing is filled in on screen; the answer is knowledge the player keeps in their head.
+  - Example remark: "Fourteen letters, and none of them home." A player may first take it for real letters, or log entries, before they find it printed in the grid.
+  - Open: whose paper it is and where it lies (the lounge clutter already has a folded newspaper), which souls give clues, and what the answers point to. Maybe the grid's crossings tie the souls' clues together.
 
 ## Big turns
 
 - **Keen: [[The fake ending]].**
+- **Keen: The backwards loop.** Once, late on, a loop runs in reverse: the souls walk backwards, the cups slide back up the counter, the shot un-fires. Only the player moves forwards. Cheap to build, since every soul's position is worked out from the loop second. Open: what sets it off, and what it shows that a forward loop can't.
+- **Keen: The wake-up song.** Every loop opens with the same song, already playing on the kiosk radio as the player wakes: the first thing they hear, twenty or thirty times over. Then one loop starts in silence, and a player who knows that intro by heart notices before they've taken a step. It has to be our own song. Open: what the silence means. Candidates:
+  - The [[The Kiosk Worker|Kiosk Worker]] isn't there. It's her radio, and if she was never dead but in a coma, the silent morning is the one she woke up in the living world. Claude's pick.
+  - Something the player did has stuck: the first sign of a permanent change.
+  - This loop is different: the backwards loop or [[The fake ending]] starts in silence.
 - **Maybe: Henrik guards the dock.**
 
 ## Cast seeds
@@ -51,6 +63,7 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 - **Maybe: The Kiosk Worker might not be dead.**
 - **Maybe: The motorhome.** Engine idling, no answer to a knock, a word in the condensation.
 - **Maybe: The Hiker's map** of a route that isn't on this coast.
+- **Keen: The newcomer.** Partway through the game, someone wakes in the lounge who was never aboard before: newly dead, confused, living through their first loop in front of the player. The player knows the ship by now, so they're the one who could help, or leave them be. Maybe this is how [[The Hiker]] arrives, as he has no place on the ship yet. Open: when they arrive, and what helping them looks like.
 - **Maybe: A soul who chooses to stay.** One soul who works it out and refuses to leave: an antagonist, and a picture of who the player could become.
 - **Maybe: Soul states.** Denial (default), unease (something doesn't fit; dialogue shifts for the rest of the loop), resolution.
 - **Maybe: Each soul's one true thing.** Something a soul needs to hear or hold before they can let go. Often another soul, or an object tied to one, so finding connections and finding these become the same work.
