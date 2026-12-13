@@ -1,9 +1,9 @@
 # CLAUDE.md: the Ferry vault
 
 This Obsidian vault is the design source of truth for *Ferry 6:40*. Start at `GDD.md`, the hub.
-The Godot project is `../ferry/`, and its engine conventions are in `../CLAUDE.md`. Design is
-decided here and engine facts live there. When a code change alters the intended design, update
-the note in the same pass.
+The Godot project is `../ferry/`, and its engine conventions are in `../CLAUDE.md` and the
+README in each `../ferry/` folder. Design is decided here and engine facts live there. When a
+code change alters the intended design, update the note in the same pass.
 
 ## Rules
 

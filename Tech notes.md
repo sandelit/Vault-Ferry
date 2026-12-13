@@ -1,6 +1,6 @@
 # Tech notes
 
-Back to [[GDD]]. The decisions behind the engine, and why. How the code does it is in `../CLAUDE.md`.
+Back to [[GDD]]. The decisions behind the engine, and why. How the code does it is in the READMEs in `ferry/`, starting at `ferry/README.md`.
 
 ## Loop architecture
 
@@ -41,7 +41,7 @@ Decided December 2026, to make the project something a person can find their way
 
 - **Content is files you can open, not code that builds it.** Anything placed, looked at, tuned or clicked lives in a scene or a `.blend`. Code builds only what is dynamic (room visibility's fades, the cutaway, the loop). If code must build something visible, it is a `@tool` script, so the editor shows it.
 - **The `.blend` is the master** of every model, edited by hand, and lives in `art/work/<Model>/`, as in The Moose. Godot never sees a `.blend`: the master's collection exporter writes the `.glb` beside it, and that `.glb` is copied into `ferry/` beside the scene that uses it. A model stays in `art/` until a scene uses it. The build scripts are kept in an archive and write only to `art/wip/`, never to a master. The cast is the exception for now: its bodies, rig and poses stay script-built.
-- **One scene per room** at the ship's origin, beside the one shell model: its volume, lights, doorways, props, fixtures and interactables. Nothing sits under the model's own nodes, so a reimport can't strip it. The model is geometry and collision only. The toilet is the first (`ferry/ship/toilet/`, with a README); a thing on a room's boundary that must fade with the other room belongs to that room's scene.
+- **One scene per room** at the ship's origin, beside the one shell model: its volume, lights, doorways, props, fixtures and interactables. Nothing sits under the model's own nodes, so a reimport can't strip it. The model is geometry and collision only. Every room has one, in `ferry/ship/<room>/` with a README; a thing on a room's boundary that must fade with the other room belongs to that room's scene.
 - **The editor shows the game's look:** the surfaces are real materials, not treated on load.
 - **Code is documented beside it:** a short README per folder, with the why; this vault keeps design and the engine decisions.
 
@@ -50,9 +50,11 @@ Decided December 2026, to make the project something a person can find their way
 See also [[#Content lives in scenes]].
 
 - **The model is a shell split per room,** so each room can hide or fade on its own. The lounge is the tricky one: its roof is also a walkable room.
-- **The model is geometry and collision only.** Each room's node in it is paired by name with the room's scene, which holds its volume, lights, doorways, railings and models as nodes. Spawn points and the souls' places are placed in Godot too.
+- **The model is geometry and collision only.** Each room's node in it is paired by name with the room's scene; a node is a room's when a scene of that name has a volume, and the rest is the exterior. The only data the model carries are two custom properties: `collision` on the colliders and `wall` on the walls that can be cut.
+- **The layout is nodes in Godot, not markers in Blender:** a room's volume, mode and hide list (a `Room`), its doorways (a `Doorway` each, outlined in the editor), the floor seen through a door (a `Spill`, built by a `@tool` script), its lights under their lamps, which things hang on which wall (a `WallMount` per wall, naming the wall), and the railings you can lean on. Spawn points and the souls' places are markers in the ship scene. Moving one means opening the scene, not re-exporting the model.
+- **Collision is set up on import** (`ferry/ship/ferry_import.gd`): walk colliders on the solid and floor layers, so clicks land only on floors, block colliders on solid only, and a copy of the hull as a click occluder. Moving a wall in Blender never means editing Godot.
 - **Simplified collision** for the decks, not the visual mesh. The navmesh is baked in the editor from it and saved with the ship; it's in the ship's own space, so paths don't move while it rocks.
-- **Bolted-down models are placed in their room's scene,** and the shell keeps their collision. **Loose things are Godot scenes** (the chairs, the armchair), as they move or change; paths go round them, as each has a footprint the navmesh is baked round.
+- **Bolted-down models are placed in their room's scene,** and the shell keeps their collision. A file holding several models is placed one model at a time (a `ModelPart`). **Loose things are Godot scenes** (the chairs, the armchair), as they move or change; paths go round them, as each has a footprint the navmesh is baked round.
 - **Railings are walls for navigation.** The stretches where you can lean or jump are `Railing` nodes in the outer deck's scene.
 - **The lifeboat is its own model,** since it gets launched and comes back each loop.
 - Check the [[Lounge roof]] sightline with the real camera before relying on the roof-figure idea.
@@ -96,7 +98,7 @@ The lounge art test is deleted; `ferry/art_test/` is in `ferry/`'s history up to
 
 ## The look on the ship
 
-The ship's look is one preset, Faraway, in `ferry/look/` (engine detail in `../CLAUDE.md`); the switchable test with the other candidates is on the `look-test` branch. See [[Art & Audio#Open]].
+The ship's look is one preset, Faraway, in `ferry/look/` (engine detail in its README); the switchable test with the other candidates is on the `look-test` branch. See [[Art & Audio#Open]].
 
 - **A preset is a resource**, its start values and its `late` values (T+400), blended along one curve by the loop second. The look is the clock without a separate clock script.
 - **Room visibility stays the only writer** of the material copies, the light energy and the background colour. The look hands it the background colour to darken.
@@ -119,7 +121,7 @@ The ship test (`ferry_test.tscn`) and the baked lightmap variant (`main_baked.ts
 - Cutaway: meshes starting more than 2.3 m above the player's deck were hidden, and everything on the camera side of the player was cut 0.6 m above that deck (the art test cuts at 0.4). As in the art test, `discard` drops shadows too, so every mesh needed an uncut shadow-only twin. [[Room visibility]] replaces this.
 - Room areas were split so that walking between any two spaces crossed into a box of the other one. That's the same idea as "every walkable spot belongs to exactly one room volume".
 - Tuned light values: fill `5F7E96`, deck fill `4E6A82`, fill energy 1.5 with attenuation 0.35, practicals 1.4, lantern fog energy 6.0, sconces 1.6 with range 3.0.
-- Room boxes, lights and spawn points were hard-coded in Blender coordinates. The plan now is to put them in the Blender model as named empties (see [[Walk the real ship]]). The old numbers are a starting point.
+- Room boxes, lights and spawn points were hard-coded in Blender coordinates. They're nodes in the room scenes and the ship scene now.
 
 **Baked variant:** a saved snapshot of the generated lounge plus a `LightmapGI`.
 

@@ -37,8 +37,8 @@ That one value drives everything:
 
 | What     | How                                                                                                                                                                                                                                          |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Geometry | Albedo, specular and emission fade toward black into the void. On the greybox each room gets its own copies of its materials, darkened by the value; with the art test's shaders it becomes `instance uniform float room_visibility`. At 0, the room's root is set invisible, which also cuts draw calls. |
-| Lights   | Energy × visibility, multiplied on top of the loop clock. Base energies stored at startup. Replaces `room.gd`'s 15% dimming.                                                                                                                 |
+| Geometry | Albedo, specular and emission fade toward black into the void. Each room gets its own copies of its materials, darkened by the value. At 0, the room's root is set invisible, which also cuts draw calls. |
+| Lights   | Energy × visibility. Base energies stored at startup.                                                                                                                 |
 | NPCs     | Each NPC belongs to the room it's standing in and takes that room's visibility. Walking through a doorway, it fades across the doorway's blend, as the rooms do. |
 | Exterior | The sea, the fog and the rain fade with the exterior value, so an isolated room has no fog inside.                                                                                                                                           |
 | Clicks   | The click raycast skips hits in rooms below 0.5 visibility. Otherwise, clicking into the enclosed car deck hits the faded outer deck floor above it and sends the player upstairs.                                                           |
@@ -48,23 +48,29 @@ That one value drives everything:
 
 ## Doors and boundaries
 
-- **Doors leak.** From an isolated room, the floor just past each door shows (about 1.2 m past the wall), fading into the void, so you can see there's a door. Clicking it walks you through. For now that's every door out of the lounge and the toilet, both ways; once there are real doors, a closed one (the toilet's) may stop leaking.
+- **Doors leak.** From an isolated room, the floor just past each door shows (about 1.2 m past the wall), fading into the void, so you can see there's a door. Clicking it walks you through. That's every door out of the lounge and the toilet, both ways. A closed door (the toilet's when it's taken) may stop leaking later.
 - **A walk never stops in a doorway.** A click that would end in a door's blend ends just clear of it, on the side clicked: the leak takes you through, your own floor by the door keeps you in. So the rooms always settle fully lit or fully dark.
 - **The current room changes when the player enters a different room volume**, not when they leave one. Standing in a doorway can't flicker between rooms.
 - Every walkable spot, stairs and doorways included, belongs to exactly one room volume.
 - **The fade doesn't depend on that switch.** It comes from the player's position across the doorway, so it's smooth even though the current room changes at one line.
 
-## Authoring in Blender
+## Authoring a room
 
-Per room, in its own collection (see [[Tech notes#Importing the ship]]):
+A room is two halves paired by name (see [[Tech notes#Importing the ship]]): its shell in the ship model, made in Blender, and its scene in Godot, which holds everything else. The details are in `ferry/ship/README.md` and each room's own README.
+
+**The shell**, one collection per room:
 
 - Visual meshes, and simplified collision in two parts: walk (floors and stair slopes, the only thing clicks land on) and block (walls, railings, furniture).
-- The room volume as box empties. A curved wall gets boxes stepping round it, inside it for the room and outside it for the room beyond, so standing outside a wall never counts as being inside.
 - Walls: one object per wall, facing out of the room, so the camera-facing ones can be cut.
-- Custom properties: `mode` (`isolated`, `open`, `gradient`).
-- Car deck: `fade_start` and `fade_end` empties.
-- Doors out of isolated rooms, and the wheelhouse door (for the roof's fade; it doesn't leak): a `doorway` empty on the threshold, with the room on the other side (`to`) and the door's size. It faces out of its room.
-- Bridge roof and radar mast: their own objects in the bridge's collection, named so the bridge can list them as hidden. The horn is its own model, put under the bridge in Godot.
+- The bridge roof and radar mast: their own objects, named so the bridge can list them as hidden.
+
+**The room's scene:**
+
+- The room's volume (`Volume`): box shapes, with the room's mode (`isolated`, `open`, `gradient`). A curved wall gets boxes stepping round it, inside it for the room and outside it for the room beyond, so standing outside a wall never counts as being inside.
+- The bridge's volume lists what it hides, by name: the roof and mast in the shell, the horn's trumpets in its own scene.
+- The car deck's volume points at its `FadeStart` and `FadeEnd` markers.
+- A `Doorway` on the threshold of each door out of an isolated room, and of the wheelhouse door (for the roof's fade; it doesn't leak), with the room on the other side (`to`) and the opening's size. It faces out of its room and draws its outline in the editor. Its `Spill` is the leak.
+- The lights, under their lamps, and a `WallMount` per wall saying what hangs on it, so it hides when the wall is cut.
 
 
 ## Open

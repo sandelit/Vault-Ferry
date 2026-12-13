@@ -6,8 +6,6 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Docs a person can read]]
-- [[A quality audit]]
 - [[Fade by transparency]]
 - [[Base NPC spike]]
 - [[The story's spine]]
@@ -22,13 +20,11 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## In progress
 
+- [[A quality audit]]
+
 ## Under review
 
-- [[Retire the generators]]
-- [[Every room a scene]]
-- [[The toilet as a room scene]]
-- [[The look in the editor]]
-- [[Clear out the leftovers]]
+- [[Docs a person can read]]
 
 ## Done
 
@@ -38,6 +34,11 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[Walk the real ship]]
 - [[The loop]]
 - [[One game, not two test beds]]
+- [[Retire the generators]]
+- [[Every room a scene]]
+- [[The toilet as a room scene]]
+- [[The look in the editor]]
+- [[Clear out the leftovers]]
 
 ## Parked
 

@@ -44,12 +44,12 @@ What [[The two slice chains]] needs. Do these first.
 
 ## 2. Doors
 
-The shell has openings and no doors, and every one leaks a spill of floor for now ([[Room visibility]]). Each door: frame, leaf on its hinge pivot, handle, a window where it fits.
+Each door: frame, leaf on its hinge pivot, handle, a window where it fits. A door out of an isolated room still leaks a spill of floor ([[Room visibility]]).
 
 - [x] The lounge's door to the [[Outer deck]] (the shell has one, on the left).
 - [x] The toilet door (above).
 - [x] The door from the [[Lounge roof]] into the [[Bridge]].
-- [x] A heavy steel door with dogs (lever clamps) for the stairs down to the [[Car deck]], if it gets one (`build_bulkhead_door.py`: built, not placed; the dogs turn one by one).
+- [x] A heavy steel door with dogs (lever clamps) for the stairs down to the [[Car deck]], if it gets one (`art/wip/BulkheadDoor.blend`: built, not placed; the dogs turn one by one).
 
 ## 3. The rest of the cast
 
@@ -64,46 +64,46 @@ Not in the slice, but the notes place them.
 
 ## 4. Rooms, room by room
 
-What's already in the shell is noted, so a session knows whether it's replacing a block or adding something new.
+All built. Each is placed in its room's scene (`ferry/ship/<room>/`, whose README lists what's there); the shell keeps the bolted-down ones' collision.
 
-**[[Lounge]]** (the shell has the kiosk block, seating, tables, pillars; the chairs and armchair are primitive scenes in `ferry/props/`)
+**[[Lounge]]**
 
 - [x] **The kiosk**, properly: counter, till, coffee machine, cups, a menu board, a display fridge. The cups need to be separate objects: they slide in the final minute.
 - [x] **The bleeding heart plant** in its pot, on the counter. Drooping heart-shaped flowers on arching stems: the one organic hero prop. See [[Bleeding Heart]].
 - [x] **A vending coffee machine** (pillar 1 names it).
-- [x] **The lounge chair**, replacing `props/chair.tscn`: chrome frame, padded seat. Loose, so no collision in the GLB.
-- [x] **The Elder's armchair**, replacing `props/elder_chair.tscn`, sized for `Elder.glb`.
+- [x] **The lounge chair** (`props/chair.tscn`): chrome frame, padded seat. Loose, so no collision in the GLB.
+- [x] **The Elder's armchair** (`props/elder_chair.tscn`), sized for `Elder.glb`.
 - [x] **The scarf**, already enormous: a stripe per loop, so it's built from repeated stripe segments the game can add one at a time from `loop_count`, trailing from her needles onto the floor.
-- [x] **Wall sconces**, the fixtures for the sconce lights the import places.
+- [x] **Wall sconces**, the fixtures for the lounge's sconce lights.
 - [x] **Pedestal tables and booths**, if the shell's blocks don't hold up close.
 - [x] **Potted plants** besides the bleeding heart, so it doesn't stand out as the only one.
 
-**[[Toilet]]** (the shell has the fixtures)
+**[[Toilet]]**
 
 - [x] Sink and mirror, paper dispenser, bin, hand dryer, a grab rail (and the bowl and cistern, replacing the shell's blocks). Small and cramped, a few hundred triangles each.
 
-**[[Outer deck]]** (liferaft canisters and props are in the shell's dressing, not exported)
+**[[Outer deck]]**
 
 - [x] **The liferaft canisters** on their cradles, as a game model.
 - [x] **A life ring** on a bracket
 - [x] **Bollards and coiled rope** at the rear.
 
-**[[Lounge roof]]** (benches and the lifejacket chest are in the shell)
+**[[Lounge roof]]**
 
 - [x] **The lifejacket chest**, with a lid on its hinge.
 - [x] **A lifejacket**, folded.
 
-**[[Bridge]]** (the shell has the console and a radar on the roof)
+**[[Bridge]]**
 
 - [x] **The wheel** (or the small helm a ferry this size has), the captain's chair, the chart table.
 - [x] **Henrik's logbook**, open and closed.
 - [x] **The horn control** (above).
 - [x] **Instruments** for the console: radar screen, radio handset, throttles.
 
-**[[Car deck]]** (the shell has markings, casings and the hidden panel block)
+**[[Car deck]]**
 
 - [x] **The hiding boxes**: a stack of crates and cargo the player can stand behind, with a gap to watch through.
-- [x] **The hidden wall panel**, replacing `props/deckhand_panel.tscn`: flush plate, its screws, the plate as its own object.
+- [x] **The hidden wall panel** (`ship/car_deck/hidden_panel.tscn`): flush plate, its screws, the plate as its own object.
 - [x] **The clock inside the panel**: no hands, marked in 400 ticks, wound by the Deckhand. Late game, but the strangest object on the ship. See [[Deckhand's panel]].
 - [x] **The screwdriver.**
 - [x] **The Joyrider's car**: a boxy old estate car, no brand. Doors as separate objects, headlights as emissive parts, a horn.
@@ -113,22 +113,22 @@ What's already in the shell is noted, so a session knows whether it's replacing 
 
 ## 5. If the idea lands
 
-From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for fun or for a pitch, and leave the design as it is.
+From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for fun or for a pitch, and leave the design as it is. They stay in `art/wip/` until a scene uses one; then each gets its master in `art/work/`.
 
-- [x] The spinning top on a lounge table (`build_spinning_top.py`).
-- [x] The Deckhand's booth (`build_deckhand_booth.py`: with his gloves on a hook and the tin of fares, `FareTin_Coin001`-`060`, one per loop like the scarf's stripes).
-- [x] Gulls on the railing, perched and facing one way (`build_gull.py`: one gull, its head turning on its own pivot, so a rail of them can all look at the player).
-- [x] Bridge binoculars and the PA microphone (`build_bridge_extras.py`).
+- [x] The spinning top on a lounge table (`art/wip/SpinningTop.blend`).
+- [x] The Deckhand's booth (`art/wip/DeckhandBooth.blend`: with his gloves on a hook and the tin of fares, `FareTin_Coin001`-`060`, one per loop like the scarf's stripes).
+- [x] Gulls on the railing, perched and facing one way (`art/wip/Gull.blend`: one gull, its head turning on its own pivot, so a rail of them can all look at the player).
+- [x] Bridge binoculars and the PA microphone (`art/wip/BridgeExtras.blend`).
 - [ ] Empty lifeboats drifting in the fog (the lifeboat, dropped and swamped: a variant, not a new model).
-- [x] The Elder's rowboat, for ending A, with oars on their pivots (`build_rowboat.py`: clinker-built, a lantern at the prow as on the chip).
-- [x] A distant shore and harbour lights, as a silhouette strip (`build_shore.py`: the lights their own object, to bring up).
+- [x] The Elder's rowboat, for ending A, with oars on their pivots (`art/wip/Rowboat.blend`: clinker-built, a lantern at the prow as on the chip).
+- [x] A distant shore and harbour lights, as a silhouette strip (`art/wip/Shore.blend`: the lights their own object, to bring up).
 
 ## 6. Ship dressing
 
 What any ferry has on its walls, which no note asks for but every room needs to read as a ship.
 
-- [x] **The safety kit** (`build_safety_kit.py`): a fire extinguisher in its bracket, a fire hose cabinet (its glass door opens), an evacuation plan, the muster station sign, a wall bin. All wall-mounted the same way, so each goes on a wall the same way.
-- [x] **Light fixtures** for the lamps that aren't sconces (`build_light_fixtures.py`): the deck lanterns on posts, a caged bulkhead lamp over the crew and wheelhouse doors, the car deck's fluorescent battens and rear floodlights, the lounge's pendants over the round tables, the toilet's ceiling light. Each sits on its marker at identity, its glow its own material.
-- [x] **Lounge clutter** (`build_lounge_clutter.py`): a folded newspaper, a takeaway cup, a holdall, a furled umbrella, a paperback left face down. For the seats, tables and floor, so the lounge looks lived in.
-- [x] **Car deck services** (`build_car_deck_services.py`): 4 m sections of pipe run, cable tray and drencher line to repeat along the ceiling, a wall vent fan (its blades turn) and the car deck's sign, NO SMOKING over PASSENGERS ARE NOT PERMITTED ON THE CAR DECK DURING THE CROSSING.
-- [x] **Deck fittings** (`build_deck_fittings.py`): the slatted deck bench (for the lounge roof's benches and the crew's), the mushroom vents, a deck locker (its lid opens) and the landing's searchlight (its head turns and tilts), models for the shell's stand-in blocks.
+- [x] **The safety kit** (`art/work/SafetyKit/`): a fire extinguisher in its bracket, a fire hose cabinet (its glass door opens), an evacuation plan, the muster station sign, a wall bin. All wall-mounted the same way, so each goes on a wall the same way.
+- [x] **Light fixtures** for the lamps that aren't sconces (`art/work/LightFixtures/`): the deck lanterns on posts, a caged bulkhead lamp over the crew and wheelhouse doors, the car deck's fluorescent battens and rear floodlights, the lounge's pendants over the round tables, the toilet's ceiling light. Each is placed in its room's scene with its light as a child, its glow its own material.
+- [x] **Lounge clutter** (`art/work/LoungeClutter/`): a folded newspaper, a takeaway cup, a holdall, a furled umbrella, a paperback left face down. For the seats, tables and floor, so the lounge looks lived in.
+- [x] **Car deck services** (`art/work/CarDeckServices/`): 4 m sections of pipe run, cable tray and drencher line to repeat along the ceiling, a wall vent fan (its blades turn) and the car deck's sign, NO SMOKING over PASSENGERS ARE NOT PERMITTED ON THE CAR DECK DURING THE CROSSING.
+- [x] **Deck fittings** (`art/work/DeckFittings/`): the slatted deck bench (for the lounge roof's benches and the crew's), the mushroom vents, a deck locker (its lid opens) and the landing's searchlight (its head turns and tilts), models for the shell's stand-in blocks.
