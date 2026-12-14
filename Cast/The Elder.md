@@ -31,7 +31,8 @@ Hades, disguised as a knitting grandma. She runs the crossing.
 
 ## "They thought of that"
 
-- **Jumping in the first ten seconds:** a Steam achievement, and the Elder says something like "Well, that was quick."
+- **Jumping in the first ten seconds:** a Steam achievement, and as the player wakes the Elder says something like "Well, that was quick."
+- **Jumping again and again:** end five loops in a row by jumping overboard, and as the player wakes she says "Again?" Any other death starts the count over.
 
 ## Ideas
 

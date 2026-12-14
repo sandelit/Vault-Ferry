@@ -7,8 +7,14 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 ## TODO
 
 - [[Saving and the menus]]
+- [[Freeze the screen, busy souls]]
+- [[Standing in the way]]
 - [[A tinkerable ship]]
 - [[Base NPC spike]]
+- [[The ship moves]]
+- [[Clicks that feel good]]
+- [[The figure on the roof]]
+- [[The Elder notices]]
 - [[The story's spine]]
 - [[Sound and ambience]]
 - [[Teaching the first loop]]

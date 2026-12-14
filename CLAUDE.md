@@ -37,6 +37,7 @@ code change alters the intended design, update the note in the same pass.
 | `Ideas.md` | The inbox for anything undecided | — |
 | `Art & Audio.md`, `Tech notes.md`, `Room visibility.md` | Look, sound, and engine architecture | — |
 | `Model list.md` | Every model to build in Blender, as a checklist | — |
+| `Sound list.md` | Every sound to make or find, as a checklist | — |
 | `TODO.md` | The board: one link per task in TODO, In progress, Under review, Done and Parked | — |
 | `Tasks/` | One note per task on the board | `_Templates/Task.md` |
 | `Overview.base` | Bases views over the frontmatter below | — |

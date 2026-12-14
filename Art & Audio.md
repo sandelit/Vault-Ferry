@@ -32,31 +32,7 @@ Every model the notes call for, slice first: [[Model list]].
 
 ## Sound list
 
-Every sound the notes call for, by where it plays. Nothing final is in the project yet. Sound carries through isolated rooms ([[Room visibility]]), so the ship-wide sounds are how the player follows the loop from the lounge or the toilet.
-
-**Ship-wide**
-
-- [ ] Rain and wind, building across the 400 s: the look is the clock, and so is the weather.
-- [ ] The gunshot, heard all over the ship. (A placeholder plays for now: swap `ferry/cast/smoker/gunshot.wav`.)
-- [ ] The horn, from the bridge. (A placeholder chord plays for now: swap `ferry/ship/bridge/horn.wav`.)
-- [ ] The final minute: hull groans, water, and the music that starts before the end.
-- [ ] The death reset: silence.
-
-**[[Lounge]]**
-
-- [ ] The Elder's knitting, and its stopping.
-- [ ] Cups sliding along the kiosk counter in the final minute.
-
-**[[Toilet]]**
-
-- [ ] The Groomsman banging on the locked door.
-
-**[[Car deck]]**
-
-- [ ] The Joyrider's car music.
-- [ ] The motorhome's idling engine.
-
-**Ideas, not decided:** the Groomsman's speech over the bridge PA, the gulls on the outer deck railing.
+Every sound the game calls for, by where it plays, as a shopping list: [[Sound list]].
 
 ## References
 

@@ -24,7 +24,10 @@ Back to [[GDD]]. The decisions behind the engine, and why. How the code does it 
 
 - **One thing, one verb.** A click walks the player over and the thing acts on arrival, with no menu. The railing is the exception: lean or jump.
 - **Hovering names the thing and lights it up,** and the cursor turns to a pointing hand, so what's clickable is never a hunt.
-- **The clock stands still while you talk or look at a clue.** Everything aboard is a function of it, so the ship waits, and a conversation can't make you miss a beat.
+- **The ship freezes while you talk or look at a clue.** Not just the clock: the whole screen. Everything aboard is a function of the second, so nothing can happen mid-conversation, and nothing is skipped. A conversation started at T+299 ends, and the shot comes a second later. Reading speed is never a skill.
+- **Reactions never edit a schedule, conversations included.** Talking can't hold a soul in place or make them late. "Keep them talking" is never a general solution; if a chain wants it, it's an authored reaction for that one case.
+- **Talkable is a property of the schedule entry.** Sitting, pacing and smoking are talkable; walking somewhere with purpose, or acting (drawing the gun, bolting for the toilet), isn't. A soul that isn't talkable refuses on the spot, without the walk: "Not now." They don't stop what they're doing.
+- **Hover shows it.** Over a soul who won't talk, the cursor is the greyed version. It's a quiet clue too: the Smoker turning busy around T+295 says something's coming.
 - **Clues come up close,** in an inspect view you can turn over, when taken and when clicked in the inventory.
 - **Taking is world state:** a reset or a jump brings the item back.
 - **A thing that won't take an item refuses on the spot,** without the walk. The railing takes anything: overboard.

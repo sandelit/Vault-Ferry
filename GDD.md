@@ -119,6 +119,7 @@ Not placed yet: [[The Hiker]].
 What happens with no player input. The empty-loop test asserts this; every new chain adds a line. Where everyone is in between: [[Schedules]].
 
 - **T+0** Dawn departure. Light warm, fog thin. The player wakes in the lounge.
+- **T+60** A gull lands on the outer deck's railing. See [[Outer deck]].
 - **T+240–280** The Businessman takes a toilet break, then goes back to pacing.
 - **T+300** The Smoker enters the lounge and shoots the Businessman, every loop. The loop resets.
 - **T+340** The final minute begins: list, sliding cups, hull noise, horn.
