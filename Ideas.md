@@ -27,7 +27,6 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 
 - **Keen: Jump in the first ten seconds.** Achievement plus a line from the Elder.
 - **Keen: Hide in the toilet all loop.** See [[Toilet]].
-- **Keen: The top that never falls.** See [[Lounge]].
 - **Maybe: Planting the idea.** The Businessman can't be told he's dead; the player arranges what he sees until he reaches it himself.
 - **Maybe: Sit with the Elder for a whole loop.** Her last line changes every time.
 - **Maybe: Follow one soul start to finish.** Each soul's 400 seconds hides a moment only a full follow reveals.

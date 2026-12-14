@@ -18,6 +18,14 @@ Nobody by default.
 - [[The Businessman]] uses it T+240–280. If it's taken at his break, the player inside included, he turns back and goes on pacing.
 - [[The Groomsman]] bolts here when woken, unless it's occupied.
 
+## Toys
+
+Flavour, as in the [[Lounge]]. See [[A tinkerable ship]].
+
+- **The light switch.** Off, the toilet's light goes dark.
+- **The flush.** The bowl flushes; the water swirls and settles.
+- **The tap.** Runs into the sink until clicked again.
+
 ## Hooks
 
 - Whether the toilet is occupied when the Groomsman wakes decides where he goes. See [[Groomsman - the toilet]].

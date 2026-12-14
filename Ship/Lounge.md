@@ -29,9 +29,14 @@ The main passenger lounge. Where every loop starts.
 - The Elder's scarf, already enormous on loop one.
 - In the final minute, cups slide along the kiosk counter.
 
-## Ideas
+## Toys
 
-- A spinning top on a table that never falls; knock it over and it's spinning again next loop.
+Flavour: nothing hangs on them. Each starts every loop the same and works out what it does from the second it was clicked. See [[A tinkerable ship]].
+
+- **The top that never falls.** A spinning top on a round table, spinning all loop. Knock it over and it lies there for the rest of the loop; next loop it's spinning again.
+- **The vending machine.** Buy a can and it drops to the floor, then rolls with the ship's roll, faster and further in the final minute's list.
+- **The kiosk radio.** A small radio on the counter. Each click tunes to the next station. Every station is a programme running on the loop clock, so tuning in at T+200 hears the same point of it every loop. One is a weather report that follows the loop's own weather. What the stations play is placeholder until a pass with Thomas; it starts every loop on the same station (see the wake-up song in [[Ideas]]).
+- **The light switch.** By the door to the outer deck. Off, the lounge's lamps go dark for the rest of the loop or until switched back.
 
 ## Build notes
 

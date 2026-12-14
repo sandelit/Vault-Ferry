@@ -21,7 +21,14 @@ The smoking deck. Open air, wind, a view of the hull and the sea.
 - **The railing.** Gaze to fast-forward; jump to reset. You can do either anywhere along the railing beside the [[Lounge]], on both sides.
 - The Groomsman's alternate route. See [[Groomsman - the toilet]].
 
+## Toys
+
+Flavour, as in the [[Lounge]]. See [[A tinkerable ship]].
+
+- **The coin binoculars.** On a post at the railing. Look through them and the view goes out to sea; the fog closing in over the loop is what you see. Clicking again steps back. The clock doesn't stop while you look.
+- **The gull.** Lands on the railing at T+? every loop and stays, its head turning to follow the player. Click it and it flies off for the rest of the loop.
+
 ## Ideas
 
-- A gull lands on the railing at the same second every loop. One late loop, the whole rail is lined with them, all facing you.
+- One late loop, the whole rail is lined with gulls, all facing you.
 - If the player stays at the railing through the end of the loop, the shore lights come up, and they're the harbour you left.

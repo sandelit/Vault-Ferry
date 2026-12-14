@@ -6,31 +6,29 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[The audit's small fixes]]
-- [[Typed lookups and records]]
-- [[Split the two big scripts]]
+- [[Saving and the menus]]
+- [[A tinkerable ship]]
 - [[Base NPC spike]]
 - [[The story's spine]]
 - [[Sound and ambience]]
-- [[A tinkerable ship]]
+- [[Teaching the first loop]]
 - [[The slice, played by strangers]]
 - [[Decide the art style]]
 - [[Every chain drafted]]
 - [[A store page]]
 - [[The whole game in greybox]]
-- [[Saving and the menus]]
 
 ## In progress
 
 
 ## Under review
 
-- [[Fade by transparency]]
-- [[A quality audit]]
-- [[Docs a person can read]]
 
 ## Done
 
+- [[Split the two big scripts]]
+- [[Typed lookups and records]]
+- [[The audit's small fixes]]
 - [[The two slice chains]]
 - [[Jump to any second]]
 - [[Souls on a schedule]]
@@ -42,6 +40,9 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[The toilet as a room scene]]
 - [[The look in the editor]]
 - [[Clear out the leftovers]]
+- [[Fade by transparency]]
+- [[A quality audit]]
+- [[Docs a person can read]]
 
 ## Parked
 
