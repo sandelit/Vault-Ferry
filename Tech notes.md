@@ -38,6 +38,15 @@ Back to [[GDD]]. The decisions behind the engine, and why. How the code does it 
 - **The jump later ships as a player mechanic:** the watch in the [[Deckhand's panel]] rolls time back and forward. A jump is a reload with the clock set to the target, so permanent flags carry over and everything else starts fresh. It isn't a death, so `loop_count` stays and the player keeps their spot.
 - **Two headless tests** check the [[GDD#Baseline timeline|baseline timeline]]: the empty loop, and each chain played with its inputs. Every new chain adds lines to both.
 
+## Saving and the menus
+
+- **The reset is the save point.** One save slot holds what survives a reset (the facts, the world flags and `loop_count`) and nothing from inside a loop, so loading always starts a fresh loop at T+0. It's written as they change, so there's no save button and quitting loses only the loop in progress, as a death would.
+- **The save format** is versioned JSON in `user://save.json`: `{"version": 1, "loop_count": 3, "facts": [...], "world_flags": [...]}`, names as in [[Flags & Facts]]. A name no longer in the registry is dropped with a warning, so renaming a fact can't brick a save; a newer build's save is refused. Written beside itself and moved over, so a crash mid-write keeps the old one.
+- **The main menu is over the ship**, at dawn with the clock held at T+0: no menu scene and no second load. New game over a save asks first, then starts the loop over, since the ship behind was built from the save's world flags.
+- **The pause menu** is on Escape, once the inspect view or a conversation has had it. It stops the clock and the player.
+- **Settings are kept apart from the save** (`user://settings.cfg`), so a new game keeps them: three volumes (master, music, effects, each a bus), the window, its size, vsync.
+- **Tests and the look capture never touch the save** and skip the main menu. A release build has no debug keys.
+
 ## Content lives in scenes
 
 Decided December 2026, to make the project something a person can find their way around and edit by hand; the move is on the [[TODO|board]].

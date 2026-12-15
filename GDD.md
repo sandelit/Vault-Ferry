@@ -53,6 +53,8 @@ The player wakes in the passenger lounge with no idea where they are, among pass
 
 Facts and world flags are booleans. Facts appear as dialogue options only with the person they concern. No journal unless it proves necessary. Full list in [[Flags & Facts]].
 
+The game saves what survives a reset, as it changes, and nothing else: quitting mid-loop and starting again begins a fresh loop with the same facts, flags and loop count. There's one save, and no save button ([[Tech notes#Saving and the menus]]).
+
 **Verbs**
 
 - Walk between rooms in a cutaway dollhouse view.
