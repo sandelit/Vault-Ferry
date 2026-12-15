@@ -24,10 +24,8 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
-- [[The Elder notices]]
 - [[Saving and the menus]]
 - [[Base NPC spike]]
-- [[Standing in the way]]
 - [[Freeze the screen, busy souls]]
 
 ## Done
@@ -49,6 +47,8 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[Fade by transparency]]
 - [[A quality audit]]
 - [[Docs a person can read]]
+- [[The Elder notices]]
+- [[Standing in the way]]
 
 ## Parked
 
