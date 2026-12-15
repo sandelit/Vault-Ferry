@@ -6,9 +6,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Freeze the screen, busy souls]]
 - [[A tinkerable ship]]
-- [[The ship moves]]
 - [[Clicks that feel good]]
 - [[The figure on the roof]]
 - [[The Elder notices]]
@@ -23,12 +21,14 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## In progress
 
+- [[The ship moves]]
 
 ## Under review
 
 - [[Saving and the menus]]
 - [[Base NPC spike]]
 - [[Standing in the way]]
+- [[Freeze the screen, busy souls]]
 
 ## Done
 
