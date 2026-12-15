@@ -17,6 +17,7 @@ Dead, and doesn't know it. Who they were and how they died is open.
 - Wakes in the [[Lounge]] at T+0 with no idea where they are.
 - Keeps their knowledge between loops. No one else does.
 - Every jump overboard is a drowning they keep running from.
+- **Looks like** a plain passenger: a rust-orange rain jacket zipped to the chin, dark trousers, boots, short hair, no age or sex to read a story into ([[Base NPC spike]], a first pass for review).
 
 ## Leaning (not locked): left behind
 
