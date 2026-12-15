@@ -15,7 +15,7 @@ Split from [[Sound and ambience]]. The ship is mostly still, so it feels dead. M
 - [ ] **The bridge's wipers**, sweeping faster as the rain builds.
 - [ ] **The Smoker's cigarette smoke**, a thin wisp from the ember while she smokes.
 
-Rules that apply: Afloat alone moves the ship, so everything here moves inside it. Room visibility alone sets a lamp's energy, so swaying moves the lamp and its light, never its brightness. New models follow the art rules (palette, primitives, `art/work/` master).
+Rules that apply: Afloat alone moves the ship, so everything here moves inside it. Room visibility alone sets a lamp's energy, so swaying moves the lamp and its light, never its brightness. New models follow the art rules (primitives, `art/work/` master).
 
 **Done when** standing anywhere on the ship, something is moving; each piece is in its room's README; the empty-loop test checks one of them is where the loop second says (the radar's angle); and a look capture before and after differs only where things now move: look at the shots.
 

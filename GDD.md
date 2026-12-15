@@ -62,7 +62,7 @@ Facts and world flags are booleans. Facts appear as dialogue options only with t
 - Pick up and use stateful items (the gun, a screwdriver).
 - Operate the ship's objects (the horn, the lifeboat davit, a hidden panel).
 - Hide and watch.
-- **Late game:** roll the loop clock back or forward, once the player has the clock in the [[Deckhand's panel]].
+- **Late game:** roll the loop back or forward, once the player has the watch in the [[Deckhand's panel]].
 
 **One click, one verb.** Every thing does exactly one thing, so a click is enough: a person talks, a loose item is taken, a fixture is worked, and anything else gets a remark from the player (examining). Hovering names the thing. The railing is the one exception, with a choice of lean or jump. Using an item on something is a drag from the inventory.
 
@@ -146,7 +146,7 @@ The dependencies are drawn in [[Puzzle dependencies.canvas|Puzzle dependencies]]
 
 1. **A mundane crossing goes wrong.** A murder, a crash, a captain who flees. More to come.
 2. **The souls have wounds.** Each is reliving the way they failed someone, or themselves.
-3. **The ferry is managed.** The Elder knows; the Deckhand acts as an agent. The clock in his panel keeps the loop running.
+3. **The ferry is managed.** The Elder knows; the Deckhand acts as an agent. The watch in his panel keeps the loop running.
 4. **The player is one of them.** They were always what they've been watching.
 
 [[The fake ending]] sits somewhere between a third and halfway through.
@@ -195,9 +195,9 @@ See [[Tech notes]].
 
 - The ending (see above).
 - Who was the player, and how did they die?
-- The kiosk coffee: is it offered, and what happens if the player drinks it? See [[The Kiosk Worker]].
+- The kiosk coffee: is it offered, and what happens if the player drinks it? See [[The Kiosk Worker]]; [[Ideas#Cast seeds|the empty cup]] would settle it as offered.
 - Does [[The fake ending]] reach a shore at all? Arriving somewhere is one version, not a given.
-- **The time puzzle.** A new chain, not designed yet, that the player can't solve until they have the panel clock: the only way to make it in time is to roll time back. See [[Deckhand's panel]].
+- **The time puzzle.** A new chain, not designed yet, that the player can't solve until they have the panel's watch: the only way to make it in time is to roll time back. See [[Deckhand's panel]].
 - The lifeboat: launching it empty is allowed, but is it a loop solution (the lifeboat is back next loop, which keeps the reset image and ending B intact) or the permanent way to keep Henrik aboard? See [[Captain Henrik]].
 - **Which souls are in scope** for a 2–3 hour game. Leaning: all of them. The Joyrider is the first to cut; the Motorhome Couple are barely in the game, but by far the cheapest to do.
 - **Anubis' Abacus** is named in the Tone paragraph as a surreal beat, but nothing else describes it. What is it?

@@ -33,3 +33,4 @@ Dead, and doesn't know it. Who they were and how they died is open.
 
 - Who were they, and how did they die?
 - Is their death linked to one soul, or to several?
+- **Still dying, not dead?** The [[Ideas#Puzzle tools|instant camera]]'s blank print suggests the player hasn't finished dying: still in the water, and the jump is them pulling away from it. That sets them apart from every other soul aboard. It fits ending A, where the fall finishes the drowning. Decide on purpose.

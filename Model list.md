@@ -116,7 +116,7 @@ All built. Each is placed in its room's scene (`ferry/ship/<room>/`, whose READM
 From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for fun or for a pitch, and leave the design as it is. They stay in `art/wip/` until a scene uses one; then each gets its master in `art/work/`.
 
 - [x] The spinning top on a lounge table (`art/wip/SpinningTop.blend`).
-- [x] The Deckhand's booth (`art/wip/DeckhandBooth.blend`: with his gloves on a hook and the tin of fares, `FareTin_Coin001`-`060`, one per loop like the scarf's stripes).
+- [x] The Deckhand's booth (`art/wip/DeckhandBooth.blend`: with his gloves on a hook. The tin of fares is cut: `FareTin` and its `FareTin_Coin001`-`060` still need taking out of the `.blend`).
 - [x] Gulls on the railing, perched and facing one way (`art/wip/Gull.blend`: one gull, its head turning on its own pivot, so a rail of them can all look at the player).
 - [x] Bridge binoculars and the PA microphone (`art/wip/BridgeExtras.blend`).
 - [ ] Empty lifeboats drifting in the fog (the lifeboat, dropped and swamped: a variant, not a new model).

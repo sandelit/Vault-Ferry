@@ -67,3 +67,4 @@ Considered, not chosen: she won't shoot through you (too cheap a third route); s
 
 - The gunshot as the noise that wakes the Groomsman only works if the shot doesn't kill (a miss, a warning shot), because his death resets the loop.
 - "Let it happen and watch what it does to her" only works if his death is an exception to the reset rule.
+- [[Ideas#Afterlife rules|The sea gives things back]] would change the permanent solution: the thrown gun waits in the lost-and-found box instead of being gone, and taking it back out undoes the fix.

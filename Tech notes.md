@@ -35,7 +35,7 @@ Back to [[GDD]]. The decisions behind the engine, and why. How the code does it 
 ## Debug tools (build early)
 
 - An overlay with the second, `loop_count` and the flags; a flag panel; ×10 (the same mechanism as the railing gaze); a test death; and a jump to any second.
-- **The jump later ships as a player mechanic:** the clock in the [[Deckhand's panel]] rolls time back and forward. A jump is a reload with the clock set to the target, so permanent flags carry over and everything else starts fresh. It isn't a death, so `loop_count` stays and the player keeps their spot.
+- **The jump later ships as a player mechanic:** the watch in the [[Deckhand's panel]] rolls time back and forward. A jump is a reload with the clock set to the target, so permanent flags carry over and everything else starts fresh. It isn't a death, so `loop_count` stays and the player keeps their spot.
 - **Two headless tests** check the [[GDD#Baseline timeline|baseline timeline]]: the empty loop, and each chain played with its inputs. Every new chain adds lines to both.
 
 ## Content lives in scenes
@@ -107,7 +107,7 @@ The ship's look is one preset, Faraway, in `ferry/look/` (engine detail in its R
 - **Room visibility stays the only writer** of the material copies, the light energy and the background colour. The look hands it the background colour to darken.
 - **Surfaces are shared materials,** one file per palette material, which the ship's models use through their import settings, so the editor shows what the game does. The cast keeps its own. (The test branch still treats them on load, with a flat and a grunge-only switch.)
 - **Textures in object space:** world-space triplanar slides over the ship as it rocks.
-- **Grey detail under the palette:** greyscale photo textures with a fixed mean, and the palette colour divided by that mean, keep the six colours as the colours.
+- **Grey detail under the palette:** greyscale photo textures with a fixed mean, and the palette colour divided by that mean, keep each material's flat colour as its colour.
 - **The sea needs its ripples in its colour:** the orthographic camera sees one even reflection, so the normal map alone leaves it flat.
 - **Fog boxes, not global fog**, as in the art test; densities above about 0.025 at the end of the loop wall the frame off.
 - **Not ported yet:** the fill lights cooling and dimming with the clock (room visibility owns light energy), and the window glass glowing with the fog colour.

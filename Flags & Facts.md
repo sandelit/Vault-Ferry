@@ -42,4 +42,6 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 ## Open
 
 - `lifeboat_launched_empty`: launching the lifeboat empty is allowed, but if it turns out to be a loop solution only (the lifeboat is back next loop), this stops being a world flag. See [[Captain Henrik]].
+- `gun_overboard`: under [[Ideas#Afterlife rules|the sea gives things back]] it would mean the gun is in the box, and taking it back out would clear it. No flag is cleared yet.
+- [[Ideas#Cast seeds|The empty cup]] needs a flag that lasts one loop (the player drank the coffee last loop), a kind not on this list yet.
 - Do resolved souls need a flag each (for example `groomsman_resolved`)? Probably, since resolution swaps dialogue and the final-minute reaction.
