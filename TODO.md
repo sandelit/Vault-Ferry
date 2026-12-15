@@ -9,7 +9,6 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[A tinkerable ship]]
 - [[Clicks that feel good]]
 - [[The figure on the roof]]
-- [[The Elder notices]]
 - [[The story's spine]]
 - [[Sound and ambience]]
 - [[Teaching the first loop]]
@@ -25,6 +24,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[The Elder notices]]
 - [[Saving and the menus]]
 - [[Base NPC spike]]
 - [[Standing in the way]]

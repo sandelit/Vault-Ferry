@@ -4,7 +4,7 @@ Every flag and fact in the game, in one list. Names here must match the code exa
 
 - **Fact:** something the player knows. Boolean. Shows up as a dialogue option only with the person it concerns.
 - **World:** a permanent change to the ship. Boolean.
-- **Counter:** an integer. Only `loop_count` for now.
+- **Counter:** an integer.
 
 **Where / when** is where and when in the loop the player can get it. A fact that can only be learned after T+300 needs the shooting prevented first.
 
@@ -17,6 +17,7 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | Name | Set by | Where / when | Read by | Status |
 | --- | --- | --- | --- | --- |
 | `loop_count` | `LoopManager`, each reset | — | The Elder's scarf; ideas: lifeboats in the fog, the Elder's lines | in use |
+| `jumps_in_a_row` | `LoopManager`, at each death: one more for a jump overboard, back to 0 for any other death | Jumping overboard, anywhere on the railing, any second | [[The Elder]]'s "Again?" as the player wakes, from the fifth | in use |
 
 ## World flags
 
