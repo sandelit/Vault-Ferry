@@ -8,7 +8,6 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 - [[Saving and the menus]]
 - [[Freeze the screen, busy souls]]
-- [[Standing in the way]]
 - [[A tinkerable ship]]
 - [[Base NPC spike]]
 - [[The ship moves]]
@@ -29,6 +28,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[Standing in the way]]
 
 ## Done
 
