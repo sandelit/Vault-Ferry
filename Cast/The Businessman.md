@@ -18,7 +18,7 @@ Regional director. Died of a heart attack in the middle of writing an email. His
 
 ## On the ship
 
-- Paces the [[Lounge]] and the kiosk.
+- Paces the [[Lounge]] and the kiosk, a phone at his ear the whole time, his other hand on his hip. A man in a navy suit, blue tie and brown shoes (Mixamo's Joe, with his own textures, unlike the rest of the cast's flat colours).
 - Toilet break T+240–280, then back to pacing. If the [[Toilet]] is taken or locked, he turns back at the door.
 - Hand him a coffee and about 10 s later he goes to the toilet, for about a minute. See [[Groomsman - the toilet]].
 - Shot by the Smoker at ~T+300, every loop.
