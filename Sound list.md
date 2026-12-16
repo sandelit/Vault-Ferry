@@ -69,8 +69,11 @@ See [[A tinkerable ship]]. Each toy has an empty `Sound` player waiting for its 
 
 ## Clicks and menus
 
+See [[Clicks that feel good]]. The first four have empty players waiting under the player's `Pointer` (`ferry/interaction/pointer.tscn`, `Sounds/`): `Hover`, `Walk`, `Unreachable`, `Thing`.
+
 - [ ] A soft tick when hovering names a thing.
 - [ ] A click on the floor, and a click on something that can't be reached.
+- [ ] A click on a thing.
 - [ ] A dialogue choice, the inspect view opening and closing.
 - [ ] Menu: move, select, back.
 

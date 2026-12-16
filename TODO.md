@@ -6,7 +6,6 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Clicks that feel good]]
 - [[The figure on the roof]]
 - [[The story's spine]]
 - [[Sound and ambience]]
@@ -23,6 +22,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[Clicks that feel good]]
 - [[A tinkerable ship]]
 - [[Saving and the menus]]
 - [[Base NPC spike]]
