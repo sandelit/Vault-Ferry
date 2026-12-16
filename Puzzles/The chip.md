@@ -28,7 +28,7 @@ Not designed yet.
 ## Loop solution
 
 - **The engraving.** The panel on the chip's back carries a clue. What it says, and what it opens, isn't designed: it may tie into the vending machine or into something else entirely.
-- **A coin.** The chip fits the [[Lounge]]'s vending machine's coin slot. What it buys is for another puzzle (?).
+- **A coin.** The chip is the only coin aboard. It fits the [[Lounge]]'s vending machine and the [[Outer deck]]'s coin binoculars, and either one keeps it for the rest of the loop. For now the machine gives a can and the binoculars a minute's look, both flavour (see [[A tinkerable ship]]). What the machine buys for another puzzle is `?`.
 
 ## Routes
 

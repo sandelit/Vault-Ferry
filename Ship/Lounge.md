@@ -31,12 +31,11 @@ The main passenger lounge. Where every loop starts.
 
 ## Toys
 
-Flavour: nothing hangs on them. Each starts every loop the same and works out what it does from the second it was clicked. See [[A tinkerable ship]].
+Flavour: nothing hangs on them, except that the vending machine is also [[The chip]]'s coin slot. Each starts every loop the same and works out what it does from the second it was clicked. See [[A tinkerable ship]].
 
-- **The top that never falls.** A spinning top on a round table, spinning all loop. Knock it over and it lies there for the rest of the loop; next loop it's spinning again.
-- **The vending machine.** Buy a can and it drops to the floor, then rolls with the ship's roll, faster and further in the final minute's list.
-- **The kiosk radio.** A small radio on the counter. Each click tunes to the next station. Every station is a programme running on the loop clock, so tuning in at T+200 hears the same point of it every loop. One is a weather report that follows the loop's own weather. What the stations play is placeholder until a pass with Thomas; it starts every loop on the same station (see the wake-up song in [[Ideas]]).
-- **The light switch.** By the door to the outer deck. Off, the lounge's lamps go dark for the rest of the loop or until switched back.
+- **The light switch.** On the front wall at its left end, by the Elder: the nearest wall to the outer deck's door that stays up when the camera-side walls are cut. Off, the sconces and pendants go out and the room goes quite dark, for the rest of the loop or until switched back. A dim fill stays, so it's readable, not black. Nobody reacts to the dark.
+- **The vending machine.** A cold-drinks machine, cans behind glass. It takes a coin, and the only coin aboard is [[The chip]]: use the chip on it and a can drops, then rolls to and fro on the floor in front of it with the ship's roll, further in the final minute's list. The chip is gone for the rest of the loop, so it's one can a loop. The can can't be picked up. Without the chip: "Needs a coin." (placeholder).
+- **The kiosk radio.** A small radio on the counter. Off at the start of every loop; each click tunes to the next of three stations, then off. For now each station is a different static (placeholder until a pass with Thomas on what they play; see the wake-up song in [[Ideas]]).
 
 ## Build notes
 

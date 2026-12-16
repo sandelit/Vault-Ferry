@@ -25,8 +25,8 @@ The smoking deck. Open air, wind, a view of the hull and the sea.
 
 Flavour, as in the [[Lounge]]. See [[A tinkerable ship]].
 
-- **The coin binoculars.** On a post at the railing. Look through them and the view goes out to sea; the fog closing in over the loop is what you see. Clicking again steps back. The clock doesn't stop while you look.
-- **The gull.** Lands on its spot on the railing at the same second every loop ([[GDD#Baseline timeline]]) and stays, its head turning to follow the player. If the player is standing near its spot as it comes in, it lands further along the rail instead. Walk up close and it flies off for the rest of the loop. Clicking it is only a look.
+- **The coin binoculars.** Clamped to the top of the left railing, behind the Smoker's spot, the side the camera sees. They take a coin, and the only coin aboard is [[The chip]]: use the chip on them and the shutter opens for 60 seconds of the loop and you're looking, the chip gone for the rest of it (so it's the binoculars or a can from the [[Lounge]]'s vending machine, not both). While it's open, click them to look: the view goes out to sea through a binocular mask, and the fog closing in over the loop is what you see. Any click steps back; look again as often as the minute allows. If it runs out while you're looking, the shutter drops, the view goes black, and a beat later you're back. The clock doesn't stop while you look. Without the chip: "Needs a coin." (placeholder).
+- **The gull.** Lands on a railing at the same second every loop ([[GDD#Baseline timeline]]): anywhere on the ship's railings, here or on the lounge roof, the crew block or the bridge, a spot that's new each loop (never on the binoculars, the lanterns, the Smoker's place, the radar or the chimneys). It stays, its head turning to follow the player. If the player is standing near that spot as it comes in, it lands somewhere else. Walk up close and it flies off for the rest of the loop. It isn't clickable.
 
 ## Ideas
 

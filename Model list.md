@@ -70,17 +70,20 @@ All built. Each is placed in its room's scene (`ferry/ship/<room>/`, whose READM
 
 - [x] **The kiosk**, properly: counter, till, coffee machine, cups, a menu board, a display fridge. The cups need to be separate objects: they slide in the final minute.
 - [x] **The bleeding heart plant** in its pot, on the counter. Drooping heart-shaped flowers on arching stems: the one organic hero prop. See [[Bleeding Heart]].
-- [x] **A vending coffee machine** (pillar 1 names it).
+- [x] **A vending machine** (pillar 1 names it): cold drinks, cans behind glass, a coin slot and a drop tray (`art/work/VendingMachine/`). The can that drops and the tray's flap are their own parts, for [[A tinkerable ship]]. The coffee machine it replaced is `art/wip/VendingMachineCoffee.blend`.
 - [x] **The lounge chair** (`props/chair.tscn`): chrome frame, padded seat. Loose, so no collision in the GLB.
 - [x] **The Elder's armchair** (`props/elder_chair.tscn`), sized for `Elder.glb`.
 - [x] **The scarf**, already enormous: a stripe per loop, so it's built from repeated stripe segments the game can add one at a time from `loop_count`, trailing from her needles onto the floor.
 - [x] **Wall sconces**, the fixtures for the lounge's sconce lights.
 - [x] **Pedestal tables and booths**, if the shell's blocks don't hold up close.
 - [x] **Potted plants** besides the bleeding heart, so it doesn't stand out as the only one.
+- [x] **A light switch** (`art/work/LightSwitch/`): a steel box with a toggle on its own pivot, one in the lounge and one in the toilet ([[A tinkerable ship]]).
+- [x] **The kiosk radio**, a portable transistor radio on the counter (`art/work/Radio/`), for [[A tinkerable ship]].
+- [x] **Coin binoculars** on the outer deck's left railing (`art/work/Binoculars/`), for [[A tinkerable ship]].
 
 **[[Toilet]]**
 
-- [x] Sink and mirror, paper dispenser, bin, hand dryer, a grab rail (and the bowl and cistern, replacing the shell's blocks). Small and cramped, a few hundred triangles each.
+- [x] Sink and mirror, paper dispenser, bin, hand dryer, a grab rail (and the bowl and cistern, replacing the shell's blocks). Small and cramped, a few hundred triangles each. For the flush: the lid up, the water and the flush button their own objects.
 
 **[[Outer deck]]**
 
@@ -116,7 +119,7 @@ All built. Each is placed in its room's scene (`ferry/ship/<room>/`, whose READM
 
 From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for fun or for a pitch, and leave the design as it is. They stay in `art/wip/` until a scene uses one; then each gets its master in `art/work/`.
 
-- [x] The spinning top on a lounge table (`art/wip/SpinningTop.blend`).
+- [x] The spinning top on a lounge table (`art/wip/SpinningTop.blend`; tried in the game for [[A tinkerable ship]] and cut, too small to see).
 - [x] The Deckhand's booth (`art/wip/DeckhandBooth.blend`: with his gloves on a hook. The tin of fares is cut: `FareTin` and its `FareTin_Coin001`-`060` still need taking out of the `.blend`).
 - [x] Gulls on the railing, perched and facing one way. The gull is a master now (`art/work/Gull/`), as gulls fly off the back of the ship ([[The ship moves]]): its head turns on its own pivot, so a rail of them can all look at the player, and it has spread wings on their shoulders for flight, folded wings and legs for perching.
 - [x] Bridge binoculars and the PA microphone (`art/wip/BridgeExtras.blend`).
@@ -130,6 +133,6 @@ What any ferry has on its walls, which no note asks for but every room needs to 
 
 - [x] **The safety kit** (`art/work/SafetyKit/`): a fire extinguisher in its bracket, a fire hose cabinet (its glass door opens), an evacuation plan, the muster station sign, a wall bin. All wall-mounted the same way, so each goes on a wall the same way.
 - [x] **Light fixtures** for the lamps that aren't sconces (`art/work/LightFixtures/`): the deck lanterns on posts, a caged bulkhead lamp over the crew and wheelhouse doors, the car deck's fluorescent battens and rear floodlights, the lounge's pendants over the round tables, the toilet's ceiling light. Each is placed in its room's scene with its light as a child, its glow its own material.
-- [x] **Lounge clutter** (`art/work/LoungeClutter/`): a folded newspaper, a takeaway cup, a holdall, a furled umbrella, a paperback left face down. For the seats, tables and floor, so the lounge looks lived in.
+- [x] **Lounge clutter** (`art/work/LoungeClutter/`): a folded newspaper, a holdall, a furled umbrella, a paperback left face down, and two white porcelain cups on saucers (`art/work/Cup/`, also the kiosk's cup of cold coffee). The ferry's cups are porcelain: the clutter's takeaway cup is out of the game. For the seats, tables and floor, so the lounge looks lived in.
 - [x] **Car deck services** (`art/work/CarDeckServices/`): 4 m sections of pipe run, cable tray and drencher line to repeat along the ceiling, a wall vent fan (its blades turn) and the car deck's sign, NO SMOKING over PASSENGERS ARE NOT PERMITTED ON THE CAR DECK DURING THE CROSSING.
 - [x] **Deck fittings** (`art/work/DeckFittings/`): the slatted deck bench (for the lounge roof's benches and the crew's), the mushroom vents, a deck locker (its lid opens) and the landing's searchlight (its head turns and tilts), models for the shell's stand-in blocks.

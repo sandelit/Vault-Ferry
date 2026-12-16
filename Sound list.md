@@ -43,7 +43,6 @@ For the player and every soul; ×4 each.
 See [[A tinkerable ship]]. Each toy has an empty `Sound` player waiting for its file.
 
 - [ ] Vending machine: a coin, the can dropping, the can rolling (loop, on carpet).
-- [ ] The top that never falls: its hum (loop), and its clatter when knocked over.
 - [ ] Kiosk radio: the tuning sweep, static (loop), and each station's programme (the weather report's voice, music).
 - [ ] Light switch: on and off.
 - [ ] Toilet flush.

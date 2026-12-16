@@ -93,6 +93,8 @@ Like the physics in Outer Wilds: a few odd, consistent behaviours of the purgato
     - Whose camera is it? If it's a soul's, taking it is a small puzzle of its own.
     - How early does the player get it? Clear photos give deaths away for free, so probably mid-game, with each place kept a little cryptic. The flash in [[Deckhand's panel]]'s chain needs it first.
 
+- **Maybe: Souls notice the dark.** The lounge and toilet light switches ([[A tinkerable ship]]) are flavour: nobody reacts. As a system, a soul could answer to its room going dark, and a chain could hang on it. Open: who reacts, and how.
+
 ## Big turns
 
 - **Keen: [[The fake ending]].**

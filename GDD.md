@@ -19,7 +19,7 @@ A point-and-click time-loop puzzle on a small ferry at dawn. It's purgatory: eve
 
 ## Pillars
 
-1. **The mundane hides the afterlife.** Purgatory looks like an ordinary early crossing: vending coffee, a kiosk, a car deck.
+1. **The mundane hides the afterlife.** Purgatory looks like an ordinary early crossing: a vending machine, coffee at the kiosk, a car deck.
 2. **Knowledge is the progress.** What the player learns survives the reset. So do a few permanent fixes to the ship, so that a loop doesn't start with the same list of chores every time.
 3. **The world has anticipated you.** When the player feels clever, the game was ready for it.
 4. **Small and deep.** Depth comes from time, not space: rooms × 400 s × souls × states.
