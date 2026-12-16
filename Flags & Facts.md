@@ -38,6 +38,7 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | `sobriety_chip_seen`              | Picking up or examining the chip                            | Wherever the Groomsman drops it, after he's woken              | Groomsman dialogue              | in use   |
 | `deckhand_panel_seen`             | Watching from hiding on the car deck ([[Deckhand's panel]]) | Car deck, hidden behind the boxes, T+?                         | Deckhand dialogue               | proposed |
 | `panel_opened`                    | Opening the panel                                           | Car deck, with the screwdriver, T+?                            | Deckhand and Elder dialogue     | proposed |
+| `roof_figure_seen`                | Stepping out of the lounge for the first time in the game: the figure on the roof shows, and fades | Outside the lounge's door, the first time ever | The figure on the roof ([[Lounge roof]]): never shown again | in use |
 
 
 ## Open
