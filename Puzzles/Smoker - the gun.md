@@ -56,7 +56,7 @@ Considered, not chosen: she won't shoot through you (too cheap a third route); s
 
 ## Permanent solution
 
-- **Throw the gun overboard.** `gun_overboard`. Mercy, or taking the one thing she crossed over to do?
+- **Throw the gun overboard.** `gun_overboard`. It waits in the lost-and-found box, and holds only while the player leaves it there ([[GDD#The loop|the sea gives things back]]). Mercy, or taking the one thing she crossed over to do?
 
 ## Knowledge paid out
 
@@ -67,4 +67,3 @@ Considered, not chosen: she won't shoot through you (too cheap a third route); s
 
 - The gunshot as the noise that wakes the Groomsman only works if the shot doesn't kill (a miss, a warning shot), because his death resets the loop.
 - "Let it happen and watch what it does to her" only works if his death is an exception to the reset rule.
-- [[Ideas#Afterlife rules|The sea gives things back]] would change the permanent solution: the thrown gun waits in the lost-and-found box instead of being gone, and taking it back out undoes the fix.

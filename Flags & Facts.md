@@ -23,8 +23,12 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 
 | Name | Set by | Where / when | Read by | Status |
 | --- | --- | --- | --- | --- |
-| `gun_overboard` | Throwing the gun overboard ([[Smoker - the gun]]) | Outer deck railing, holding the gun | The Smoker's schedule (no shooting), her dialogue | in use |
+| `gun_overboard` | The gun going into the sea ([[Smoker - the gun]]); cleared when the player takes it out of the lost-and-found box | Any railing, holding the gun, or going into the water with it | The Smoker's schedule (no shooting), her dialogue | in use |
 | `lifeboat_launched_empty` | Launching the lifeboat with nobody in it | The lifeboat davits, on the walkway beside the crew block (reached from the [[Lounge roof]]), before Henrik reaches them at ~T+380 | [[Captain Henrik]] (no escape at T+400) | in use, see Open |
+
+## The lost-and-found box
+
+Not a flag: the list of items in the box ([[GDD#The loop|the sea gives things back]]), `GameState.lost_property` in the code. Saved like the flags; one in when an item goes into the sea, out when the player takes it. While an item is in it, it isn't where it starts a loop: one of each. Status: in use.
 
 ## Facts
 
@@ -44,6 +48,5 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 ## Open
 
 - `lifeboat_launched_empty`: launching the lifeboat empty is allowed, but if it turns out to be a loop solution only (the lifeboat is back next loop), this stops being a world flag. See [[Captain Henrik]].
-- `gun_overboard`: under [[Ideas#Afterlife rules|the sea gives things back]] it would mean the gun is in the box, and taking it back out would clear it. No flag is cleared yet.
 - [[Ideas#Cast seeds|The empty cup]] needs a flag that lasts one loop (the player drank the coffee last loop), a kind not on this list yet.
 - Do resolved souls need a flag each (for example `groomsman_resolved`)? Probably, since resolution swaps dialogue and the final-minute reaction.

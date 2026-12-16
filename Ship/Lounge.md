@@ -25,6 +25,7 @@ The main passenger lounge. Where every loop starts.
 
 - The kiosk counter, with a potted bleeding heart plant. See [[Bleeding Heart]].
 - The kiosk coffee. See [[The Kiosk Worker]].
+- The lost-and-found box: whatever went into the sea, from the loop after, waiting until the player takes it out. A placeholder open carton on the right wall table nearest the back of the lounge for now, beside the Groomsman's bench. See [[GDD#The loop]].
 - Where the shooting happens (~T+300, every loop). See [[Smoker - the gun]].
 - The Elder's scarf, already enormous on loop one.
 - In the final minute, cups slide along the kiosk counter.

@@ -41,6 +41,7 @@ The player wakes in the passenger lounge with no idea where they are, among pass
 - **Any death aboard ends the loop.** The sinking, the railing jump, the shooting. One death event drives every reset.
 - **The ship sinks at T+400.** The final minute is fully playable, like the music before the sun explodes in Outer Wilds. What it looks and sounds like is in [[Art & Audio]].
 - **The cut into waking up is a few seconds at most.** The player sees it 20–30 times.
+- **The sea gives things back.** Anything that goes into the sea, thrown off a railing or held when the player goes into the water (a jump, the sinking), is in the lost-and-found box in the [[Lounge]] next loop, wet, and waits there until the player takes it out. Taken, it's an ordinary item again. Every item, no exceptions; a death out of the water (the shot) resets what the player holds.
 - **The look is the clock.** The weather worsens across the 400 s: rain and wind pick up, the fog thickens and visibility drops. The player reads the time from that instead of a HUD.
 
 **What persists**
@@ -49,6 +50,7 @@ The player wakes in the passenger lounge with no idea where they are, among pass
 | ------------------------ | ------------------------------------------------------ | -------------- |
 | Player knowledge (facts) | Characters' names, what they've told the player        | Yes            |
 | Permanent world flags    | Throwing the gun overboard                             | Yes            |
+| The lost-and-found box   | Whatever went into the sea, until taken out            | Yes            |
 | World state              | NPC positions, who is in the toilet, who holds the gun | No             |
 
 Facts and world flags are booleans. Facts appear as dialogue options only with the person they concern. No journal unless it proves necessary. Full list in [[Flags & Facts]].

@@ -61,11 +61,6 @@ Like the physics in Outer Wilds: a few odd, consistent behaviours of the purgato
 - **Keen: The watch** keeps the loop running, and rolls time back and forward as far as its spring allows. See [[Deckhand's panel]].
 - **Keen: Anubis' Abacus.** A rule of its own, not designed yet.
 - **Keen: The Deckhand won't do operator work in front of a soul.** Not magic, a rule of behaviour: the player learns it and hides to use it.
-- **Keen: The sea gives things back.** Anything thrown overboard turns up in the lost-and-found box next loop, wet. Get an item late in a loop, throw it over, and it's yours early in the next one. Same rule as the player, who goes over the rail and wakes at T+0: nothing that goes into this water stays gone. Nobody puts it there; it's just in the box. A player who can only get an item too late can send it to where it's needed earlier: a little time-bending before the watch. Inspired by Day of the Tentacle passing items between eras.
-  - A thrown item waits in the box, loop after loop, until the player takes it out. Taken, it's an ordinary item again, back where it starts after the next reset unless it's thrown again. Only the player takes from the box.
-  - Where the box is: a placeholder on a table for now.
-  - The gun follows the same rule, no exception: `gun_overboard` comes to mean the gun is in the box, not in [[The Smoker]]'s jacket. The fix lasts as long as the player leaves it there; taking the gun back out undoes it. See [[Smoker - the gun]] and [[Flags & Facts]]. The Deckhand's screwdriver works the same way, and while it's in the box he can't open his panel: see [[Deckhand's panel]].
-  - Open: an item held when the player jumps, or at the sinking, technically goes in too, so for consistency it should land in the box as well (the lean). The cost: the inventory then survives almost every reset, so carrying things across loops is nearly free. The other way: what goes in without the player comes back to the box, and what goes in with them resets with them, as a death resets everything. Either way, a lifeboat isn't thrown, so [[#Proof of time|the empty lifeboats in the fog]] still work.
 
 ## Puzzle tools
 
