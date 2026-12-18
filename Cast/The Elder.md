@@ -33,6 +33,7 @@ Hades, disguised as a knitting grandma. She runs the crossing.
 
 - **Jumping in the first ten seconds:** a Steam achievement, and as the player wakes the Elder says something like "Well, that was quick."
 - **Jumping again and again:** end five loops in a row by jumping overboard, and as the player wakes she says "Again?", and on every jump running after that. Any other death starts the count over (`jumps_in_a_row`). When both apply, "Again?" wins.
+- She says either line once the camera has pulled out from the player's waking ([[The Player#On the ship]]), so it's seen.
 - Both are said unasked, over her head, a second into the new loop, and only on waking from that death: a jump through time or loading the save doesn't count.
 
 ## Ideas

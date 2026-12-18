@@ -14,3 +14,5 @@ A design session with Thomas, on paper only: the questions every clue hangs on. 
 **Done when** the three are decided and moved out of the GDD's Open into where they belong.
 
 ## Notes
+
+- Raised from [[The lifeboat at the reset]]: keep or drop the player taking the lifeboat and motoring back to the ship at T+0 to see someone jump. Ending B leans on it ([[Captain Henrik]]), and it's the echo-of-yourself thread ([[The Player#Echoes of yourself]]).

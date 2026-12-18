@@ -81,7 +81,7 @@ See [[Clicks that feel good]]. The first four have empty players waiting under t
 
 - [ ] The final minute's music (above).
 - [ ] Main menu.
-- [ ] The wake-up song, on the kiosk radio at T+0, our own song (idea: see [[Ideas]]).
+- [ ] The wake-up song, on the kiosk radio at T+0, our own song ([[The wake-up song]]).
 
 ## Ideas, not decided
 

@@ -9,6 +9,11 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[The story's spine]]
 - [[Sound and ambience]]
 - [[Teaching the first loop]]
+- [[The empty cup]]
+- [[A framed camera]]
+- [[The wake-up song]]
+- [[Hiding in the toilet all loop]]
+- [[The lifeboat at the reset]]
 - [[The slice, played by strangers]]
 - [[Decide the art style]]
 - [[Every chain drafted]]
@@ -17,16 +22,11 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## In progress
 
-- [[The ship moves]]
+- [[Wake at your table]]
 
 ## Under review
 
 - [[The sea gives things back]]
-- [[The figure on the roof]]
-- [[Clicks that feel good]]
-- [[A tinkerable ship]]
-- [[Saving and the menus]]
-- [[Base NPC spike]]
 - [[Freeze the screen, busy souls]]
 
 ## Done
@@ -50,6 +50,12 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[Docs a person can read]]
 - [[The Elder notices]]
 - [[Standing in the way]]
+- [[The ship moves]]
+- [[Saving and the menus]]
+- [[Base NPC spike]]
+- [[Clicks that feel good]]
+- [[A tinkerable ship]]
+- [[The figure on the roof]]
 
 ## Parked
 

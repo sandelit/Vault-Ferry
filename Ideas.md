@@ -7,9 +7,8 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 ## Echoes of yourself
 
 - **Keen: The lifeboat at the reset.** Jump, and a lifeboat sits at the edge of the screen as the loop resets. Take it and you motor back to the ship at T+0, just in time to see someone jump.
-- **Maybe: Your last loop, replayed.** The echo repeats what you actually did last loop, maybe only for some objects or moments. Later, it walks routes you never took: you from before the loops you remember.
+  - Thomas's version, carded as [[The lifeboat at the reset]]: if the boat was launched, you see it in the corner before the loop resets. The motoring back is kept out of it, to settle in [[The story's spine]].
 - **Maybe: Standing where the figure stood.** Late game, a reason to be on the roof at that exact second.
-- **Maybe: Getting in your own way.** One scripted reaction if you block, follow or call out to the echo.
 
 ## Proof of time
 
@@ -94,7 +93,7 @@ Like the physics in Outer Wilds: a few odd, consistent behaviours of the purgato
 
 - **Keen: [[The fake ending]].**
 - **Keen: The backwards loop.** Once, late on, a loop runs in reverse: the souls walk backwards, the cups slide back up the counter, the shot un-fires. Only the player moves forwards. Cheap to build, since every soul's position is worked out from the loop second. Open: what sets it off, and what it shows that a forward loop can't.
-- **Keen: The wake-up song.** Every loop opens with the same song, already playing on the kiosk radio as the player wakes: the first thing they hear, twenty or thirty times over. Then one loop starts in silence, and a player who knows that intro by heart notices before they've taken a step. It has to be our own song. Open: what the silence means. Candidates:
+- **Keen: The silent morning.** Every loop opens with the wake-up song on the kiosk radio (decided: [[The wake-up song]]). Then one loop starts in silence, and a player who knows that intro by heart notices before they've taken a step. Open: what the silence means. Candidates:
   - The [[The Kiosk Worker|Kiosk Worker]] isn't there. It's her radio, and if she was never dead but in a coma, the silent morning is the one she woke up in the living world. Claude's pick.
   - Something the player did has stuck: the first sign of a permanent change.
   - This loop is different: the backwards loop or [[The fake ending]] starts in silence.
@@ -103,11 +102,7 @@ Like the physics in Outer Wilds: a few odd, consistent behaviours of the purgato
 ## Cast seeds
 
 - **Keen, semi-open: The kiosk coffee (Lethe).** See [[#Afterlife rules]] and [[The Kiosk Worker]].
-- **Keen: The empty cup.** On loop one, an empty coffee cup sits on the player's table when they wake. From loop two it's gone, and it only comes back if the player accepted a cup from [[The Kiosk Worker]] the loop before. Never commented on. Once the player learns what the kiosk coffee does, it explains why they woke with no memory: they drank it, at least once, before the game began. Settles "stopped, or never started" as stopped.
-  - It reads from the camera because the waking shot opens close on the player at the table, cup in frame, then pulls out to the game's view. Hovering names it "Empty cup".
-  - Taking the cup is drinking it (one click, one verb).
-  - Open: does drinking it again change anything beyond the cup coming back? Progress is in the player's head, so maybe the only cost is that the ship treats them as one of the souls again. A candidate: it clears the facts, so the dialogue options are gone and the souls treat the player as a stranger, while the player still remembers.
-  - Engine: the cup needs a flag that lasts one loop, a kind [[Flags & Facts]] doesn't have yet.
+- **Keen: What else the coffee does.** The empty cup and drinking the kiosk coffee are decided ([[The Player#On the ship]], [[The empty cup]]): drinking makes the next loop a first waking. Open: does it change anything more? Progress is in the player's head, so maybe the only cost is that the ship treats them as one of the souls again. A candidate: it clears the facts, so the dialogue options are gone and the souls treat the player as a stranger, while the player still remembers.
 - **Maybe: The Kiosk Worker might not be dead.**
 - **Maybe: The motorhome.** Engine idling, no answer to a knock, a word in the condensation.
 - **Maybe: The Hiker's map** of a route that isn't on this coast.
@@ -138,7 +133,7 @@ Things the player should be asking themselves at some point, and what makes them
 | Who is in the motorhome? | The idling engine and the knock nobody answers. See [[The Motorhome Couple]] |
 | Were the souls Henrik's passengers? | ? |
 | What's on the shore in the fake ending? | The docking itself, if there is a shore. See [[The fake ending]] |
-| Whose cup is on my table? | The empty cup on loop one, gone from loop two |
+| Whose cup is on my table? | The empty cup on a first waking, gone after |
 | Why does everything thrown overboard come back? | The lost-and-found box, and what's in it next loop |
 | Who wrote on the mirror? | The note in the fogged [[Toilet]] mirror: "DON'T DRINK IT" |
 | Why won't my photo develop? | The blank, wet print from the instant camera |

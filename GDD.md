@@ -40,7 +40,7 @@ The player wakes in the passenger lounge with no idea where they are, among pass
 
 - **Any death aboard ends the loop.** The sinking, the railing jump, the shooting. One death event drives every reset.
 - **The ship sinks at T+400.** The final minute is fully playable, like the music before the sun explodes in Outer Wilds. What it looks and sounds like is in [[Art & Audio]].
-- **The cut into waking up is a few seconds at most.** The player sees it 20–30 times.
+- **The cut into waking up is a few seconds at most** once it's old news: the player sees it 20–30 times. The first wakings are longer ([[The Player#On the ship]]).
 - **The sea gives things back.** Anything that goes into the sea, thrown off a railing or held when the player goes into the water (a jump, the sinking), is in the lost-and-found box in the [[Lounge]] next loop, wet, and waits there until the player takes it out. Taken, it's an ordinary item again. Every item, no exceptions; a death out of the water (the shot) resets what the player holds.
 - **The look is the clock.** The weather worsens across the 400 s: rain and wind pick up, the fog thickens and visibility drops. The player reads the time from that instead of a HUD.
 
@@ -199,7 +199,7 @@ See [[Tech notes]].
 
 - The ending (see above).
 - Who was the player, and how did they die?
-- The kiosk coffee: is it offered, and what happens if the player drinks it? See [[The Kiosk Worker]]; [[Ideas#Cast seeds|the empty cup]] would settle it as offered.
+- The kiosk coffee: what does drinking it do, beyond making the next loop a first waking? See [[The Kiosk Worker]].
 - Does [[The fake ending]] reach a shore at all? Arriving somewhere is one version, not a given.
 - **The time puzzle.** A new chain, not designed yet, that the player can't solve until they have the panel's watch: the only way to make it in time is to roll time back. See [[Deckhand's panel]].
 - The lifeboat: launching it empty is allowed, but is it a loop solution (the lifeboat is back next loop, which keeps the reset image and ending B intact) or the permanent way to keep Henrik aboard? See [[Captain Henrik]].

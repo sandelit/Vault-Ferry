@@ -14,7 +14,8 @@ Dead, and doesn't know it. Who they were and how they died is open.
 
 ## On the ship
 
-- Wakes in the [[Lounge]] at T+0 with no idea where they are.
+- Wakes in the [[Lounge]] at T+0 with no idea where they are, seated at their own table, and gets up on their own. The camera opens close on them and pulls out to the game's view: long on a first waking, quicker on the second and third, short from the fourth. The count is `loops_since_coffee` ([[Flags & Facts]]), so drinking the kiosk coffee makes the next loop a first waking again.
+- **The empty cup.** On a first waking an empty cup sits on their table. Never commented on: once the player learns what the kiosk coffee does, it says they drank it before the game began.
 - Keeps their knowledge between loops. No one else does.
 - Every jump overboard is a drowning they keep running from.
 - **Looks like** a plain passenger: a man in a brown rain jacket zipped to the chin, dark trousers, boots, short hair, no age or build to read a story into ([[Base NPC spike]], for review).

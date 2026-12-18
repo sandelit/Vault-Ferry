@@ -17,6 +17,7 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | Name | Set by | Where / when | Read by | Status |
 | --- | --- | --- | --- | --- |
 | `loop_count` | `LoopManager`, each reset | — | The Elder's scarf; ideas: lifeboats in the fog, the Elder's lines | in use |
+| `loops_since_coffee` | `LoopManager`, each reset: one more, or back to 1 if the player drank the kiosk coffee that loop (with [[The empty cup]]); 1 on a new game | Drinking the kiosk cup, [[Lounge]], any second | The waking's length and the empty cup ([[The Player#On the ship]]) | in use |
 | `jumps_in_a_row` | `LoopManager`, at each death: one more for a jump overboard, back to 0 for any other death | Jumping overboard, anywhere on the railing, any second | [[The Elder]]'s "Again?" as the player wakes, from the fifth | in use |
 
 ## World flags
@@ -48,5 +49,4 @@ Not a flag: the list of items in the box ([[GDD#The loop|the sea gives things ba
 ## Open
 
 - `lifeboat_launched_empty`: launching the lifeboat empty is allowed, but if it turns out to be a loop solution only (the lifeboat is back next loop), this stops being a world flag. See [[Captain Henrik]].
-- [[Ideas#Cast seeds|The empty cup]] needs a flag that lasts one loop (the player drank the coffee last loop), a kind not on this list yet.
 - Do resolved souls need a flag each (for example `groomsman_resolved`)? Probably, since resolution swaps dialogue and the final-minute reaction.
