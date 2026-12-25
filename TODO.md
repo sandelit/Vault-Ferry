@@ -6,17 +6,19 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[The story's spine]]
-- [[Sound and ambience]]
-- [[Teaching the first loop]]
+- [[Any item works everywhere]]
+- [[Papers I can read]]
+- [[The newspaper chain]]
 - [[The empty cup]]
-- [[A framed camera]]
 - [[The wake-up song]]
+- [[Teaching the first loop]]
+- [[Can I reach the toilet first]]
+- [[The slice, played by strangers]]
+- [[Sound and ambience]]
+- [[A framed camera]]
 - [[Hiding in the toilet all loop]]
 - [[The lifeboat at the reset]]
-- [[The slice, played by strangers]]
 - [[Decide the art style]]
-- [[Every chain drafted]]
 - [[A store page]]
 - [[The whole game in greybox]]
 
@@ -26,6 +28,8 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[The story's spine]]
+- [[Every chain drafted]]
 - [[The sea gives things back]]
 - [[Freeze the screen, busy souls]]
 

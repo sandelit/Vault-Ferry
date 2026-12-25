@@ -18,6 +18,7 @@ Every loop the player wakes seated at their own table in the [[Lounge]], the one
 ## Notes
 
 - Claude's proposal, to cut if it doesn't help: on loops 2 and 3 the body shows it too (2: a jolt upright, a look round the lounge and down at the table, then up; 3: a glance round, then up). The player says nothing.
+- The first loop of a new game waits for the player's first click before getting up. That's [[Teaching the first loop]], not this card.
 - The slower first waking bends the GDD's "a few seconds at most" for the cut into waking: it holds from the fourth loop on.
 
 ### How it's built (approved approach: one waking node)

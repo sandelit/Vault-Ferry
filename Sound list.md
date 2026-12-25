@@ -58,6 +58,15 @@ See [[A tinkerable ship]]. Each toy has an empty `Sound` player waiting for its 
 - [ ] [[The Smoker]]: the flip-top lighter, the strike, a drag.
 - [ ] The gunshot, heard all over the ship. A placeholder plays now: swap `ferry/cast/smoker/gunshot.wav`.
 - [ ] [[The Kiosk Worker]]: the coffee machine.
+- [ ] [[The Joyrider]]: his song in the car, with an end that he never lets it reach ([[The song]]).
+- [ ] [[The Motorhome Couple]]: the engine idling (loop), stopping, and a knock back from inside.
+- [ ] [[The Deckhand]]: mopping, the screwdriver sliding across the car deck.
+
+## The puzzles
+
+- [ ] The watch ticking inside the car deck's wall ([[The quiet spot]]). The engine hum has to drop out there.
+- [ ] The briefcase's lock, and the chest's: turning, opening, and the chest's jam.
+- [ ] Winding the watch, and the crown giving way past T+0.
 
 ## The final minute and the reset
 
@@ -85,5 +94,4 @@ See [[Clicks that feel good]]. The first four have empty players waiting under t
 
 ## Ideas, not decided
 
-- The Groomsman's speech over the bridge PA.
 - The rail lined with gulls, one late loop.

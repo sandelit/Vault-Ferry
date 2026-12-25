@@ -1,10 +1,11 @@
 ---
 type: chain
-status: idea
+status: drafted
 cast:
   - "[[The Groomsman]]"
 rooms:
   - "[[Lounge]]"
+  - "[[Outer deck]]"
 flags:
   - sobriety_chip_seen
 tags: [chain]
@@ -13,36 +14,14 @@ tags: [chain]
 # The chip
 
 **Souls:** [[The Groomsman]]
-**Rooms:** [[Lounge]]
+**Rooms:** [[Lounge]], [[Outer deck]]
 
-The Groomsman's sobriety chip, which he drops as he runs for the toilet (see [[Groomsman - the toilet]]), is the key to two things.
+Not a puzzle of its own. The Groomsman's sobriety chip, which he drops as he runs for the toilet (see [[Groomsman - the toilet]]), feeds two others and pays for two toys.
 
-## The problem
-
-Not designed yet.
-
-## The connection
-
-Not designed yet.
-
-## Loop solution
-
-- **The engraving.** The panel on the chip's back carries a clue. What it says, and what it opens, isn't designed: it may tie into the vending machine or into something else entirely.
-- **A coin.** The chip is the only coin aboard. It fits the [[Lounge]]'s vending machine and the [[Outer deck]]'s coin binoculars, and either one keeps it for the rest of the loop. For now the machine gives a can and the binoculars a minute's look, both flavour (see [[A tinkerable ship]]). What the machine buys for another puzzle is `?`.
-
-## Routes
-
-Not designed yet.
-
-## Permanent solution
-
-None.
-
-## Knowledge paid out
-
-Not designed yet.
+- **Six months.** He'd been sober, so that he could give the speech at his brother's wedding. The player laughs as he runs, and then picks up what he dropped.
+- **Half a ticket falls with it.** See [[The two halves]].
+- **A coin.** The chip is the only coin aboard. It fits the [[Lounge]]'s vending machine and the [[Outer deck]]'s coin binoculars, and either one keeps it for the rest of the loop. The machine gives a can and the binoculars a minute's look, both flavour (see [[A tinkerable ship]]).
 
 ## Open
 
-- Is the engraving related to the vending machine, or to something else?
-- Does the player already know what they need from the machine, and what for, by the time they think of the chip as a coin?
+- The chip's back has a blank engraving panel under the count. Nothing in the story needs it to say anything. Leave it blank, or give it a line?

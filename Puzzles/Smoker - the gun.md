@@ -17,6 +17,8 @@ tags: [chain]
 
 # Smoker - the gun
 
+Puzzle 2, act 1.
+
 **Souls:** [[The Smoker]], [[The Businessman]]
 **Rooms:** [[Outer deck]], [[Lounge]]
 
@@ -28,7 +30,7 @@ The shot is heard all over the ship. A player who isn't in the lounge still hear
 
 ## The connection
 
-Talk to her (partner killed by corporate negligence) and to him (regional director, the company). Connect them: his company killed her partner. Saving him was never obviously good.
+His company killed her husband and blamed him for it. How the player finds out is [[The newspaper]]. Saving him was never obviously good.
 
 ## Loop solutions
 
@@ -44,26 +46,29 @@ If the player is in the firing line when she's due to shoot: **"Move!"** The pla
 - **Detection is a corridor check** between her stand point and him, at the second she'd fire. A reaction on her act; her schedule doesn't change.
 - **It can't be gamed.** No second firing spot, nothing to dance around.
 - **It's the first time she speaks to the player,** and it's with a gun.
-- **The player is a passenger, not a hero.** A frightened stranger who gets out of the way. If [[The Player#Leaning (not locked): left behind|left behind]] holds, it rereads: someone who couldn't stop a death, and stepped aside.
+- **The player is a passenger, not a hero.** A frightened stranger who gets out of the way. It rereads once you know who they are: she points a gun at her own husband and tells him to move.
 
 Considered, not chosen: she won't shoot through you (too cheap a third route); she finds a clear angle (line-of-sight edge cases); a standoff until the sinking.
 
 ## Routes
 
-- **Stop the shooting:** two routes, taking the gun or sending him to the toilet.
+- **Stop the shooting:** two routes, taking the gun or sending him to the toilet. Later a third: bring her the warnings from [[The briefcase]], and she puts the gun down herself.
 - **Take the gun:** one route so far, through the jacket on the Groomsman.
-- **Learn the connection:** one route, talking to both of them.
+- **Learn the connection:** see [[The newspaper]].
 
 ## Permanent solution
 
-- **Throw the gun overboard.** `gun_overboard`. It waits in the lost-and-found box, and holds only while the player leaves it there ([[GDD#The loop|the sea gives things back]]). Mercy, or taking the one thing she crossed over to do?
+- **Throw the gun overboard.** `gun_overboard`. It waits in the lost-and-found box, and holds only while the player leaves it there ([[GDD#The loop|the sea gives things back]]). Holding it while the ship sinks does the same. Mercy, or taking the one thing she crossed over to do?
+- **She still walks in at ~T+300,** with nothing in her hand. She puts it on his shoulder and they dance to the radio. Not built: today she stays at the railing.
 
 ## Knowledge paid out
 
-- The Smoker ↔ Businessman connection.
-- Without the gun, she finally talks about the night her partner died.
+- There are 100 more seconds after the shot, and they're worse.
+- Without the gun, she gives the date her husband died. See [[The briefcase]].
 
 ## Open
 
+- **The jacket may not be final.** Getting the gun takes a chain of steps nobody has a reason to try, so it can feel like you just have to know. Leave it as built until strangers have played act 1. Whatever replaces it still has to give the player a way to get rid of the gun for good.
+- She should visibly draw the gun from the jacket in the normal shooting, so that a player who sees the jacket on someone else thinks of it.
 - The gunshot as the noise that wakes the Groomsman only works if the shot doesn't kill (a miss, a warning shot), because his death resets the loop.
 - "Let it happen and watch what it does to her" only works if his death is an exception to the reset rule.

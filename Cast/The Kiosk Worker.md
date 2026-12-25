@@ -1,40 +1,43 @@
 ---
 type: soul
-status: idea
+status: drafted
 room: "[[Lounge]]"
 chains:
-  - "[[Bleeding Heart]]"
+  - "[[The mirror]]"
+  - "[[Off at the quay]]"
+  - "[[The silent morning]]"
 tags: [cast]
 ---
 
 # The Kiosk Worker
 
-Soul. Mostly undecided.
+Soul. Name (placeholder): Signe.
+
+## The truth
+
+She isn't dead. She's in a coma, and the song that starts every loop is somebody playing it beside her bed. She doesn't know it. The one soul who can still go back, but only at [[The quay]], before the crossing starts.
 
 ## On the ship
 
-- Behind the kiosk counter in the [[Lounge]].
-
-## Chains
-
-- [[Bleeding Heart]] (the plant is on her counter)
+- Behind the kiosk counter in the [[Lounge]], all loop.
+- She has poured everyone a coffee before the player wakes.
+- She keeps hold of the coffee pot for as long as she's aboard: the player can't take it or throw it overboard.
+- Her staff pass has no time on it.
+- A card with her name is tucked into the plant pot on her counter.
 
 ## The kiosk coffee (Lethe)
 
-Liked, but semi-open.
+- **The rule.** Whoever drinks forgets everything that came before.
+- **Café con Lethe.** Chalked on the kiosk's menu board between the tea and the cinnamon buns. Nobody aboard mentions the name. Once the player has found the note on the mirror, the board tells them what "it" is. The newspaper's crossword explains the word.
+- Everyone drinks it each morning, and that's why they never remember. Forgetting is a comfort they reach for, so it doubles as denial.
+- **The player has drunk it before.** That's his backstory between his death and loop one. See [[The Player#Before the game]] and [[The mirror]].
+- **The player's own cup** is full on every loop but a first waking ([[The Player#On the ship]]).
+- **A cup is a cup.** The player can drink his own or the one on the counter, and can hand either to [[The Businessman]]. After drinking, the next loop is a first waking again, with the cup on his table empty.
 
-- **Café con Lethe.** Chalked on the kiosk's menu board between the tea and the cinnamon buns. Nobody aboard mentions the name. Once the player has found the note on the mirror, the board tells them what "it" is.
-- Everyone drinks the kiosk coffee each morning, and that's why they never remember. Forgetting is a comfort they reach for, so it doubles as denial.
-- **The player has drunk it before.** Before the game began, they had a stretch of remembering, saw no way out, lost hope and drank to forget. That's their backstory between their death and loop one.
-- **The player can drink it.** It's the one cup on the counter, the same the [[The Businessman|Businessman]] is handed: use it on the player to drink it. The next loop is a first waking again, with the empty cup on their table ([[The Player#On the ship]]). Nothing else happens, for now.
-- **They left themselves a note first.** On the [[Toilet]] mirror, written with a finger: "DON'T DRINK IT". It shows only when the player runs the hot tap and the glass fogs. It survives the reset as a permanent mark, the same kind the player can make now (like throwing the gun overboard). Vague on purpose: the player has to work out what "it" is.
-- To figure out:
-  - What broke the forgetting this time, so that the game starts: the note, the [[Lounge roof|figure on the roof]], or something else?
-  - What else drinking it does. Erasing progress doesn't work, because progress is in the player's head. See [[Ideas#Cast seeds|what else the coffee does]] for one answer.
-  - How much of the myth does it reveal?
+## How it ends
 
-## Ideas
+She takes the watch, turns it back past the start and walks off at the quay. She wakes up in hospital. See [[Off at the quay]].
 
-- She might not be dead: a coma, not a death. The one soul who could still go back, and a candidate trap of mercy. Two tells in [[Ideas]]: her words about tomorrow could come true, and the instant camera could show her alive in a hospital bed.
-- She's looped so long she knows every line on the ship but can't remember her own name.
-- She served at the Groomsman's brother's wedding and remembers the speech that never happened.
+## Open
+
+- Does drinking do anything to the player at once, in the same loop, or only at the next waking as planned in [[The empty cup]]? Erasing progress doesn't work, because progress is in the player's head.

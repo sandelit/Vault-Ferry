@@ -1,26 +1,40 @@
 ---
 type: soul
-status: idea
-room:
-chains: []
+status: drafted
+room: "[[Lounge roof]]"
+chains:
+  - "[[The tickets]]"
+  - "[[The two halves]]"
 tags: [cast]
 ---
 
 # The Hiker
 
-Soul. Mostly undecided.
+Soul. Name (placeholder): Leif.
 
 ## The truth
 
-Slipped and fell on a mountain hike.
+He slipped and fell on a mountain hike, at 14:20. His watch broke in the fall. Years before that, out walking, he found a car by the road with four boys in it. One was still breathing. He called for help, and never heard what became of him. The boy was [[The Joyrider]].
+
+## On the ship
+
+- Sits on the [[Lounge roof]] all loop, with one glove and a map.
+- The other glove is in the lost-and-found box from the start of the game. Give it to him and he talks. It stays with him in every loop after (`glove_returned`).
+
+## Clues
+
+- His broken watch and his ticket both say 14:20. See [[The tickets]].
+- The four boys in the car. See [[The two halves]].
+
+## How it ends
+
+He knows that the boy he found lived, and he folds up his map.
 
 ## Ideas
 
-- He keeps studying a trail map for a route that isn't on this coast.
+- The map is of a route that isn't on this coast.
 - His trail selfie has [[The Elder]] in the background.
-- His trail starts beside the road where [[The Joyrider]]'s joyride ended.
-- During the sinking, he loses his footing on the tilting deck.
 
 ## Open
 
-- Where is he on the ship, and what's his routine?
+- When does the player tell him that the boy lived? The last loop says he knows.

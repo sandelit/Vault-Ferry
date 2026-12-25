@@ -28,6 +28,6 @@ Flavour, as in the [[Lounge]]. See [[A tinkerable ship]].
 
 ## Hooks
 
-- **The note on the mirror (not locked):** run the hot tap for a while and the mirror fogs, showing "DON'T DRINK IT" written with a finger. It's the player's own, from before the game began. See [[The Kiosk Worker#The kiosk coffee (Lethe)|the kiosk coffee]].
+- **The note on the mirror:** run the hot tap for a while and the mirror fogs, showing "DON'T DRINK IT" written with a finger. It's the player's own, from before the game began. See [[The mirror]].
 - Whether the toilet is occupied when the Groomsman wakes decides where he goes. See [[Groomsman - the toilet]].
 - **Hiding here for a whole loop:** the hungover Groomsman wakes, needs to throw up, bangs on the door, gives up and goes to the railing. Nothing else happens. Started as a "they thought of that" gag; it's also a route into [[Smoker - the gun]].

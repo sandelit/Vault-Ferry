@@ -5,8 +5,82 @@ tags: [task]
 
 # The whole game in greybox
 
-Every chain from [[Every chain drafted]] at `prototyped`: playable from the first loop to the ending with stand-ins, placeholder lines and capsules. Then playtest the full run, mostly for where people get stuck. Big: split it into a card per chain when it starts.
+Every chain playable from the first loop to the credits, with capsules and placeholder lines. Built act by act, and played by strangers after each of the first three. Big: this note holds the plan, and each epic is split into cards when it starts, not before.
 
 **Done when** someone who isn't Thomas has played from the start to the credits.
+
+The same plan, with more on what to build, is in [Ferry 6:40, the greybox plan](https://claude.ai/artifact/9F38EyXMmE4vbzeq5CrCHR). What each puzzle needs is in its own note.
+
+## The rules for every story
+
+- A piece several puzzles share is built in the first story that needs it (marked *shared*).
+- Every story adds its lines to the empty-loop and chain tests.
+- A new flag or fact goes in [[Flags & Facts]] first.
+- Sizes are guesses: **S** part of a session, **M** a session, **L** several.
+
+## Epic 1: act 1, why she shoots him
+
+- [ ] **1.1 [[Any item works everywhere]]** (M, *shared*). Whatever I pick up, I can look at, show to someone, give away or lose to the sea. Each item in its own file, not in `Inventory.ITEMS`; the lost-and-found box holds anything, not three slots; dragging onto a person means show or give. *Done when* a new item needs no new code for any of that.
+- [ ] **1.2 [[Papers I can read]]** (M, *shared*). The inspect view shows a page of text or a flat picture, and the clock waits. *Done when* the newspaper reads clearly: the hole, the date, the crossword clue.
+- [ ] **1.3 [[The newspaper chain|The newspaper]]** (M). I can work out that the dead man was her husband. *Done when* both ways of tying the Businessman to it work, and she says who it was.
+- [ ] **1.4 The coffee is already poured** (M). [[The empty cup]], and [[The Kiosk Worker]] as a capsule. *Done when* that card is.
+- [ ] **1.5 [[The wake-up song]]** (S). Any placeholder tune. *Done when* it plays from the first second of every loop.
+- [ ] **1.6 Sit until I click** (S). [[Teaching the first loop]]. *Done when* that card is.
+- [ ] **1.7 [[Can I reach the toilet first|Can I reach the toilet first?]]** (S). Sound the horn, then try to get into the toilet before the Groomsman. *Done when* we know, and [[Groomsman - the toilet#Open]] says so.
+- [ ] **1.8 Strangers play act 1.** [[The slice, played by strangers]].
+
+The jacket stays as built ([[Smoker - the gun#Open]]). The dance is in epic 2: until then, stopping the shooting leads to the sinking as it does today.
+
+## Epic 2: act 2, getting to shore
+
+New capsules: [[The Deckhand]], [[The Hiker]], [[Captain Henrik]].
+
+- [ ] **2.1 Start at any act** (S, for us). Presets in the debug panel for facts, flags, loop count and the box.
+- [ ] **2.2 After the shot** (L). The dance, the Deckhand mopping, his screwdriver put down, the Businessman's briefcase put down. *Done when* it plays every loop the gun is in the box.
+- [ ] **2.3 Storm or calm** (M, *shared*). The Deckhand opens the panel at T+120 if unseen; the weather and the list follow what he did, not only the second. *Done when* being in sight gives a calm loop, hiding gives a storm, and a jump to any second gets it right.
+- [ ] **2.4 [[The mirror]]** (S). *Done when* the note reads without squinting at the game camera.
+- [ ] **2.5 [[The tickets]]** (M). *Done when* the Hiker still has his glove next loop.
+- [ ] **2.6 Henrik runs** (M). He stays if I'm beside him or the empty boat is gone. `lifeboat_launched_empty` comes out of the world flags. *Done when* both ways keep him, and the boat is back next loop.
+- [ ] **2.7 [[The fake ending]]** (L). With [[The quay]] as a ramp and a queue. *Done when* the shooting, the storm and the empty wheel each fail in a way that looks different.
+- [ ] **2.8 Strangers play acts 1 and 2.** Do they head for the lights without being told? Does anyone quit at the credits?
+
+## Epic 3: act 3, who everyone is
+
+New capsule: [[The Joyrider]].
+
+- [ ] **3.1 Number locks** (S, *shared*). One lock with settings: the briefcase (four digits, a slash, unlimited tries) and the Elder's chest (one try a loop).
+- [ ] **3.2 [[The briefcase]]** (M). *Done when* it can be opened during his break and during the dance.
+- [ ] **3.3 The photo** (M). The warnings to the Smoker, the torn photo into the paper. *Done when* it works at the railing and during the dance.
+- [ ] **3.4 [[Bleeding Heart]]** (S). *Done when* the bride in the photo is clearly her.
+- [ ] **3.5 [[The two halves]]** (S). *Done when* both halves can be looked at side by side.
+- [ ] **3.6 [[The song]]** (M). *Done when* the player can't miss the Groomsman on the outer deck.
+- [ ] **3.7 Telling her** (M). [[GDD#Narrative arc]]. *Done when* it only needs to happen once for the story to move on.
+- [ ] **3.8 Strangers play acts 1 to 3.** Do they guess early that they're her husband, and does it matter?
+
+## Epic 4: act 4, getting to before the start
+
+- [ ] **4.1 [[Deckhand's panel]]** (M). *Done when* both ways to the screwdriver work, and the tally is one higher next loop.
+- [ ] **4.2 The watch** (L). The debug jump, as a thing in the hand, with a spring. The player keeps everything they hold. *Done when* I can steal the warnings, roll back and still have them, with only one set aboard.
+- [ ] **4.3 [[The scarf lock]]** (S). *Done when* last loop's number jams it for the rest of the loop.
+- [ ] **4.4 [[Before the start]]** (M). *Done when* the player understands that the time on the ticket stopped them.
+- [ ] **4.5 [[Off at the quay]]** (M). *Done when* she can't be sent off before act 3 is over.
+
+## Epic 5: the silent morning and the ending
+
+- [ ] **5.1 A morning without coffee** (M). *Done when* leaving the pot costs the loop but not the game.
+- [ ] **5.2 [[The silent morning]]** (L). What's right carries over, with a debug switch for all in one. Henrik stays if the player stands beside him. *Done when* Thomas has played it both ways and picked one.
+- [ ] **5.3 The last sinking** (S). *Done when* it starts by itself once everything is right.
+- [ ] **5.4 The last loop** (M). [[GDD#Ending]]. *Done when* I can walk the whole ship and see everyone.
+- [ ] **5.5 The jump** (M). *Done when*, even in capsules, it feels like a dream and not like dying.
+
+## Epic 6: one full run
+
+- [ ] **6.1 A test plays the whole game** (M, for us), from a new game to the credits.
+- [ ] **6.2 Odd orders** (M, for us): never getting rid of the gun, skipping the docking, trying to send the Kiosk Worker off early. *Done when* none is a dead end.
+- [ ] **6.3 Someone else plays it all.** Where they get stuck, where they lose interest, how long it takes.
+
+## Left for after
+
+[[The quiet spot]], [[The passenger list]], the motorhome's engine hatch, vignettes, final models, animation, lines and music.
 
 ## Notes

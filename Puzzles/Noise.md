@@ -15,6 +15,8 @@ tags: [chain]
 
 # Noise
 
+Part of puzzle 1, [[Groomsman - the toilet]].
+
 **Souls:** [[The Groomsman]], [[Captain Henrik]], ([[The Joyrider]], parked)
 **Rooms:** [[Bridge]], [[Car deck]], [[Lounge]]
 
@@ -38,6 +40,6 @@ Sound the noise in the right window. Possible sources:
 
 None.
 
-## Ideas
+## Notes
 
-- The noise is his own wedding speech, played over the bridge PA. What wakes him is what he needs to hear.
+- Noise wakes him ill, and he runs. Once the kid has the speech he wakes by himself and doesn't: see [[The song]].

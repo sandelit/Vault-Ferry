@@ -9,7 +9,7 @@ tags: [room]
 
 Large but claustrophobic: dark at the front, open at the rear, with the rear ramp.
 
-**Connects to:** [[Outer deck]]
+**Connects to:** [[Outer deck]], and [[The quay]] by the ramp when the ferry is docked
 
 ## Who is here
 
@@ -21,4 +21,7 @@ Large but claustrophobic: dark at the front, open at the rear, with the rear ram
 
 - **Hiding boxes.** Hide and watch, with a second camera view.
 - **The hidden wall panel.** See [[Deckhand's panel]].
-- The Joyrider's car music. Noise route B (parked). See [[Noise]].
+- **The quiet spot,** where the engine hum goes silent and something ticks in the wall. See [[The quiet spot]].
+- **The Joyrider's car:** half a ticket on the windscreen ([[The two halves]]), and the music he won't turn off ([[The song]]). Noise route B is parked ([[Noise]]).
+- **The motorhome:** the idling engine and its hatch, the boarding slip, the stopped clock on the dashboard. See [[The tickets]] and [[Deckhand's panel]].
+- **The screwdriver** slides across the floor in the final minute. See [[Deckhand's panel]].

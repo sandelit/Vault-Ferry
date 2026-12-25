@@ -1,39 +1,68 @@
 ---
 type: chain
-status: idea
+status: drafted
 cast:
   - "[[Captain Henrik]]"
+  - "[[The Deckhand]]"
 rooms:
   - "[[Bridge]]"
   - "[[Car deck]]"
-flags: []
+  - "[[The quay]]"
+flags:
+  - henrik_takes_lifeboat_witnessed
 tags: [chain]
 ---
 
 # The fake ending
 
-**Figures:** [[Captain Henrik]], most souls
-**Rooms:** [[Bridge]], [[Car deck]]
+Puzzle 7, act 2. The story document calls it the docking.
 
-Keen, not locked. Placed somewhere between a third and halfway through.
+**Figures:** [[Captain Henrik]], [[The Deckhand]], most souls
+**Rooms:** [[Bridge]], [[Car deck]], [[The quay]]
 
-## The idea
+## The problem
 
-The crossing appears to complete, and then the loop resets. The player thought they'd won, and the game was waiting for it.
+On a calm loop the player can see harbour lights ahead, getting closer. Each problem solved brings the ship nearer to them, so reaching them becomes the obvious goal. The crossing appears to complete, and then the loop resets.
 
-- **A false objective.** The ferry never quite arrives in time (fog, a half-power engine, a dawdling captain). New players assume docking is the goal.
-- **Earn it.** Docking takes a real multi-loop puzzle across several souls, so the payoff isn't a cheap trick.
-- **Commit.** The ramp lowers, passengers drift off, the music swells, real-looking credits. One wrong detail plants doubt: a name that shouldn't be there, the scarf.
-- **Keep people watching.** A sound from the lounge during the credits, or the music warping, so players don't quit at the credits.
-- **The goal shifts afterwards.** Arriving was never the point. A good moment for something permanent to change.
-- Repeat dockings should differ (shorter, a different shore, someone waiting) so players don't just skip through.
+## Loop solution
+
+Three things are in the way:
+
+1. **The shooting** ends the loop before the lights come into view. See [[Smoker - the gun]].
+2. **The storm** hides them. The Deckhand only turns it up at T+120 if nobody can see him, so stand where he can.
+3. **Henrik** runs at ~T+380, with the harbour right in front of him. Stand beside him on the bridge and he stays.
+
+Get all three right and the ferry docks at the second it would have sunk.
+
+## What each failure shows
+
+- **Storm:** the ship leans from the final minute on, and sinks.
+- **Calm, but Henrik runs:** the ship never starts leaning, which shows the calm worked. With nobody at the wheel it hits the quay and sinks.
+
+## Routes
+
+- **Keep the loop calm:** be in sight at T+120, or have the Deckhand's screwdriver. See [[Deckhand's panel]].
+- **Keep Henrik at the wheel:** stand beside him, or launch the empty lifeboat before he gets to it. The boat is back next loop.
+
+## The docking
+
+- The ramp goes down, the player walks off with everyone else, and the credits start.
+- At the bottom of the ramp people turn round and queue up to board again. Nobody finds it strange, and the player is in the queue before they notice.
+- Under the credits the wake-up song slowly gets louder. Then they open their eyes at their table.
+
+## Permanent solution
+
+None.
+
+## Knowledge paid out
+
+- The ferry only ever returns to where it left. Arriving isn't the way off, so the only thing left to understand is the people.
 
 ## Ideas
 
-- Henrik holds the bridge, so he's the gatekeeper. Does docking mean something different to a man who once abandoned ship?
+- Repeat dockings should differ (shorter, someone waiting) so players don't just skip through.
 
 ## Open
 
-- Is there a shore at all? Arriving somewhere is one version, not a given. If there is one, what's on it?
-- Can the docking happen again?
-- How does it fit with the ship sinking at T+400?
+- Will players quit at the credits? The song is there to stop them. Watch it in a playtest.
+- The song under the credits, if the player has already sent the Kiosk Worker off.

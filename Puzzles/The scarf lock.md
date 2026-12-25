@@ -1,41 +1,43 @@
 ---
 type: chain
-status: idea
+status: drafted
 cast:
   - "[[The Elder]]"
 rooms:
   - "[[Lounge]]"
+  - "[[Car deck]]"
 flags: []
 tags: [chain]
 ---
 
 # The scarf lock
 
+Puzzle 14, act 4.
+
 **Figures:** [[The Elder]]
-**Rooms:** [[Lounge]]
+**Rooms:** [[Lounge]], [[Car deck]]
 
 Not time-bound: it can be solved at any second of the loop.
 
 ## The problem
 
-A lock whose combination is the number of stripes on the Elder's scarf. The scarf grows by one stripe every loop, so the answer changes every loop.
-
-## The design
-
-- **The chest.** A pomegranate on the lid: Hades' fruit, here the logo of her yarn brand. It's also on her wool's label and knitted into one stripe of the scarf.
-- **The code** is the scarf's stripe count, which grows by one each loop. Second route: the tally on the inside of [[Deckhand's panel]]'s door, which always matches.
-- **Readout:** a row counter on her needle, or stripes in blocks of ten, so counting is quick.
-- **One try a loop.** A wrong entry jams the lock for the rest of the loop. The natural mistake, reusing last loop's count, is what teaches that the scarf grows per loop.
-- **Inside: the winding key** for the watch in [[Deckhand's panel]].
-- Considered for the chest, not chosen: a lifejacket with the player's name and another ship's name on it (makes the sea swimmable); old sewing shears (cut things; a life ends when the thread is cut).
+The watch in the [[Deckhand's panel]] needs a key. The Elder's chest is locked with a number.
 
 ## The connection
 
-The scarf counts the loops (see [[The Elder]]). It's already enormous on loop one, so the number is far higher than the loops the player remembers.
+The same pomegranate is on the watch, on the chest and above the tally in the panel. The keyhole says they need a key, the mark on the watch says it's in her chest, and the mark above the tally says that's the number. The chest is in the lounge from loop one, so the player has walked past the mark many times.
+
+It's Hades' fruit, here the logo of her yarn brand. It's also on her wool's label and knitted into one stripe of the scarf. The same drawing everywhere.
+
+## The design
+
+- **The code** is the number of marks in the tally. It grows by one every loop.
+- **One try a loop.** A wrong entry jams the lock for the rest of the loop. The natural mistake, using last loop's count, is what teaches that the number grows. After that the player can add one without opening the panel again.
+- **Inside: the winding key** for the watch.
 
 ## Loop solution
 
-Realise the scarf is counting, read this loop's count and enter it.
+Count the tally this loop and enter it.
 
 ## Rules
 
@@ -43,7 +45,7 @@ Realise the scarf is counting, read this loop's count and enter it.
 
 ## Routes
 
-- **The code:** two routes, the scarf and the tally on the panel door.
+- **The code:** the tally, or the stripes on the Elder's scarf, which always match.
 
 ## Permanent solution
 
@@ -51,11 +53,10 @@ None.
 
 ## Knowledge paid out
 
-- You've been here far longer than you remember.
-- What's behind the lock: the key that winds the watch, the way to more time.
+- You've been here for hundreds of loops, far longer than you remember.
+- The Elder has been counting the same thing in front of you all along.
 
 ## Open
 
-- How many stripes are there on loop one? The heap at her feet and the trail that grows from it have to add up to a number the player can actually read.
-- The readout: the row counter or the blocks of ten?
+- What the count starts at on loop one. The scarf's heap and the tally both have to add up to it.
 - A player who enters the same number every loop, and jumps overboard to reset quickly, gets there once the count reaches it. Is that a problem if the starting count is high?

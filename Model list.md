@@ -59,7 +59,7 @@ Not in the slice, but the notes place them.
 - [ ] **[[The Deckhand]]**, on patrol, with his screwdriver and gloves.
 - [ ] **[[The Kiosk Worker]]**, behind the counter.
 - [ ] **[[The Joyrider]]**, seated in his car (only the top half shows).
-- [ ] **[[The Hiker]]**, with a backpack and a trail map. Unplaced, so last.
+- [ ] **[[The Hiker]]**, sitting on the lounge roof with a backpack, a map and one glove.
 - The [[The Motorhome Couple|Motorhome Couple]] are never seen: no model.
 
 ## 4. Rooms, room by room
@@ -115,6 +115,20 @@ All built. Each is placed in its room's scene (`ferry/ship/<room>/`, whose READM
 - [x] **Filler vehicles**: two or three more cars and a van, so the deck reads as a car deck. Simple, reused, recoloured.
 - [x] **Lashing chains and wheel chocks**, traffic cones.
 
+**For the puzzles, not built yet**
+
+- [ ] **The newspaper up close**: the front page with the hole torn in it, the crossword, and the torn piece with the photo that fits the hole ([[The newspaper]], [[The briefcase]]). The folded one in the lounge clutter is the outside.
+- [ ] **The tickets**: the player's, the Hiker's, the motorhome's boarding slip, and one torn in two through the time ([[The tickets]], [[The two halves]]). The Kiosk Worker's staff pass, with no time on it, and the card in the plant pot ([[Off at the quay]]).
+- [ ] **The Hiker's glove**, and his broken watch.
+- [ ] **The briefcase**, with a four-digit lock and a slash in the middle, and what's inside: three stamped warnings, an incident form, a laptop.
+- [ ] **The Groomsman's phone and his speech.**
+- [ ] **The passenger list**, beside the logbook.
+- [ ] **The Elder's chest and the winding key**, with the pomegranate on the lid ([[The scarf lock]]).
+- [ ] **The pocket watch**, in the panel instead of the clock, and the tally on the inside of the panel's door ([[Deckhand's panel]]).
+- [ ] **The coffee pot**, and a cup for everyone.
+- [ ] **The Deckhand's mop.**
+- [ ] **[[The quay]]**: a ramp, and somewhere to queue.
+
 ## 5. If the idea lands
 
 From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for fun or for a pitch, and leave the design as it is. They stay in `art/wip/` until a scene uses one; then each gets its master in `art/work/`.
@@ -124,7 +138,7 @@ From [[Ideas]] and the notes' Ideas sections. Not decided: build these only for 
 - [x] Gulls on the railing, perched and facing one way. The gull is a master now (`art/work/Gull/`), as gulls fly off the back of the ship ([[The ship moves]]): its head turns on its own pivot, so a rail of them can all look at the player, and it has spread wings on their shoulders for flight, folded wings and legs for perching.
 - [x] Bridge binoculars and the PA microphone (`art/wip/BridgeExtras.blend`).
 - [ ] Empty lifeboats drifting in the fog (the lifeboat, dropped and swamped: a variant, not a new model).
-- [x] The Elder's rowboat, for ending A, with oars on their pivots (`art/wip/Rowboat.blend`: clinker-built, a lantern at the prow as on the chip).
+- [x] The Elder's rowboat, for [[GDD#Ending|the ending]], with oars on their pivots (`art/wip/Rowboat.blend`: clinker-built, a lantern at the prow as on the chip).
 - [x] A distant shore and harbour lights, as a silhouette strip (`art/wip/Shore.blend`: the lights their own object, to bring up).
 
 ## 6. Ship dressing

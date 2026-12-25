@@ -19,7 +19,8 @@ Back to [[GDD]].
 
 - Visual: a slight list, cups sliding along the kiosk counter, lights flickering, then the tilt. The ship settles lower and rocks harder as it lists, so it has already gone over when the loop ends.
 - Audio: hull groans, a horn blast from the bridge, water. Music that starts before the end and lets the player keep acting, like the music before the sun explodes in Outer Wilds.
-- General chaos
+- The ship is chaos, the people are calm: they sit and finish their coffee. Only Henrik runs.
+- On a calm loop the ship doesn't start leaning. If Henrik runs, it hits the quay and sinks. See [[The fake ending]].
 - The cut to waking up stays short.
 
 ## Death reset

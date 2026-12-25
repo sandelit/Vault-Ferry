@@ -14,12 +14,14 @@ The smoking deck. Open air, wind, a view of the hull and the sea.
 ## Who is here
 
 - [[The Smoker]], at the railing.
-- [[The Groomsman]] comes here to throw up if the toilet is taken.
+- [[The Groomsman]] comes here to throw up if the toilet is taken. Once the kid has the speech he walks here by himself, and the player meets him on the way up from the car deck ([[The song]]).
 
 ## Objects and hooks
 
 - **The railing.** Gaze to fast-forward; jump to reset. You can do either anywhere along the railing beside the [[Lounge]], on both sides.
 - The Groomsman's alternate route. See [[Groomsman - the toilet]].
+- On a calm loop, harbour lights ahead, getting closer. See [[The fake ending]].
+- The last jump, with the Smoker. See [[GDD#Ending]].
 
 ## Toys
 
