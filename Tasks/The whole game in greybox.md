@@ -127,3 +127,4 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **4.4** The watch's spring is full again when you sit down and the loop starts.
 - **4.5** The Hiker only talks in the queue once you've met your brother awake, and tells the car story again there.
 - **4.5** Every loop is silent until there's a wake-up song, so his leaving can't be heard yet.
+- **5.1** The pot can be left in the lost-and-found box for good. She can't pour as long as it's there.

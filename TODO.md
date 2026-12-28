@@ -20,6 +20,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[A morning without coffee]]
 - [[The Hiker goes ashore]]
 - [[Past the start]]
 - [[The Elder's chest]]

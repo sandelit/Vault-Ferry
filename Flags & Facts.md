@@ -27,6 +27,10 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | `gun_overboard` | The gun going into the sea ([[Smoker - the gun]]); cleared when the player takes it out of the lost-and-found box | Any railing, holding the gun, or going into the water with it | The Smoker's schedule (no shooting, she dances), her dialogue | in use |
 | `glove_returned` | Giving [[The Hiker]] his glove ([[The tickets]]) | [[Lounge roof]], any time | The Hiker (both gloves on, talks), the lost-and-found box (no glove) | in use |
 | `hiker_gone` | [[The Hiker]] walking off at the quay ([[Off at the quay]]) | [[The quay]], before T+0 | The wake-up song (none from then on), the Hiker (not aboard), [[The silent morning]] | in use |
+| `groomsman_remembers` | The player's brother waking on a silent morning ([[The silent morning]]) | Outer deck, once the kid has the speech | The Groomsman (awake from T+0 on the next silent morning), the last sinking | in use |
+| `smoker_remembers` | Telling the Smoker on a silent morning, with the photo back in the paper ([[The silent morning]]) | Outer deck, before ~T+300 | The Smoker (knows him on the next silent morning, no shot), the last sinking | in use |
+| `henrik_remembers` | Standing beside Henrik on a silent morning as the ship starts to go down ([[The silent morning]]) | [[Bridge]], from ~T+340 | Henrik (stays at the wheel on the next silent morning), the last sinking | in use |
+| `everyone_remembers` | The ship going down with everyone gathered in the lounge ([[The silent morning]]) | T+400 | Every loop from then on is the last loop ([[GDD#Ending]]) | in use |
 
 ## The lost-and-found box
 
@@ -56,5 +60,4 @@ It starts with one thing in it, the Hiker's glove ([[The tickets]]), and has it 
 ## Open
 
 - [[The passenger list]] (not in the greybox) has to survive the reset. Simplest is one fact per name, once it's decided how each is learned.
-- In the greybox, what the player gets right in [[The silent morning]] carries over, so each step needs a world flag. Names to choose when it's built.
 - Do resolved souls need a flag each (for example `groomsman_resolved`)? Probably, since resolution swaps dialogue and the final-minute reaction.
