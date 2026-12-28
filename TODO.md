@@ -6,13 +6,12 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
+- [[Teaching the first loop]]
 - [[Any item works everywhere]]
+- [[The empty cup]]
 - [[Papers I can read]]
 - [[The newspaper chain]]
-- [[The empty cup]]
 - [[The wake-up song]]
-- [[Teaching the first loop]]
-- [[Can I reach the toilet first]]
 - [[The slice, played by strangers]]
 - [[Sound and ambience]]
 - [[A framed camera]]

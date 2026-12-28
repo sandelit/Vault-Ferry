@@ -26,8 +26,7 @@ The same plan, with more on what to build, is in [Ferry 6:40, the greybox plan](
 - [ ] **1.4 The coffee is already poured** (M). [[The empty cup]], and [[The Kiosk Worker]] as a capsule. *Done when* that card is.
 - [ ] **1.5 [[The wake-up song]]** (S). Any placeholder tune. *Done when* it plays from the first second of every loop.
 - [ ] **1.6 Sit until I click** (S). [[Teaching the first loop]]. *Done when* that card is.
-- [ ] **1.7 [[Can I reach the toilet first|Can I reach the toilet first?]]** (S). Sound the horn, then try to get into the toilet before the Groomsman. *Done when* we know, and [[Groomsman - the toilet#Open]] says so.
-- [ ] **1.8 Strangers play act 1.** [[The slice, played by strangers]].
+- [ ] **1.7 Strangers play act 1.** [[The slice, played by strangers]].
 
 The jacket stays as built ([[Smoker - the gun#Open]]). The dance is in epic 2: until then, stopping the shooting leads to the sinking as it does today.
 

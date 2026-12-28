@@ -51,4 +51,3 @@ None.
 ## Open
 
 - **Why would the player want him at the railing?** Nothing links him to her jacket, so today it's found by accident. An idea is in [[The Smoker#Ideas]].
-- **Route B's timing.** The player sounds the horn on the bridge, so can they get into the toilet before he does? If not, it only works with the alarm in the final minute, after the shooting.
