@@ -20,6 +20,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[Past the start]]
 - [[The Elder's chest]]
 - [[The pocket watch]]
 - [[Behind the panel]]

@@ -26,7 +26,7 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | --- | --- | --- | --- | --- |
 | `gun_overboard` | The gun going into the sea ([[Smoker - the gun]]); cleared when the player takes it out of the lost-and-found box | Any railing, holding the gun, or going into the water with it | The Smoker's schedule (no shooting, she dances), her dialogue | in use |
 | `glove_returned` | Giving [[The Hiker]] his glove ([[The tickets]]) | [[Lounge roof]], any time | The Hiker (both gloves on, talks), the lost-and-found box (no glove) | in use |
-| `hiker_gone` | [[The Hiker]] walking off at the quay ([[Off at the quay]]) | [[The quay]], before T+0 | The wake-up song (none from then on), the Hiker (not aboard), [[The silent morning]] | proposed |
+| `hiker_gone` | [[The Hiker]] walking off at the quay ([[Off at the quay]]) | [[The quay]], before T+0 | The wake-up song (none from then on), the Hiker (not aboard), [[The silent morning]] | in use |
 
 ## The lost-and-found box
 
