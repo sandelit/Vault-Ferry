@@ -62,7 +62,7 @@ New capsule: [[The Joyrider]].
 - [ ] **4.2 [[The pocket watch]]** (L). The debug jump, as a thing in the hand, with a spring. The player keeps everything they hold. *Done when* I can steal the warnings, roll back and still have them, with only one set aboard.
 - [ ] **4.3 [[The Elder's chest]]** ([[The scarf lock]]) (S). *Done when* last loop's number jams it for the rest of the loop.
 - [ ] **4.4 [[Past the start]]** ([[Before the start]]) (M). *Done when* the player understands that the time on the ticket stopped them.
-- [ ] **4.5 [[Off at the quay]]** (M). *Done when* the Hiker is gone for good, and every loop after starts in silence.
+- [ ] **4.5 [[The Hiker goes ashore]]** ([[Off at the quay]]) (M). *Done when* the Hiker is gone for good, and every loop after starts in silence.
 
 ## Epic 5: the silent morning and the ending
 
@@ -125,3 +125,5 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **4.4** Past T+0: the watch needs ten extra ticks there, and a whole loop of spring.
 - **4.4** At the quay only the four passengers queue. The staff, the Elder and the kid are aboard already.
 - **4.4** The watch's spring is full again when you sit down and the loop starts.
+- **4.5** The Hiker only talks in the queue once you've met your brother awake, and tells the car story again there.
+- **4.5** Every loop is silent until there's a wake-up song, so his leaving can't be heard yet.
