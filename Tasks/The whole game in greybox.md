@@ -58,7 +58,7 @@ New capsule: [[The Joyrider]].
 
 ## Epic 4: act 4, getting to before the start
 
-- [ ] **4.1 [[Deckhand's panel]]** (M). *Done when* both ways to the screwdriver work, and the tally is one higher next loop.
+- [ ] **4.1 [[Behind the panel]]** ([[Deckhand's panel]]) (M). *Done when* both ways to the screwdriver work, and the tally is one higher next loop.
 - [ ] **4.2 The watch** (L). The debug jump, as a thing in the hand, with a spring. The player keeps everything they hold. *Done when* I can steal the warnings, roll back and still have them, with only one set aboard.
 - [ ] **4.3 [[The scarf lock]]** (S). *Done when* last loop's number jams it for the rest of the loop.
 - [ ] **4.4 [[Before the start]]** (M). *Done when* the player understands that the time on the ticket stopped them.
@@ -114,3 +114,6 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **3.6** The kid's body is the player's in a red jacket, until he has a model.
 - **3.6** After "You got old." the Groomsman stays on the deck for the rest of the loop.
 - **3.7** "I'm Jakob." only works in a loop where she has read the warnings.
+- **4.1** The tally starts at 214 marks on the first loop.
+- **4.1** The weather in the panel is one knob, up or down.
+- **4.1** On a calm loop the ship doesn't lean, so the screwdriver doesn't slide.
