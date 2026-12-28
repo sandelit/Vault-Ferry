@@ -59,7 +59,7 @@ New capsule: [[The Joyrider]].
 ## Epic 4: act 4, getting to before the start
 
 - [ ] **4.1 [[Behind the panel]]** ([[Deckhand's panel]]) (M). *Done when* both ways to the screwdriver work, and the tally is one higher next loop.
-- [ ] **4.2 The watch** (L). The debug jump, as a thing in the hand, with a spring. The player keeps everything they hold. *Done when* I can steal the warnings, roll back and still have them, with only one set aboard.
+- [ ] **4.2 [[The pocket watch]]** (L). The debug jump, as a thing in the hand, with a spring. The player keeps everything they hold. *Done when* I can steal the warnings, roll back and still have them, with only one set aboard.
 - [ ] **4.3 [[The scarf lock]]** (S). *Done when* last loop's number jams it for the rest of the loop.
 - [ ] **4.4 [[Before the start]]** (M). *Done when* the player understands that the time on the ticket stopped them.
 - [ ] **4.5 [[Off at the quay]]** (M). *Done when* the Hiker is gone for good, and every loop after starts in silence.
@@ -117,3 +117,6 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **4.1** The tally starts at 214 marks on the first loop.
 - **4.1** The weather in the panel is one knob, up or down.
 - **4.1** On a calm loop the ship doesn't lean, so the screwdriver doesn't slide.
+- **4.2** Rolling back also undoes what people did: the Groomsman sleeps again, and the Smoker has her gun again.
+- **4.2** Rolling forward past T+300 while she has the gun means she shoots at once.
+- **4.2** One winding takes 8 seconds and gives 3 minutes. The spring holds 10 minutes at most.
