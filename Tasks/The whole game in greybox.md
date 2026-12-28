@@ -37,7 +37,7 @@ New capsules: [[The Deckhand]], [[The Hiker]], [[Captain Henrik]].
 - [ ] **2.1 [[Start at any act]]** (S, for us). Presets in the debug panel for facts, flags, loop count and the box.
 - [ ] **2.2 [[After the shot]]** (L). The dance, the Deckhand mopping, his screwdriver put down, the Businessman's briefcase put down. *Done when* it plays every loop the gun is in the box.
 - [ ] **2.3 [[Storm or calm]]** (M, *shared*). The Deckhand opens the panel at T+120 if unseen; the weather and the list follow what he did, not only the second. *Done when* being in sight gives a calm loop, hiding gives a storm, and a jump to any second gets it right.
-- [ ] **2.4 [[The mirror]]** (S). *Done when* the note reads without squinting at the game camera.
+- [ ] **2.4 [[The note on the mirror]]** (S). *Done when* the note reads without squinting at the game camera.
 - [ ] **2.5 [[The tickets]]** (M). *Done when* the Hiker still has his glove next loop.
 - [ ] **2.6 Henrik runs** (M). He stays if I'm beside him or the empty boat is gone. `lifeboat_launched_empty` comes out of the world flags. *Done when* both ways keep him, and the boat is back next loop.
 - [ ] **2.7 [[The fake ending]]** (L). With [[The quay]] as a ramp and a queue. *Done when* the shooting, the storm and the empty wheel each fail in a way that looks different.
@@ -94,3 +94,4 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **2.2** The Deckhand mops there every loop that gets past T+300, dance or not.
 - **2.3** If the Deckhand sees the player at his panel, he looks at them for three seconds and walks on.
 - **2.3** On a calm loop the look stops at T+120: no worse, no better.
+- **2.4** The note is read up close, by clicking the fogged mirror. Clicked dry, the only hint is a remark about finger marks.

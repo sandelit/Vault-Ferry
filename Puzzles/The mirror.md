@@ -45,10 +45,4 @@ None. The note itself survives every reset.
 - Why nobody else remembers.
 - That the player drank it too. The empty cup on loop one was his.
 
-## Ideas
-
-- Nothing hints at running the tap. Clicking the dry mirror could get a remark about finger marks on the glass.
-
-## Open
-
-- Can the writing be read from the game camera, or does the mirror open up close?
+The mirror opens up close when it's clicked fogged. Clicked dry, there's a remark about finger marks on the glass.

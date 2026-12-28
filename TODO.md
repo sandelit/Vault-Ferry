@@ -20,6 +20,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[The note on the mirror]]
 - [[Storm or calm]]
 - [[After the shot]]
 - [[Start at any act]]
