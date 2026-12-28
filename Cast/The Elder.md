@@ -22,6 +22,7 @@ Hades, disguised as a knitting grandma. She runs the crossing. Nobody built the 
 - Her dialogue evolves with the loops.
 - She notices the player's cleverness at the moments they're most likely to feel it, and has seen it before.
 - **The scarf:** already enormous on loop one, one stripe longer every loop. A loop counter with no UI. Reads from `loop_count`. It always matches the tally in the [[Deckhand's panel]], so it's the second way into [[The scarf lock]].
+- **Stepping on the scarf:** "Mind the wool, dear."
 - **Her chest** has a pomegranate on the lid.
 - **At a death reset,** she stops knitting. The only time she ever does.
 - **After a vignette,** she has added a stripe and is looking straight at the player.

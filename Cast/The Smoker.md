@@ -24,7 +24,7 @@ So on the ferry she keeps doing the one thing she never got to do, to a man who 
 
 ## On the ship
 
-- At the railing on the [[Outer deck]].
+- At the railing on the [[Outer deck]]. Talked to there, she stays leaning on it and doesn't turn round.
 - Every loop at ~T+300 she walks into the [[Lounge]] and shoots the Businessman. The loop resets.
 - The gun is in her jacket.
 - Drapes her jacket over anyone being sick at the railing near her, and comes back for the gun when it's time. If it's been taken, she gives up and goes back to the railing.

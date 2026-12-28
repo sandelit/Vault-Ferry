@@ -20,6 +20,7 @@ She isn't dead. She's in a coma, and the song that starts every loop is somebody
 ## On the ship
 
 - Behind the kiosk counter in the [[Lounge]], all loop.
+- The player talks to her over the counter, never behind it.
 - She has poured everyone a coffee before the player wakes.
 - She keeps hold of the coffee pot for as long as she's aboard: the player can't take it or throw it overboard.
 - Her staff pass has no time on it.
