@@ -19,6 +19,7 @@ The main passenger lounge. Where every loop starts.
 - [[The Groomsman]]: asleep until a loud noise. His phone is on the table by his bench, his speech beside him on the bench.
 - [[The Businessman]]: pacing between the seats and the kiosk.
 - [[The Kiosk Worker]]: behind the counter.
+- [[The Hiker]], for now: on the window sofa, at the table nearest the front.
 - [[The Player]] wakes here at T+0, seated at their own table (the one the paperback was on), with a cup on it: empty on a first waking, full on every loop after. The seat opposite is empty until the last loop.
 
 ## Objects and hooks

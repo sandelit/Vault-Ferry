@@ -59,7 +59,7 @@ Not in the slice, but the notes place them.
 - [ ] **[[The Deckhand]]**, on patrol, with his screwdriver and gloves.
 - [ ] **[[The Kiosk Worker]]**, behind the counter.
 - [ ] **[[The Joyrider]]**, seated in his car (only the top half shows).
-- [ ] **[[The Hiker]]**, sitting on the lounge roof with a backpack, a map and one glove.
+- [ ] **[[The Hiker]]**, sitting on the lounge roof with a backpack, a map and one glove. In the game seated, with his backpack and a mug; no map or single glove yet.
 - The [[The Motorhome Couple|Motorhome Couple]] are never seen: no model.
 
 ## 4. Rooms, room by room
