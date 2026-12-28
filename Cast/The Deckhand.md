@@ -26,8 +26,7 @@ Charon, the ferryman. He and [[The Elder]] put the ship back in order between lo
 - If pressed about it afterwards, he stonewalls, clocks the player as something other than a passenger, or says only that he isn't allowed to talk about it.
 - After the dance starts at ~T+300 he comes up to the [[Lounge]] and mops the clean floor where the body would have been, around their feet. It's next on his round whether it happened or not. He puts his screwdriver down while he mops.
 - In the final minute he's back on the car deck, and the screwdriver slides across the floor.
-- At [[The quay]] he looks at the time on the player's ticket and shakes his head. See [[Before the start]].
-- When the Kiosk Worker is gone, he covers her shift and pours the coffee, if the pot is there. See [[The silent morning]].
+- At [[The quay]] he looks at tickets. The player's has a time on it, so he shakes his head ([[Before the start]]). [[The Hiker]]'s has none, so he lets him walk off ([[Off at the quay]]).
 
 ## How it ends
 

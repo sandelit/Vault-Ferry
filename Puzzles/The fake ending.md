@@ -65,4 +65,4 @@ None.
 ## Open
 
 - Will players quit at the credits? The song is there to stop them. Watch it in a playtest.
-- The song under the credits, if the player has already sent the Kiosk Worker off.
+- The song under the credits, if the player has already sent the Hiker home.

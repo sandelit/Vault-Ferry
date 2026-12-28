@@ -60,7 +60,7 @@ The screwdriver also opens the motorhome's engine hatch. Turn the engine off, kn
 
 - **The spring is the time left in the loop.** It runs down as the loop runs; when it's empty at T+400, the ship goes down. Every reset puts it back at 6:40 with a full loop's spring, with no winding.
 - **A power-reserve dial** shows the spring left: a countdown to the sinking. Mundane, and a UI with no UI.
-- **The crown sets time:** roll the loop back or forward. That spends spring too: rolling back 100 s costs 100 s of spring.
+- **The crown sets time:** it turns like a knob, forward or back, one second a tick. Every tick, either way, drains the same spring: rolling back 100 s costs 100 s of spring.
 - **It moves whoever holds it,** and everything they're holding. The rest of the ship starts over at the earlier second, so there's still only one of each thing: what the player holds isn't where it starts.
 - **An empty spring ends the loop on the spot.** Empty it early and everything freezes, then the player wakes at T+0 with the watch back in the panel. Its own frozen image, not the sinking's.
 - **Found with a little spring left:** whatever is left of the loop when the player gets to it. They roll back once, it works, and it stops dead. Now they know what it does and want more.
@@ -81,4 +81,3 @@ The screwdriver also opens the motorhome's engine hatch. Turn the engine off, kn
 ## Open
 
 - The weather today ramps by the loop second alone; it needs reworking so a loop either ramps (he visited) or stays calm (he didn't), from the second of the visit.
-- The crown in use: scrubbing to any second, or fixed steps?

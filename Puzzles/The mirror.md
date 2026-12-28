@@ -16,7 +16,7 @@ tags: [chain]
 
 Puzzle 4, act 2.
 
-**Souls:** [[The Kiosk Worker]], [[The Player]]
+**Figures:** [[The Kiosk Worker]], [[The Player]]
 **Rooms:** [[Toilet]], [[Lounge]]
 
 ## The problem
@@ -29,7 +29,7 @@ They all drink the coffee. Whoever drinks forgets everything that came before. T
 
 ## Loop solution
 
-Run the hot tap in the [[Toilet]] until the mirror fogs. "DON'T DRINK IT" is written there with a finger, in the player's own hand. The kiosk's menu board says what "it" is: Café con Lethe.
+Run the hot tap in the [[Toilet]] until the mirror fogs, after 5–10 seconds. "DON'T DRINK IT" is written there with a finger, in the player's own hand. The kiosk's menu board says what "it" is: Café con Lethe.
 
 ## Routes
 
@@ -51,5 +51,4 @@ None. The note itself survives every reset.
 
 ## Open
 
-- How long the tap runs before the glass fogs: `?`.
 - Can the writing be read from the game camera, or does the mirror open up close?

@@ -31,7 +31,7 @@ It's Hades' fruit, here the logo of her yarn brand. It's also on her wool's labe
 
 ## The design
 
-- **The code** is the number of marks in the tally. It grows by one every loop.
+- **The code** is the number of marks in the tally. It grows by one every loop. What it starts at doesn't matter, as long as the tally and the scarf always match.
 - **One try a loop.** A wrong entry jams the lock for the rest of the loop. The natural mistake, using last loop's count, is what teaches that the number grows. After that the player can add one without opening the panel again.
 - **Inside: the winding key** for the watch.
 
@@ -58,5 +58,4 @@ None.
 
 ## Open
 
-- What the count starts at on loop one. The scarf's heap and the tally both have to add up to it.
 - A player who enters the same number every loop, and jumps overboard to reset quickly, gets there once the count reaches it. Is that a problem if the starting count is high?

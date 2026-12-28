@@ -12,7 +12,7 @@ tags: [cast]
 
 # Captain Henrik
 
-Soul.
+Soul, and crew: the job is his punishment.
 
 ## The truth
 
@@ -39,4 +39,5 @@ Given the finished passenger list, he stays, and speaks to the passengers over t
 
 ## Open
 
+- How much does he know? The rest of the crew know what the ferry is.
 - He's still the least connected: his part before the silent morning is thin.

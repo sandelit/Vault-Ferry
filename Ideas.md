@@ -4,6 +4,13 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 
 **Keen:** you want it, details open. **Maybe:** worth keeping. **Parked:** probably not, kept for reference.
 
+## Names for the game
+
+The top two for now:
+
+1. Lullaby for the wide awake
+2. Lullaby for a gray sea
+
 ## Echoes of yourself
 
 - **Keen: The lifeboat at the reset.** If the boat was launched, you see it in the corner before the loop resets. Carded as [[The lifeboat at the reset]]. Taking it back to the ship is left out.
@@ -44,7 +51,7 @@ The inbox for anything undecided, merged from the idea board and both brainstorm
 - **Parked: The dead can't speak of tomorrow.** Three souls each give a statement about who took something. It plays as a who's-lying puzzle, but the real rule is that whatever a soul says about the past is true and whatever they say about the future is false. Solving it means finding the rule, and the rule tells the player what the souls are. Inspired by Blue Prince's parlor boxes.
   - Late echo for beat 4 of the arc (see [[GDD]]): the player tries to say something about tomorrow and finds they can't. The rule holds for them too. It plays as a future-tense dialogue choice that comes out false when picked.
   - It holds for every soul line, all game, so every "we'll be in by seven" is false (see "Why won't the ferry arrive?" below). Once decided, it's a writing rule in the GDD and every soul line gets checked against it: a "back in a minute" before a soul does come back breaks it.
-  - The operators aren't dead, so it doesn't bind them: [[The Elder]] and [[The Deckhand]] are the only ones whose words about tomorrow can come true, which is how a player who has the rule tells them apart. A test for [[The Kiosk Worker]] too, if she's in a coma rather than dead.
+  - The operators aren't dead, so it doesn't bind them: [[The Elder]], [[The Deckhand]] and [[The Kiosk Worker]] are the only crew whose words about tomorrow can come true, which is how a player who has the rule tells them apart. So can [[The Hiker]]'s, as he's in a coma rather than dead.
   - Open: what was taken is `?`. The gun from [[The Smoker]]'s jacket is a candidate, which the player takes: the past-tense statements would be true ones about them.
 
 ## Afterlife rules
@@ -72,9 +79,8 @@ Like the physics in Outer Wilds: a few odd, consistent behaviours of the purgato
     - **[[The Businessman]]:** an empty desk at 3am, laptop lit, his lanyard beside it, an email half-written.
     - **[[The Groomsman]]:** a hotel room, his suit still on its hanger on the door, the speech cards scattered on the carpet.
     - **[[The Joyrider]]:** a car on its roof in a field at night, headlights still on, nobody around.
-    - **[[The Hiker]]:** a trail marker at the edge of a drop, a single walking pole on the path.
+    - **[[The Hiker]]:** alive in a hospital bed. The one soul in his own photo.
     - **[[The Smoker]]:** a bridge. This decides that she jumped after her partner died, which explains why she stands at the railing every loop. Not decided: it changes her story.
-    - **[[The Kiosk Worker]]**, candidate: if she's in a coma rather than dead, she's real, so the print shows her alive in a hospital bed. The one soul in her own photo, and a tell for the coma idea.
   - **Scope:** one illustrated image per soul, a few for rooms and the operators, and a blank. No live rendering.
   - **Open:**
     - Whose camera is it? If it's a soul's, taking it is a small puzzle of its own.
@@ -124,6 +130,7 @@ Things the player should be asking themselves at some point, and what makes them
 | Why does everything thrown overboard come back? | The lost-and-found box, and what's in it next loop |
 | Who wrote on the mirror? | The note in the fogged [[Toilet]] mirror: "DON'T DRINK IT" |
 | Who is the man missing from the newspaper? | The torn-out photo and name. See [[The newspaper]] |
-| Why does every ticket have a different time? | The player's own ticket, and the Hiker's. See [[The tickets]] |
+| Why does every ticket have a different time? | The player's own ticket, and the motorhome's. See [[The tickets]] |
+| Why does the Hiker's ticket have no time? | His ticket beside his broken watch. See [[Off at the quay]] |
 | Who scratches the marks? | The tally inside [[Deckhand's panel]]'s door, one more every loop |
 | Why is the weather calm this loop? | A loop where the Deckhand didn't get to his panel. See [[Deckhand's panel]] |

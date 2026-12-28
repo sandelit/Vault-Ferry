@@ -62,11 +62,11 @@ New capsule: [[The Joyrider]].
 - [ ] **4.2 The watch** (L). The debug jump, as a thing in the hand, with a spring. The player keeps everything they hold. *Done when* I can steal the warnings, roll back and still have them, with only one set aboard.
 - [ ] **4.3 [[The scarf lock]]** (S). *Done when* last loop's number jams it for the rest of the loop.
 - [ ] **4.4 [[Before the start]]** (M). *Done when* the player understands that the time on the ticket stopped them.
-- [ ] **4.5 [[Off at the quay]]** (M). *Done when* she can't be sent off before act 3 is over.
+- [ ] **4.5 [[Off at the quay]]** (M). *Done when* the Hiker is gone for good, and every loop after starts in silence.
 
 ## Epic 5: the silent morning and the ending
 
-- [ ] **5.1 A morning without coffee** (M). *Done when* leaving the pot costs the loop but not the game.
+- [ ] **5.1 A morning without coffee** (M). The pot can be taken before the start, and not before act 3 is over. *Done when* losing it costs the loop but not the game.
 - [ ] **5.2 [[The silent morning]]** (L). What's right carries over, with a debug switch for all in one. Henrik stays if the player stands beside him. *Done when* Thomas has played it both ways and picked one.
 - [ ] **5.3 The last sinking** (S). *Done when* it starts by itself once everything is right.
 - [ ] **5.4 The last loop** (M). [[GDD#Ending]]. *Done when* I can walk the whole ship and see everyone.
@@ -75,7 +75,7 @@ New capsule: [[The Joyrider]].
 ## Epic 6: one full run
 
 - [ ] **6.1 A test plays the whole game** (M, for us), from a new game to the credits.
-- [ ] **6.2 Odd orders** (M, for us): never getting rid of the gun, skipping the docking, trying to send the Kiosk Worker off early. *Done when* none is a dead end.
+- [ ] **6.2 Odd orders** (M, for us): never getting rid of the gun, skipping the docking, sending the Hiker home early. *Done when* none is a dead end.
 - [ ] **6.3 Someone else plays it all.** Where they get stuck, where they lose interest, how long it takes.
 
 ## Left for after

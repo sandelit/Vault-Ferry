@@ -5,6 +5,7 @@ room: "[[Lounge roof]]"
 chains:
   - "[[The tickets]]"
   - "[[The two halves]]"
+  - "[[Off at the quay]]"
 tags: [cast]
 ---
 
@@ -14,7 +15,9 @@ Soul. Name (placeholder): Leif.
 
 ## The truth
 
-He slipped and fell on a mountain hike, at 14:20. His watch broke in the fall. Years before that, out walking, he found a car by the road with four boys in it. One was still breathing. He called for help, and never heard what became of him. The boy was [[The Joyrider]].
+**He isn't dead.** He slipped and fell on a mountain hike, at 14:20, and his watch broke in the fall. He's in a coma, and the song that starts every loop is somebody playing it beside his bed. He doesn't know it. The one soul who can still go back, but only at [[The quay]], before the crossing starts.
+
+Years before that, out walking, he found a car by the road with four boys in it. One was still breathing. He called for help, and never heard what became of him. The boy was [[The Joyrider]], [[The Player]]'s brother, who got ten more years because of him. Sending him home pays that back.
 
 ## On the ship
 
@@ -23,12 +26,12 @@ He slipped and fell on a mountain hike, at 14:20. His watch broke in the fall. Y
 
 ## Clues
 
-- His broken watch and his ticket both say 14:20. See [[The tickets]].
+- His broken watch says 14:20, but his ticket has no time on it. See [[The tickets]] and [[Off at the quay]].
 - The four boys in the car. See [[The two halves]].
 
 ## How it ends
 
-He knows that the boy he found lived, and he folds up his map.
+At the quay the player tells him that the boy he found lived. That's why he trusts them. He walks off and wakes up in hospital. He isn't aboard for the last loop. See [[Off at the quay]].
 
 ## Ideas
 
@@ -38,4 +41,3 @@ He knows that the boy he found lived, and he folds up his map.
 ## Open
 
 - In the game he sits in the [[Lounge]]'s back right window booth for now, with a mug and his backpack: no glove or map yet, and no lines. Does he stay there or move up to the roof?
-- When does the player tell him that the boy lived? The last loop says he knows.

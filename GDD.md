@@ -6,7 +6,7 @@ Related: [[Flags & Facts]] · [[Schedules]] · [[Ideas]] · [[Art & Audio]] · [
 
 ## Overview
 
-A point-and-click time-loop puzzle on a small ferry at dawn. It's purgatory: everyone aboard but one is dead and doesn't know it, the player included. Hades runs the crossing disguised as a knitting grandma.
+A point-and-click time-loop puzzle on a small ferry at dawn. It's purgatory: every passenger but one is dead and doesn't know it, the player included. The staff know. Hades runs the crossing disguised as a knitting grandma.
 
 | Field         | Value                                              |
 | ------------- | -------------------------------------------------- |
@@ -15,7 +15,7 @@ A point-and-click time-loop puzzle on a small ferry at dawn. It's purgatory: eve
 | Controls      | Point-and-click movement, interaction and dialogue |
 | Loop length   | 400 s (tunable)                                    |
 | Target length | 2–3 hours (tunable)                                |
-| Scope         | 6 rooms and the quay, 8 souls                      |
+| Scope         | 6 rooms and the quay, 7 souls                      |
 
 ## The story
 
@@ -26,6 +26,7 @@ The full version is [Ferry 6:40, the whole story](https://claude.ai/artifact/BVW
 - **[[The Businessman]]** is Torben Krag, who had the three warnings and told the newspaper that Jakob hadn't set the lock. He died of a heart attack while writing to Karin to tell her the truth.
 - **[[The Groomsman]]** is Mikkel, Jakob's brother. He was to give the speech at their wedding, drank instead, and died that night.
 - **[[The Joyrider]]** is Mikkel at 18, still in the car where his three friends died.
+- **[[The Hiker]]** never met Jakob, but he found Mikkel's car and called for help, so Mikkel lived ten more years. He's the one passenger who isn't dead.
 - Nobody else aboard ever met the player.
 
 Knowing who he is isn't enough, because everyone forgets. The last act gives them one loop they'll remember, so that Karin knows him and the two of them can leave.
@@ -98,10 +99,10 @@ What the player can learn about how the crossing works. Each is shown in a small
 | Rule | First shown | Where it matters |
 | --- | --- | --- |
 | **The coffee makes you forget.** Whoever drinks forgets everything that came before. [[The Kiosk Worker]] has poured everyone a cup before the player wakes | [[The mirror]], the menu board, and the only full cup in the lounge, which is the player's | [[The silent morning]] |
-| **The time on your ticket is the time you died** | [[The tickets]]: the Hiker's broken watch matches his | The player's own says 06:40 |
+| **The time on your ticket is the time you died** | [[The tickets]]: the motorhome's slip and its stopped clock | The player's own says 06:40. The Hiker's has no time: [[Off at the quay]] |
 | **The sea gives things back until somebody claims them.** Give a thing to its owner and it stays with them | The Hiker's glove is in the box from the start | The player jumps and wakes at the table: nobody has claimed him. See [[#Ending]] |
 | **The ferry goes nowhere.** There's no engine. The hum and the weather are worked by hand from the [[Deckhand's panel]] | [[The quiet spot]] | [[The fake ending]]: arriving isn't the way off |
-| **The watch moves whoever holds it** | [[Before the start]]: the player uses it | [[Off at the quay]]: the player gives it away |
+| **The watch moves whoever holds it,** and everything they hold | [[Deckhand's panel]]: the first roll back | [[Before the start]], and taking the coffee pot for [[The silent morning]] |
 
 And one that gives hope: **a living person can still get off, but only at [[The quay]], before the crossing starts.**
 
@@ -125,7 +126,7 @@ Permanent solutions answer Twelve Minutes' problem: every loop opening with the 
 
 - Resolving a soul is a key, not a reward: a resolved soul shows or says something they couldn't before.
 - Resolution changes what a soul says and how they face the sinking.
-- Souls don't leave the ship during play. The [[The Kiosk Worker|Kiosk Worker]] does, because she isn't dead.
+- Souls don't leave the ship during play. [[The Hiker]] does, because he isn't dead.
 
 ## The ship
 
@@ -141,9 +142,11 @@ Permanent solutions answer Twelve Minutes' problem: every loop opening with the 
 
 ## Cast
 
-**Operators** (self-aware, not dead): [[The Elder]] (Hades), [[The Deckhand]] (Charon).
+**Operators** (self-aware, not dead): [[The Elder]] (Hades), [[The Deckhand]] (Charon), [[The Kiosk Worker]].
 
-**Souls:** [[The Groomsman]], [[The Businessman]], [[The Smoker]], [[Captain Henrik]], [[The Kiosk Worker]] (alive, in a coma), [[The Joyrider]], [[The Motorhome Couple]], [[The Hiker]].
+**Crew, as a punishment:** [[Captain Henrik]]. He still counts as a soul.
+
+**Souls:** [[The Groomsman]], [[The Businessman]], [[The Smoker]], [[Captain Henrik]], [[The Joyrider]], [[The Motorhome Couple]], [[The Hiker]] (alive, in a coma).
 
 **The player:** [[The Player]].
 
@@ -171,7 +174,7 @@ Because the shooting is in the baseline, the player never sees the sinking until
 | 2 | [[Smoker - the gun]] | Smoker, Businessman | Take the gun, or get him into the toilet | Throw the gun overboard |
 | 3 | [[The newspaper]] | Smoker, Businessman | Show her the paper | — |
 | 4 | [[The mirror]] | Kiosk Worker | Fog the mirror, read the menu board | — |
-| 5 | [[The tickets]] | Hiker, Motorhome Couple | Give the Hiker his glove | He keeps the glove |
+| 5 | [[The tickets]] | Hiker, Motorhome Couple | Match the motorhome's slip and clock, give the Hiker his glove | He keeps the glove |
 | 6 | [[The quiet spot]] | Motorhome Couple, Deckhand | Stand where the hum goes silent | — |
 | 7 | [[The fake ending]] | Henrik, Deckhand | No shooting, no storm, Henrik at the wheel | — |
 | 8 | [[The passenger list]] | Henrik | Fill in the names | — |
@@ -181,8 +184,8 @@ Because the shooting is in the baseline, the player never sees the sinking until
 | 12 | [[The song]] | Joyrider, Groomsman | Give the kid the speech | — |
 | 13 | [[Deckhand's panel]] | Deckhand | Get the screwdriver, open the panel | — |
 | 14 | [[The scarf lock]] | Elder | Enter the tally, one try a loop | — |
-| 15 | [[Before the start]] | Deckhand | Wind the watch and push past T+0 | — |
-| 16 | [[Off at the quay]] | Kiosk Worker | Show her the ticket beside her pass, give her the watch | She's gone from every later loop |
+| 15 | [[Before the start]] | Deckhand | Wind the watch and push past T+0; take the coffee pot | — |
+| 16 | [[Off at the quay]] | Hiker | His ticket has no time, so he can walk off | He's gone from every later loop, and the song with him |
 | 17 | [[The silent morning]] | Everyone | Do right by everyone with no coffee poured | — |
 
 Two more notes feed these: [[Noise]] (what wakes the Groomsman) and [[The chip]] (his sobriety chip).
@@ -192,7 +195,7 @@ Two more notes feed these: [[Noise]] (what wakes the Groomsman) and [[The chip]]
 - **The fake ending (7)** needs the shooting stopped.
 - **The briefcase (10)** needs the date from the newspaper, and 06:40 only means something once the player knows about the tickets.
 - **13 to 16** run in order.
-- **The silent morning (17)** needs the Kiosk Worker gone, the warnings, the speech and the finished passenger list.
+- **The silent morning (17)** needs the Hiker gone, the coffee pot, the warnings, the speech and the finished passenger list.
 
 The dependencies are drawn in [[Puzzle dependencies.canvas|Puzzle dependencies]].
 
@@ -241,8 +244,8 @@ Built act by act, with strangers playing after each of the first three. The epic
 
 ## Glossary
 
-- **Soul:** a passenger or crew member who doesn't know where they are. All dead but the Kiosk Worker.
-- **Operator:** one of the two self-aware crew who run the crossing, the Elder and the Deckhand.
+- **Soul:** a passenger or crew member who doesn't know where they are. All dead but the Hiker.
+- **Operator:** one of the self-aware crew who run the crossing: the Elder, the Deckhand and the Kiosk Worker.
 - **Loop:** one 400 s crossing, from waking in the lounge to the reset. The story document says "crossing".
 - **Calm loop:** a loop where the Deckhand didn't turn the weather up.
 - **Chain:** a puzzle, usually tying several souls together.
@@ -260,9 +263,8 @@ Built act by act, with strangers playing after each of the first three. The epic
 
 - **[[Smoker - the gun]]:** is the jacket the right way to get the gun for good? Leave it as built until strangers have played act 1.
 - **[[The silent morning]]:** does what the player got right stick until the next loop, or must it all be done in one? The greybox lets both be played.
-- **[[Before the start]]:** how the loop starts again from the quay.
 - **[[The passenger list]]:** how the player learns each name (through conversation or the newspaper), and what marks each line.
 - **[[The Kiosk Worker]]:** what happens when the player drinks a coffee, beyond making the next loop a first waking?
-- **Length.** If every loop ran to the end, the four acts would take a bit over three hours. Only a playtest will tell. If it drags, cut the scarf lock first (put the key in the panel), then the bleeding heart, then the Hiker, since the motorhome also teaches the tickets.
+- **Length.** If every loop ran to the end, the four acts would take a bit over three hours. Only a playtest will tell. If it drags, cut the scarf lock first (put the key in the panel), then the bleeding heart.
 
 Smaller open questions live in each note's own Open section.

@@ -1,30 +1,28 @@
 ---
-type: soul
+type: operator
 status: drafted
 room: "[[Lounge]]"
 chains:
   - "[[The mirror]]"
-  - "[[Off at the quay]]"
+  - "[[Before the start]]"
   - "[[The silent morning]]"
 tags: [cast]
 ---
 
 # The Kiosk Worker
 
-Soul. Name (placeholder): Signe.
+Operator. Self-aware, not dead.
 
 ## The truth
 
-She isn't dead. She's in a coma, and the song that starts every loop is somebody playing it beside her bed. She doesn't know it. The one soul who can still go back, but only at [[The quay]], before the crossing starts.
+She works for the ferry, like [[The Elder]] and [[The Deckhand]]. She pours the coffee, and she knows exactly what's in it.
 
 ## On the ship
 
 - Behind the kiosk counter in the [[Lounge]], all loop.
 - The player talks to her over the counter, never behind it.
 - She has poured everyone a coffee before the player wakes.
-- She keeps hold of the coffee pot for as long as she's aboard: the player can't take it or throw it overboard.
-- Her staff pass has no time on it.
-- A card with her name is tucked into the plant pot on her counter.
+- She keeps hold of the coffee pot all loop. The only time to take it is before she has poured, which is before T+0, and she won't let go of it until the player has told the Smoker who he is (`told_smoker`). See [[Before the start]].
 
 ## The kiosk coffee (Lethe)
 
@@ -37,8 +35,10 @@ She isn't dead. She's in a coma, and the song that starts every loop is somebody
 
 ## How it ends
 
-She takes the watch, turns it back past the start and walks off at the quay. She wakes up in hospital. See [[Off at the quay]].
+On the last morning she's at her counter with nothing to pour. See [[The silent morning]].
 
 ## Open
 
+- What does she say when she won't give up the pot, when she does, and when the player asks about the coffee?
+- Is she somebody from the myths, like the Elder and the Deckhand?
 - Does drinking do anything to the player at once, in the same loop, or only at the next waking as planned in [[The empty cup]]? Erasing progress doesn't work, because progress is in the player's head.

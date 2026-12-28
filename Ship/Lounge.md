@@ -24,9 +24,9 @@ The main passenger lounge. Where every loop starts.
 
 ## Objects and hooks
 
-- The kiosk counter, with a potted bleeding heart plant ([[Bleeding Heart]]) and a card tucked into its pot ([[Off at the quay]]).
+- The kiosk counter, with a potted bleeding heart plant ([[Bleeding Heart]]).
 - The menu board: Café con Lethe. See [[The mirror]].
-- The coffee pot. The Kiosk Worker keeps hold of it while she's aboard. See [[The silent morning]].
+- The coffee pot. The Kiosk Worker keeps hold of it all loop, so it can only be taken before T+0. See [[Before the start]].
 - Coffee cups, already poured at T+0: everyone's are empty or half drunk but the player's.
 - The newspaper, on a table. See [[The newspaper]].
 - The Businessman's briefcase, when he puts it down. See [[The briefcase]].
@@ -43,7 +43,7 @@ Flavour: nothing hangs on them, except that the vending machine is also [[The ch
 
 - **The light switch.** On the front wall at its left end, by the Elder: the nearest wall to the outer deck's door that stays up when the camera-side walls are cut. Off, the sconces and pendants go out and the room goes quite dark, for the rest of the loop or until switched back. A dim fill stays, so it's readable, not black. Nobody reacts to the dark.
 - **The vending machine.** A cold-drinks machine, cans behind glass. It takes a coin, and the only coin aboard is [[The chip]]: use the chip on it and a can drops, then rolls to and fro on the floor in front of it with the ship's roll, further in the final minute's list. The chip is gone for the rest of the loop, so it's one can a loop. The can can't be picked up. Without the chip: "Needs a coin." (placeholder).
-- **The kiosk radio.** A small radio on the counter. To change: it will play the wake-up song from T+0 every loop, until the Kiosk Worker is gone ([[The wake-up song]]), and it plays for the dance at ~T+300. As built, off at the start of every loop; each click tunes to the next of three stations, then off. For now each station is a different static (placeholder until a pass with Thomas on what they play; see the wake-up song in [[Ideas]]).
+- **The kiosk radio.** A small radio on the counter. To change: it will play the wake-up song from T+0 every loop, until the Hiker has gone home ([[The wake-up song]]), and it plays for the dance at ~T+300. As built, off at the start of every loop; each click tunes to the next of three stations, then off. For now each station is a different static (placeholder until a pass with Thomas on what they play; see the wake-up song in [[Ideas]]).
 
 ## Build notes
 

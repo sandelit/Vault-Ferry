@@ -30,4 +30,4 @@ In the final minute the people are calm: they sit and finish their coffee. Only 
 
 ## The silent morning
 
-With `kiosk_worker_gone`, the counter is empty, no song plays and nobody has poured. If the player leaves the coffee pot, the Deckhand covers her shift at T+?. See [[The silent morning]].
+With `hiker_gone`, no song plays and the Hiker isn't aboard. If the player also has the coffee pot, nobody has poured: the Kiosk Worker is at her counter as usual, with nothing to pour. See [[The silent morning]].

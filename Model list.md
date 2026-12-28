@@ -118,7 +118,7 @@ All built. Each is placed in its room's scene (`ferry/ship/<room>/`, whose READM
 **For the puzzles, not built yet**
 
 - [ ] **The newspaper up close**: the front page with the hole torn in it, the crossword, and the torn piece with the photo that fits the hole ([[The newspaper]], [[The briefcase]]). The folded one in the lounge clutter is the outside.
-- [ ] **The tickets**: the player's, the Hiker's, the motorhome's boarding slip, and one torn in two through the time ([[The tickets]], [[The two halves]]). The Kiosk Worker's staff pass, with no time on it, and the card in the plant pot ([[Off at the quay]]).
+- [ ] **The tickets**: the player's, the Hiker's, the motorhome's boarding slip, and one torn in two through the time ([[The tickets]], [[The two halves]]). The Hiker's has no time on it ([[Off at the quay]]).
 - [ ] **The Hiker's glove**, and his broken watch.
 - [ ] **The briefcase**, with a four-digit lock and a slash in the middle, and what's inside: three stamped warnings, an incident form, a laptop.
 - [ ] **The Groomsman's phone and his speech.**

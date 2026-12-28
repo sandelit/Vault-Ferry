@@ -26,7 +26,7 @@ The code keeps the same names in `GameState.FACTS` and `GameState.WORLD_FLAGS` (
 | --- | --- | --- | --- | --- |
 | `gun_overboard` | The gun going into the sea ([[Smoker - the gun]]); cleared when the player takes it out of the lost-and-found box | Any railing, holding the gun, or going into the water with it | The Smoker's schedule (no shooting, she dances), her dialogue | in use |
 | `glove_returned` | Giving [[The Hiker]] his glove ([[The tickets]]) | [[Lounge roof]], any time | The Hiker (both gloves on, talks), the lost-and-found box (no glove) | proposed |
-| `kiosk_worker_gone` | [[The Kiosk Worker]] walking off at the quay ([[Off at the quay]]) | [[The quay]], before T+0 | [[The silent morning]]: no song, no coffee poured, nobody at the counter | proposed |
+| `hiker_gone` | [[The Hiker]] walking off at the quay ([[Off at the quay]]) | [[The quay]], before T+0 | The wake-up song (none from then on), the Hiker (not aboard), [[The silent morning]] | proposed |
 | `lifeboat_launched_empty` | Launching the lifeboat with nobody in it | The lifeboat davits, on the walkway beside the crew block (reached from the [[Lounge roof]]), before Henrik reaches them at ~T+380 | [[Captain Henrik]] (no escape, so he stays at the wheel) | in use, **to take out**: launching now lasts one loop, so it's world state, not a flag |
 
 ## The lost-and-found box
@@ -50,10 +50,9 @@ On a new game it holds one thing: the Hiker's glove ([[The tickets]]). Proposed.
 | `mirror_note_seen` | Reading the note on the fogged mirror ([[The mirror]]) | Toilet, any time | Kiosk Worker dialogue | proposed |
 | `photo_placed` | Fitting the torn photo into the newspaper ([[The briefcase]]) | Beside the Smoker, once she has the warnings | "Telling her" ([[GDD#Narrative arc]]), with `brother_woke` | proposed |
 | `brother_woke` | Meeting the Groomsman after he wakes by himself ([[The song]]) | Outer deck, after the kid has the speech | "Telling her", with `photo_placed` | proposed |
-| `told_smoker` | Telling the Smoker who the player is, at least once | Outer deck, or the lounge while she dances | [[The Kiosk Worker]]: she only takes the watch once it's set and the loop has reset ([[Off at the quay]]) | proposed |
+| `told_smoker` | Telling the Smoker who the player is, at least once | Outer deck, or the lounge while she dances | [[The Kiosk Worker]]: she won't let go of the coffee pot before this ([[Before the start]]) | proposed |
 | `deckhand_panel_seen` | Watching from hiding on the car deck ([[Deckhand's panel]]) | Car deck, hidden behind the boxes, T+120 | Deckhand dialogue | proposed |
 | `panel_opened` | Opening the panel | Car deck, with the screwdriver | Deckhand and Elder dialogue | proposed |
-| `kiosk_worker_name` | Reading the card in the plant pot ([[Off at the quay]]) | Lounge, the kiosk counter, any time | Kiosk Worker dialogue | proposed |
 
 ## Open
 

@@ -34,7 +34,7 @@
 		{"id":"p13","type":"text","x":300,"y":1660,"width":260,"height":100,"text":"**13.** [[Deckhand's panel]]\nThe tally and the watch"},
 		{"id":"p14","type":"text","x":620,"y":1660,"width":260,"height":100,"text":"**14.** [[The scarf lock]]\nThe winding key"},
 		{"id":"p15","type":"text","x":940,"y":1660,"width":260,"height":100,"text":"**15.** [[Before the start]]\nThe dead can't leave at the quay"},
-		{"id":"p16","type":"text","x":1260,"y":1660,"width":260,"height":100,"text":"**16.** [[Off at the quay]]\nThe Kiosk Worker is gone"},
+		{"id":"p16","type":"text","x":1260,"y":1660,"width":260,"height":100,"text":"**16.** [[Off at the quay]]\nThe Hiker goes home"},
 		{"id":"p17","type":"text","x":1580,"y":1660,"width":260,"height":100,"text":"**17.** [[The silent morning]]"},
 		{"id":"end","type":"text","x":1900,"y":1660,"width":260,"height":100,"text":"**The last loop** ([[GDD#Ending]])\nThe jump, the rowboat, the credits","color":"4"}
 	],
@@ -69,6 +69,6 @@
 		{"id":"d14","fromNode":"p10","fromSide":"right","toNode":"p17","toSide":"top","label":"the warnings"},
 		{"id":"d15","fromNode":"p12","fromSide":"bottom","toNode":"p17","toSide":"top","label":"the speech"},
 		{"id":"d16","fromNode":"p17","fromSide":"right","toNode":"end","toSide":"left"},
-		{"id":"d17","fromNode":"tell","fromSide":"bottom","toNode":"p16","toSide":"top","label":"she won't leave before this"}
+		{"id":"d17","fromNode":"tell","fromSide":"bottom","toNode":"p17","toSide":"top","label":"the pot can't be taken before this"}
 	]
 }
