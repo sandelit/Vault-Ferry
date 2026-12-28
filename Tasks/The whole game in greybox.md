@@ -47,7 +47,7 @@ New capsules: [[The Deckhand]], [[The Hiker]], [[Captain Henrik]].
 
 New capsule: [[The Joyrider]].
 
-- [ ] **3.1 Number locks** (S, *shared*). One lock with settings: the briefcase (four digits, a slash, unlimited tries) and the Elder's chest (one try a loop).
+- [ ] **3.1 [[Number locks]]** (S, *shared*). One lock with settings: the briefcase (four digits, a slash, unlimited tries) and the Elder's chest (one try a loop).
 - [ ] **3.2 [[The briefcase]]** (M). *Done when* it can be opened during his break and during the dance.
 - [ ] **3.3 The photo** (M). The warnings to the Smoker, the torn photo into the paper. *Done when* it works at the railing and during the dance.
 - [ ] **3.4 [[Bleeding Heart]]** (S). *Done when* the bride in the photo is clearly her.
