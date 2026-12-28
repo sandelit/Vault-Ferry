@@ -50,8 +50,8 @@ New capsule: [[The Joyrider]].
 - [ ] **3.1 [[Number locks]]** (S, *shared*). One lock with settings: the briefcase (four digits, a slash, unlimited tries) and the Elder's chest (one try a loop).
 - [ ] **3.2 [[Opening the briefcase]]** ([[The briefcase]]) (M). *Done when* it can be opened during his break and during the dance.
 - [ ] **3.3 [[The torn photo]]** (M). The warnings to the Smoker, the torn photo into the paper. *Done when* it works at the railing and during the dance.
-- [ ] **3.4 [[Bleeding Heart]]** (S). *Done when* the bride in the photo is clearly her.
-- [ ] **3.5 [[The two halves]]** (S). *Done when* both halves can be looked at side by side.
+- [ ] **3.4 [[The wedding photo]]** ([[Bleeding Heart]]) (S). *Done when* the bride in the photo is clearly her.
+- [ ] **3.5 [[Half a ticket each]]** ([[The two halves]]) (S). *Done when* both halves can be looked at side by side.
 - [ ] **3.6 [[The song]]** (M). *Done when* the player can't miss the Groomsman on the outer deck.
 - [ ] **3.7 Telling her** (M). [[GDD#Narrative arc]]. *Done when* it only needs to happen once for the story to move on.
 - [ ] **3.8 Strangers play acts 1 to 3.** Do they guess early that they're her husband, and does it matter?
@@ -106,3 +106,6 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **3.3** Once she's read the warnings, she won't dance that loop.
 - **3.3** The gun she puts down stays on the deck. The player leaves it there.
 - **3.3** The photos are pictures of the game's own models.
+- **3.4** In the wedding photo the groom is cut off by the edge, so it doesn't give the player away.
+- **3.4** The Groomsman's phone can be looked at but not taken.
+- **3.5** Both ticket halves can be picked up, like any item.
