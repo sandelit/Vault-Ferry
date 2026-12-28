@@ -37,5 +37,5 @@ He knows that the boy he found lived, and he folds up his map.
 
 ## Open
 
-- In the game he sits on the [[Lounge]]'s window sofa for now, with a mug and his backpack: no glove or map yet, and no lines. Does he stay there or move up to the roof?
+- In the game he sits in the [[Lounge]]'s back right window booth for now, with a mug and his backpack: no glove or map yet, and no lines. Does he stay there or move up to the roof?
 - When does the player tell him that the boy lived? The last loop says he knows.
