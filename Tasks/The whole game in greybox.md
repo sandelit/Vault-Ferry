@@ -48,7 +48,7 @@ New capsules: [[The Deckhand]], [[The Hiker]], [[Captain Henrik]].
 New capsule: [[The Joyrider]].
 
 - [ ] **3.1 [[Number locks]]** (S, *shared*). One lock with settings: the briefcase (four digits, a slash, unlimited tries) and the Elder's chest (one try a loop).
-- [ ] **3.2 [[The briefcase]]** (M). *Done when* it can be opened during his break and during the dance.
+- [ ] **3.2 [[Opening the briefcase]]** ([[The briefcase]]) (M). *Done when* it can be opened during his break and during the dance.
 - [ ] **3.3 The photo** (M). The warnings to the Smoker, the torn photo into the paper. *Done when* it works at the railing and during the dance.
 - [ ] **3.4 [[Bleeding Heart]]** (S). *Done when* the bride in the photo is clearly her.
 - [ ] **3.5 [[The two halves]]** (S). *Done when* both halves can be looked at side by side.
@@ -101,3 +101,5 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **2.7** The player can't move during the docking, and it lasts 52 seconds every time.
 - **2.7** The harbour coming closer is lit buoys passing the ship's sides, and lights in the binoculars. The game camera never sees ahead.
 - **2.7** With nobody at the wheel, the ship hits the quay about ten seconds before T+400.
+- **3.2** The Businessman doesn't notice that his briefcase has been opened.
+- **3.2** The three warnings are one item, on one page. The texts of the first two are made up.
