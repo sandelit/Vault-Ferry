@@ -6,12 +6,10 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Teaching the first loop]]
 - [[Any item works everywhere]]
 - [[The empty cup]]
 - [[Papers I can read]]
 - [[The newspaper chain]]
-- [[The wake-up song]]
 - [[The slice, played by strangers]]
 - [[Sound and ambience]]
 - [[A framed camera]]
@@ -24,6 +22,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 ## In progress
 
 - [[Wake at your table]]
+- [[Teaching the first loop]]
 
 ## Under review
 
@@ -64,6 +63,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 Not needed for the slice.
 
+- [[The wake-up song]]
 - [[Deckhand's panel chain]]
 - [[Bleeding Heart chain]]
 - [[The ending]]
