@@ -18,3 +18,10 @@ A cup sits on the player's table every loop: empty on a first waking, full on ev
 ## Notes
 
 - Open, for a later pass: whether drinking does more than bring the cup back (see [[Ideas#Cast seeds|what else the coffee does]]).
+
+### As built (under review)
+
+- The cup is on the player's own table, empty on a first waking and full after. The others: the Groomsman's is empty, the Businessman's and the Elder's are half drunk, the Smoker's is empty on the deck by her feet.
+- **Drinking** is dragging a held cup onto the player. The cup is gone for the loop, and the next loop has the long first waking and the empty cup. There's no drinking animation or sound yet.
+- The player's cup and the counter's are two items, so losing one to the sea doesn't take the other away.
+- Both tests cover it.

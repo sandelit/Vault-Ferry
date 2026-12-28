@@ -40,13 +40,13 @@ On a new game it holds one thing: the Hiker's glove ([[The tickets]]). Proposed.
 | Name | Set by | Where / when | Read by | Status |
 | --- | --- | --- | --- | --- |
 | `plant_name_seen` | Examining the plant ([[Bleeding Heart]]) | Lounge, the kiosk counter, any time | Smoker dialogue | in use |
-| `smoker_opened_up` | Showing the Smoker the newspaper: it was her husband ([[The newspaper]]). Not built: today it's set by talking to her | Outer deck, before she leaves at ~T+300 | Smoker ↔ Businessman connection | in use |
+| `smoker_opened_up` | Showing the Smoker the newspaper: it was her husband ([[The newspaper]]). | Outer deck, before she leaves at ~T+300 | Smoker ↔ Businessman connection | in use |
 | `businessman_name` | Talking to the Businessman | Lounge, before ~T+300 and outside his toilet break (T+240–280) | Smoker ↔ Businessman connection | in use |
 | `henrik_takes_lifeboat_witnessed` | Watching Henrik leave at ~T+380 | Outer deck, ~T+380. Only once the shooting is prevented | Henrik dialogue | in use |
 | `smoker_partner_company` | Connecting her story to his company | Anywhere, once both halves are known | Smoker and Businessman dialogue | in use |
 | `sobriety_chip_seen` | Picking up or examining the chip | Wherever the Groomsman drops it, after he's woken | Groomsman dialogue | in use |
 | `roof_figure_seen` | Stepping out of the lounge for the first time in the game: the figure on the roof shows, and fades | Outside the lounge's door, the first time ever | The figure on the roof ([[Lounge roof]]): never shown again | in use |
-| `newspaper_read` | Reading the newspaper ([[The newspaper]]) | Lounge, any time | Businessman dialogue (ask his name) | proposed |
+| `newspaper_read` | Reading the newspaper ([[The newspaper]]) | Lounge, any time | Businessman dialogue (ask his name) | in use |
 | `mirror_note_seen` | Reading the note on the fogged mirror ([[The mirror]]) | Toilet, any time | Kiosk Worker dialogue | proposed |
 | `photo_placed` | Fitting the torn photo into the newspaper ([[The briefcase]]) | Beside the Smoker, once she has the warnings | "Telling her" ([[GDD#Narrative arc]]), with `brother_woke` | proposed |
 | `brother_woke` | Meeting the Groomsman after he wakes by himself ([[The song]]) | Outer deck, after the kid has the speech | "Telling her", with `photo_placed` | proposed |
