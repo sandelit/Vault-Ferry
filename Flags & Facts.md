@@ -47,7 +47,7 @@ It starts with one thing in it, the Hiker's glove ([[The tickets]]), and has it 
 | `roof_figure_seen` | Stepping out of the lounge for the first time in the game: the figure on the roof shows, and fades | Outside the lounge's door, the first time ever | The figure on the roof ([[Lounge roof]]): never shown again | in use |
 | `newspaper_read` | Reading the newspaper ([[The newspaper]]) | Lounge, any time | Businessman dialogue (ask his name) | in use |
 | `mirror_note_seen` | Reading the note on the fogged mirror ([[The mirror]]) | Toilet, any time | Kiosk Worker dialogue | in use |
-| `photo_placed` | Fitting the torn photo into the newspaper ([[The briefcase]]) | Beside the Smoker, once she has the warnings | "Telling her" ([[GDD#Narrative arc]]), with `brother_woke` | proposed |
+| `photo_placed` | Fitting the torn photo into the newspaper ([[The briefcase]]) | Beside the Smoker, once she has the warnings | "Telling her" ([[GDD#Narrative arc]]), with `brother_woke` | in use |
 | `brother_woke` | Meeting the Groomsman after he wakes by himself ([[The song]]) | Outer deck, after the kid has the speech | "Telling her", with `photo_placed` | proposed |
 | `told_smoker` | Telling the Smoker who the player is, at least once | Outer deck, or the lounge while she dances | [[The Kiosk Worker]]: she won't let go of the coffee pot before this ([[Before the start]]) | proposed |
 | `deckhand_panel_seen` | Watching from hiding on the car deck ([[Deckhand's panel]]) | Car deck, hidden behind the boxes, T+120 | Deckhand dialogue | proposed |

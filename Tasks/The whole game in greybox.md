@@ -49,7 +49,7 @@ New capsule: [[The Joyrider]].
 
 - [ ] **3.1 [[Number locks]]** (S, *shared*). One lock with settings: the briefcase (four digits, a slash, unlimited tries) and the Elder's chest (one try a loop).
 - [ ] **3.2 [[Opening the briefcase]]** ([[The briefcase]]) (M). *Done when* it can be opened during his break and during the dance.
-- [ ] **3.3 The photo** (M). The warnings to the Smoker, the torn photo into the paper. *Done when* it works at the railing and during the dance.
+- [ ] **3.3 [[The torn photo]]** (M). The warnings to the Smoker, the torn photo into the paper. *Done when* it works at the railing and during the dance.
 - [ ] **3.4 [[Bleeding Heart]]** (S). *Done when* the bride in the photo is clearly her.
 - [ ] **3.5 [[The two halves]]** (S). *Done when* both halves can be looked at side by side.
 - [ ] **3.6 [[The song]]** (M). *Done when* the player can't miss the Groomsman on the outer deck.
@@ -103,3 +103,6 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **2.7** With nobody at the wheel, the ship hits the quay about ten seconds before T+400.
 - **3.2** The Businessman doesn't notice that his briefcase has been opened.
 - **3.2** The three warnings are one item, on one page. The texts of the first two are made up.
+- **3.3** Once she's read the warnings, she won't dance that loop.
+- **3.3** The gun she puts down stays on the deck. The player leaves it there.
+- **3.3** The photos are pictures of the game's own models.
