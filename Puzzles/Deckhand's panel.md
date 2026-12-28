@@ -77,7 +77,3 @@ The screwdriver also opens the motorhome's engine hatch. Turn the engine off, kn
 
 - The tally in rows of ten bundles, so a full row is 50 and the player counts rows and leftovers. The newest line bright, where the others have dulled.
 - The door opens up close, so the clock stops while the player counts.
-
-## Open
-
-- The weather today ramps by the loop second alone; it needs reworking so a loop either ramps (he visited) or stays calm (he didn't), from the second of the visit.

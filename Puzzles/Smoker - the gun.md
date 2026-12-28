@@ -59,7 +59,7 @@ Considered, not chosen: she won't shoot through you (too cheap a third route); s
 ## Permanent solution
 
 - **Throw the gun overboard.** `gun_overboard`. It waits in the lost-and-found box, and holds only while the player leaves it there ([[GDD#The loop|the sea gives things back]]). Holding it while the ship sinks does the same. Mercy, or taking the one thing she crossed over to do?
-- **She still walks in at ~T+300,** with nothing in her hand. She puts it on his shoulder and they dance to the radio. Not built: today she stays at the railing.
+- **She still walks in at ~T+300,** with nothing in her hand. She puts it on his shoulder and they dance to the radio.
 
 ## Knowledge paid out
 

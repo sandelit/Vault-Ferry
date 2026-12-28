@@ -156,10 +156,10 @@ What happens with no player input. The empty-loop test asserts this; every new c
 
 - **T+0** Dawn departure. Light warm, fog thin. The player wakes in the lounge. The coffee is already poured *(not built)*.
 - **T+60** A gull lands on the outer deck's railing. See [[Outer deck]].
-- **T+120** The Deckhand opens his panel and turns the weather up, if nobody can see him *(not built)*.
-- **T+240–280** The Businessman takes a toilet break, then goes back to pacing. He puts his briefcase down for it *(briefcase not built)*.
+- **T+120** The Deckhand opens his panel and turns the weather up, if nobody can see him.
+- **T+240–280** The Businessman takes a toilet break, then goes back to pacing. He puts his briefcase down for it.
 - **T+300** The Smoker enters the lounge and shoots the Businessman, every loop. The loop resets.
-- **T+300, once the gun is overboard** She walks in all the same and they dance. The Deckhand comes up and mops around their feet *(not built)*.
+- **T+300, once the gun is overboard** She walks in all the same and they dance. The Deckhand comes up and mops around their feet.
 - **T+340** The final minute begins: list, sliding cups, hull noise, horn. The people stay calm.
 - **T+~380** Henrik flees the ship in the lifeboat.
 - **T+400** The ship sinks.

@@ -47,7 +47,7 @@ On a new game it holds one thing: the Hiker's glove ([[The tickets]]). Proposed.
 | `sobriety_chip_seen` | Picking up or examining the chip | Wherever the Groomsman drops it, after he's woken | Groomsman dialogue | in use |
 | `roof_figure_seen` | Stepping out of the lounge for the first time in the game: the figure on the roof shows, and fades | Outside the lounge's door, the first time ever | The figure on the roof ([[Lounge roof]]): never shown again | in use |
 | `newspaper_read` | Reading the newspaper ([[The newspaper]]) | Lounge, any time | Businessman dialogue (ask his name) | in use |
-| `mirror_note_seen` | Reading the note on the fogged mirror ([[The mirror]]) | Toilet, any time | Kiosk Worker dialogue | proposed |
+| `mirror_note_seen` | Reading the note on the fogged mirror ([[The mirror]]) | Toilet, any time | Kiosk Worker dialogue | in use |
 | `photo_placed` | Fitting the torn photo into the newspaper ([[The briefcase]]) | Beside the Smoker, once she has the warnings | "Telling her" ([[GDD#Narrative arc]]), with `brother_woke` | proposed |
 | `brother_woke` | Meeting the Groomsman after he wakes by himself ([[The song]]) | Outer deck, after the kid has the speech | "Telling her", with `photo_placed` | proposed |
 | `told_smoker` | Telling the Smoker who the player is, at least once | Outer deck, or the lounge while she dances | [[The Kiosk Worker]]: she won't let go of the coffee pot before this ([[Before the start]]) | proposed |
