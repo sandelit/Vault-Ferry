@@ -27,6 +27,14 @@ Every loop the player wakes seated at their own table in the [[Lounge]], the one
 - **Four settings files**, one per waking (1, 2, 3, 4+), edited in the inspector: the length, the opening zoom, the seated clip, the second the get-up starts. Claude's starting values: 8, 5, 3.5 and 2 s; opening zoom 2, 3, 3.5 and 4.5, pulling out to the game view, which is 6 for now (the closest the wheel goes, until [[A framed camera]]). The wheel keeps working, as a debug tool.
 - **The seat:** the front bench of the booth, at its aisle end, facing back toward the camera. The player's body stands at the aisle beside the booth (the `Lounge` spawn moves there), and the model is set back onto the bench and slides out with the get-up.
 - **Clicks:** none taken on wakings 1 and 2 until the player is up. From 3, a click starts the get-up at once, the walk follows, and the camera eases out quickly. A spawn key or a teleport ends the waking.
-- **The clips**, in `art/tools/build_player.py`: Sit, WakeJolt (2), WakeGlance (3) and GetUp (the slide out, then the stand), from the library's Sitting clips with code-made posing on top. Seeked by the loop second. Renders go to Thomas before they're wired in; until then the code runs with the standing pose as a stand-in.
+- **The clips** (first planned in `art/tools/build_player.py`; see As built): Sit, WakeJolt (2), WakeGlance (3) and GetUp (the slide out, then the stand), from the library's Sitting clips with code-made posing on top. Seeked by the loop second. Renders go to Thomas before they're wired in; until then the code runs with the standing pose as a stand-in.
 - **The counter:** `GameState.loops_since_coffee`, saved (save version 3; an older save reads it as `loop_count` + 1). `clear()` sets it to 1, each reset adds one. Back to 1 after the coffee comes with [[The empty cup]].
 - **Tests:** the empty loop checks the seat at T+0 and the player up and the camera out by the length; the chains check the counter at a reset, a click cutting waking 3 short, and the Elder waiting; the save test checks the counter and the old save.
+
+### As built (under review)
+
+- **The seated clips are in.** Sit (wakings 1 and 4), WakeJolt (2: slumped, bolt upright, a look round the lounge, a look down at the table), WakeGlance (3: a glance round) and GetUp (along the bench, then up into the aisle). The new player model had none, so they're built in Godot, without Blender: `ferry/player/tools/build_waking_clips.gd` puts the Groomsman's seated clip (the same rig) on the bench and adds the rest.
+- **The paperback** is on the middle round table (`RoundTable3`), under the lamp and off everyone's path.
+- The seated clip starts with no blend, so the main menu shows the player seated.
+- **For Thomas:** see the four wakings. The quickest way: play, and press K (a test death) from loop to loop.
+- Not here: the cup on the table, which is [[The empty cup]].

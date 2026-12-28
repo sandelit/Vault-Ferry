@@ -6,7 +6,6 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## TODO
 
-- [[Any item works everywhere]]
 - [[The empty cup]]
 - [[Papers I can read]]
 - [[The newspaper chain]]
@@ -21,11 +20,12 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## In progress
 
-- [[Wake at your table]]
-- [[Teaching the first loop]]
+- [[Any item works everywhere]]
 
 ## Under review
 
+- [[Wake at your table]]
+- [[Teaching the first loop]]
 - [[The story's spine]]
 - [[Every chain drafted]]
 - [[The sea gives things back]]

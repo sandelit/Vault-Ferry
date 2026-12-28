@@ -17,3 +17,11 @@ Split from [[Saving and the menus]]. How a new player learns to click, walk, tal
 ## Notes
 
 - This changes one thing in [[Wake at your table]]: there, waking 1 takes no clicks until the player is up. Now the first loop of a new game waits for one. A later first waking (after drinking the coffee) still gets up by itself.
+
+### As built (under review)
+
+- The first loop of a new game (`loop_count` 0): the player stays seated until the first click, at any second, which gets them up at once and walks them there. Hovering names things and shows the cursors meanwhile.
+- The camera still pulls out over the first 8 s. A click before that lets it out quicker.
+- Quitting in the first loop and pressing Continue is still the first loop, so it waits again.
+- Tests: the empty-loop test sits through to the shot at T+300 without a click; the chain test makes the first click.
+- There's no song yet ([[The wake-up song]] is parked).
