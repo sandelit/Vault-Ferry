@@ -29,6 +29,10 @@ The player boards with the queue and sits down in the only free seat, and the lo
 
 A living person can get off here, before the crossing starts. The dead can't.
 
+## What it looks like
+
+A placeholder: a slab, three lamps, a lane to queue in, a shed with lit windows, and the harbour lights in a row out to the left.
+
 ## Open
 
 - What's beyond the ramp, and how much of it shows.

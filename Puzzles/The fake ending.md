@@ -37,7 +37,7 @@ Get all three right and the ferry docks at the second it would have sunk.
 ## What each failure shows
 
 - **Storm:** the ship leans from the final minute on, and sinks.
-- **Calm, but Henrik runs:** the ship never starts leaning, which shows the calm worked. With nobody at the wheel it hits the quay and sinks.
+- **Calm, but Henrik runs:** the ship never starts leaning, which shows the calm worked. With nobody at the wheel it hits the quay and sinks, bow first.
 
 ## Routes
 

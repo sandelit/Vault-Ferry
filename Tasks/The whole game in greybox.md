@@ -40,7 +40,7 @@ New capsules: [[The Deckhand]], [[The Hiker]], [[Captain Henrik]].
 - [ ] **2.4 [[The note on the mirror]]** (S). *Done when* the note reads without squinting at the game camera.
 - [ ] **2.5 [[The Hiker's glove]]** (M). *Done when* the Hiker still has his glove next loop.
 - [ ] **2.6 [[Henrik runs]]** (M). He stays if I'm beside him or the empty boat is gone. `lifeboat_launched_empty` comes out of the world flags. *Done when* both ways keep him, and the boat is back next loop.
-- [ ] **2.7 [[The fake ending]]** (L). With [[The quay]] as a ramp and a queue. *Done when* the shooting, the storm and the empty wheel each fail in a way that looks different.
+- [ ] **2.7 [[The docking]]** (L). With [[The quay]] as a ramp and a queue. *Done when* the shooting, the storm and the empty wheel each fail in a way that looks different.
 - [ ] **2.8 Strangers play acts 1 and 2.** Do they head for the lights without being told? Does anyone quit at the credits?
 
 ## Epic 3: act 3, who everyone is
@@ -98,3 +98,6 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **2.5** The Hiker sits on the lounge roof, not in the lounge booth.
 - **2.5** The glove is back in the box each loop until he's given it, even if the player took it out.
 - **2.6** The player has to stay on the bridge to keep Henrik there. If they leave after ~T+380, he runs then.
+- **2.7** The player can't move during the docking, and it lasts 52 seconds every time.
+- **2.7** The harbour coming closer is lit buoys passing the ship's sides, and lights in the binoculars. The game camera never sees ahead.
+- **2.7** With nobody at the wheel, the ship hits the quay about ten seconds before T+400.

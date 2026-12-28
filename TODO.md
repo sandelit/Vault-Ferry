@@ -20,6 +20,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[The docking]]
 - [[Henrik runs]]
 - [[The Hiker's glove]]
 - [[The note on the mirror]]
