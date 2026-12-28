@@ -60,7 +60,7 @@ New capsule: [[The Joyrider]].
 
 - [ ] **4.1 [[Behind the panel]]** ([[Deckhand's panel]]) (M). *Done when* both ways to the screwdriver work, and the tally is one higher next loop.
 - [ ] **4.2 [[The pocket watch]]** (L). The debug jump, as a thing in the hand, with a spring. The player keeps everything they hold. *Done when* I can steal the warnings, roll back and still have them, with only one set aboard.
-- [ ] **4.3 [[The scarf lock]]** (S). *Done when* last loop's number jams it for the rest of the loop.
+- [ ] **4.3 [[The Elder's chest]]** ([[The scarf lock]]) (S). *Done when* last loop's number jams it for the rest of the loop.
 - [ ] **4.4 [[Before the start]]** (M). *Done when* the player understands that the time on the ticket stopped them.
 - [ ] **4.5 [[Off at the quay]]** (M). *Done when* the Hiker is gone for good, and every loop after starts in silence.
 
@@ -120,3 +120,5 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **4.2** Rolling back also undoes what people did: the Groomsman sleeps again, and the Smoker has her gun again.
 - **4.2** Rolling forward past T+300 while she has the gun means she shoots at once.
 - **4.2** One winding takes 8 seconds and gives 3 minutes. The spring holds 10 minutes at most.
+- **4.3** The Elder's chest: only the tally gives the number for now, not the stripes on the scarf.
+- **4.3** When the chest jams, the Elder says "One a crossing, dear."
