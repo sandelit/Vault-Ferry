@@ -13,13 +13,14 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 - [[The lifeboat at the reset]]
 - [[Decide the art style]]
 - [[A store page]]
-- [[The whole game in greybox]]
 
 ## In progress
 
+- [[The whole game in greybox]]
 
 ## Under review
 
+- [[Start at any act]]
 - [[The newspaper chain]]
 - [[Papers I can read]]
 - [[The empty cup]]

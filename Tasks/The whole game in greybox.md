@@ -34,7 +34,7 @@ The jacket stays as built ([[Smoker - the gun#Open]]). The dance is in epic 2: u
 
 New capsules: [[The Deckhand]], [[The Hiker]], [[Captain Henrik]].
 
-- [ ] **2.1 Start at any act** (S, for us). Presets in the debug panel for facts, flags, loop count and the box.
+- [ ] **2.1 [[Start at any act]]** (S, for us). Presets in the debug panel for facts, flags, loop count and the box.
 - [ ] **2.2 After the shot** (L). The dance, the Deckhand mopping, his screwdriver put down, the Businessman's briefcase put down. *Done when* it plays every loop the gun is in the box.
 - [ ] **2.3 Storm or calm** (M, *shared*). The Deckhand opens the panel at T+120 if unseen; the weather and the list follow what he did, not only the second. *Done when* being in sight gives a calm loop, hiding gives a storm, and a jump to any second gets it right.
 - [ ] **2.4 [[The mirror]]** (S). *Done when* the note reads without squinting at the game camera.
@@ -83,3 +83,9 @@ New capsule: [[The Joyrider]].
 [[The quiet spot]], [[The passenger list]], the motorhome's engine hatch, vignettes, final models, animation, lines and music.
 
 ## Notes
+
+- In the game's code, each epic is on its own branch, `feature/epic-2` to `feature/epic-5`, each made from the one before.
+
+### Claude's calls, for Thomas to check
+
+What wasn't decided when it was built, so Claude picked the simplest version. Each is also in its story's note.
