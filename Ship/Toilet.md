@@ -24,7 +24,7 @@ Flavour, as in the [[Lounge]]. See [[A tinkerable ship]].
 
 - **The light switch.** On the right wall beside the door. Off, the toilet's lamp goes out and the room goes dark; the lounge's light still comes through the door.
 - **The flush.** The button goes down and the bowl flushes; the water swirls, drops and settles. The lid stands up so the water shows, but from the game camera the cistern hides the bowl: the swirl is for the [[The toilet's own camera|toilet's own camera]], and until then the flush is the button and its sound.
-- **The tap.** Runs into the sink until clicked again. (The mirror fogging from the hot tap, below, isn't built.)
+- **The tap.** Runs into the sink until clicked again. It fogs the mirror: see below.
 
 ## Hooks
 

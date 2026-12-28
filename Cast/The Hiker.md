@@ -37,7 +37,3 @@ At the quay the player tells him that the boy he found lived. That's why he trus
 
 - The map is of a route that isn't on this coast.
 - His trail selfie has [[The Elder]] in the background.
-
-## Open
-
-- In the game he sits in the [[Lounge]]'s back right window booth for now, with a mug and his backpack: no glove or map yet, and no lines. Does he stay there or move up to the roof?
