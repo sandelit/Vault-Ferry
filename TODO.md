@@ -20,6 +20,8 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[I'm Jakob]]
+- [[The speech]]
 - [[Half a ticket each]]
 - [[The wedding photo]]
 - [[The torn photo]]

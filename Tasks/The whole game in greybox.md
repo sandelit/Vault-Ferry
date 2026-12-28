@@ -52,8 +52,8 @@ New capsule: [[The Joyrider]].
 - [ ] **3.3 [[The torn photo]]** (M). The warnings to the Smoker, the torn photo into the paper. *Done when* it works at the railing and during the dance.
 - [ ] **3.4 [[The wedding photo]]** ([[Bleeding Heart]]) (S). *Done when* the bride in the photo is clearly her.
 - [ ] **3.5 [[Half a ticket each]]** ([[The two halves]]) (S). *Done when* both halves can be looked at side by side.
-- [ ] **3.6 [[The song]]** (M). *Done when* the player can't miss the Groomsman on the outer deck.
-- [ ] **3.7 Telling her** (M). [[GDD#Narrative arc]]. *Done when* it only needs to happen once for the story to move on.
+- [ ] **3.6 [[The speech]]** ([[The song]]) (M). *Done when* the player can't miss the Groomsman on the outer deck.
+- [ ] **3.7 [[I'm Jakob]]** (M). [[GDD#Narrative arc]]. *Done when* it only needs to happen once for the story to move on.
 - [ ] **3.8 Strangers play acts 1 to 3.** Do they guess early that they're her husband, and does it matter?
 
 ## Epic 4: act 4, getting to before the start
@@ -109,3 +109,8 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **3.4** In the wedding photo the groom is cut off by the edge, so it doesn't give the player away.
 - **3.4** The Groomsman's phone can be looked at but not taken.
 - **3.5** Both ticket halves can be picked up, like any item.
+- **3.6** The kid's three friends are dark shapes in the car while the music is on.
+- **3.6** The car music is a placeholder beat I made.
+- **3.6** The kid's body is the player's in a red jacket, until he has a model.
+- **3.6** After "You got old." the Groomsman stays on the deck for the rest of the loop.
+- **3.7** "I'm Jakob." only works in a loop where she has read the warnings.
