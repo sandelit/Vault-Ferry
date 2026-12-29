@@ -25,4 +25,3 @@ Everything built in epics 2 to 5, read through again, and then played by a test 
 ## Claude's calls, for Thomas to check
 
 - **Once the ship leans, the storm can't be turned down.** The button is greyed out.
-- **There are two screwdrivers in the final minute:** the one on the lounge table while he mops, and the one sliding across the car deck. Take one and the other's gone. It's what [[Deckhand's panel]] says, so it's left alone, but one of them could go.
