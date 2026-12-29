@@ -58,7 +58,7 @@ Not in the slice, but the notes place them.
 - [ ] **[[Captain Henrik]]**, at the wheel; he also climbs into the lifeboat at T+380.
 - [ ] **[[The Deckhand]]**, on patrol, with his screwdriver and gloves.
 - [ ] **[[The Kiosk Worker]]**, behind the counter.
-- [ ] **[[The Joyrider]]**, seated in his car (only the top half shows).
+- [x] **[[The Joyrider]]**, seated in his car (only the top half shows).
 - [ ] **[[The Hiker]]**, sitting on the lounge roof with a backpack, a map and one glove. In the game seated, with his backpack and a mug; no map or single glove yet.
 - The [[The Motorhome Couple|Motorhome Couple]] are never seen: no model.
 
@@ -119,15 +119,15 @@ All built. Each is placed in its room's scene (`ferry/ship/<room>/`, whose READM
 
 - [ ] **The newspaper up close**: the front page with the hole torn in it, the crossword, and the torn piece with the photo that fits the hole ([[The newspaper]], [[The briefcase]]). The folded one in the lounge clutter is the outside.
 - [ ] **The tickets**: the player's, the Hiker's, the motorhome's boarding slip, and one torn in two through the time ([[The tickets]], [[The two halves]]). The Hiker's has no time on it ([[Off at the quay]]).
-- [ ] **The Hiker's glove**, and his broken watch.
-- [ ] **The briefcase**, with a four-digit lock and a slash in the middle, and what's inside: three stamped warnings, an incident form, a laptop.
-- [ ] **The Groomsman's phone and his speech.**
-- [ ] **The passenger list**, beside the logbook.
-- [ ] **The Elder's chest and the winding key**, with the pomegranate on the lid ([[The scarf lock]]).
-- [ ] **The pocket watch**, in the panel instead of the clock, and the tally on the inside of the panel's door ([[Deckhand's panel]]).
-- [ ] **The coffee pot**, and a cup for everyone.
-- [ ] **The Deckhand's mop.**
-- [ ] **[[The quay]]**: a ramp, and somewhere to queue.
+- [x] **The Hiker's glove**, and his broken watch (not used yet).
+- [x] **The briefcase**, with a four-digit lock and a slash in the middle, and what's inside: three stamped warnings, an incident form, a laptop.
+- [x] **The Groomsman's phone and his speech.**
+- [x] **The passenger list**, beside the logbook. Built, not in the game yet: its puzzle isn't either.
+- [x] **The Elder's chest and the winding key**, with the sleeping ram on the lid ([[The scarf lock]]).
+- [x] **The pocket watch**, in the panel instead of the clock, and the tally on the inside of the panel's door ([[Deckhand's panel]]).
+- [x] **The coffee pot**, and a cup for everyone.
+- [x] **The Deckhand's mop.**
+- [x] **[[The quay]]**: a ramp, and somewhere to queue.
 
 ## 5. If the idea lands
 

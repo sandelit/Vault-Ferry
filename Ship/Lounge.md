@@ -29,9 +29,9 @@ The main passenger lounge. Where every loop starts.
 - Coffee cups, already poured at T+0: everyone's are empty or half drunk but the player's.
 - The newspaper, on a table. See [[The newspaper]].
 - The Businessman's briefcase, when he puts it down. See [[The briefcase]].
-- The Elder's chest, with a pomegranate on the lid. See [[The scarf lock]].
+- The Elder's chest, with a sleeping ram on the lid. See [[The scarf lock]].
 - The kiosk coffee: the one cup on the counter. The player can drink it or hand it to the Businessman, and the same goes for the full cup on their own table. See [[The Kiosk Worker]].
-- The lost-and-found box: whatever went into the sea, from the loop after, waiting until the player takes it out. A placeholder open carton on the right wall table nearest the back of the lounge for now, beside the Groomsman's bench. See [[GDD#The loop]]. The Hiker's glove is in it from the start of the game ([[The tickets]]).
+- The lost-and-found box: whatever went into the sea, from the loop after, waiting until the player takes it out. An open carton with a LOST & FOUND sign on the right wall table nearest the back of the lounge, beside the Groomsman's bench. See [[GDD#The loop]]. The Hiker's glove is in it from the start of the game ([[The tickets]]).
 - Where the shooting happens (~T+300, every loop), and the slow dance once the gun is overboard. See [[Smoker - the gun]].
 - The Elder's scarf, already enormous on loop one.
 - In the final minute, cups slide along the kiosk counter.

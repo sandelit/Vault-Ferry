@@ -15,7 +15,7 @@ Story 2.5 in [[The whole game in greybox]] (M). Build [[The tickets]]: the motor
 
 - **The motorhome.** A boarding slip and a clock in the cab window on its left side. Both open up close and say 04:10.
 - **The player's ticket** is always first in the inventory strip. It opens up close and says 06:40. It can be shown to people but not given away or thrown into the sea.
-- **The Hiker** sits on a bench on the lounge roof with one red glove on. Without the other one he only says he's too cold to talk.
+- **The Hiker** sits on a bench on the lounge roof with one yellow glove on. Without the other one he only says he's too cold to talk.
 - **The glove** is in the lost-and-found box at the start of every loop until he gets it back. Given it, he tells about his watch (14:20) and shows his ticket, which has no time on it.
 - `glove_returned` keeps the glove on him in every loop after. His model is the same as before, with a red shape on each hand for the gloves.
 - Conversations can now set a world flag, not only a fact.

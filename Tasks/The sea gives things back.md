@@ -7,7 +7,7 @@ tags: [task]
 
 Build the lost-and-found box and the rule behind it ([[GDD#The loop]]): whatever goes into the sea turns up in the box next loop, wet, and waits there until the player takes it out. The first afterlife rule the player learns by seeing it, and a little time-bending before the watch: an item that's only reachable late in a loop can be sent to the start of the next.
 
-- The box, a placeholder on a lounge table for now ([[Lounge]]), open-topped so what's in it shows from the game camera, with "Lost property" on it. Hovering names it and what's in it. Nobody comments on it.
+- The box, on a lounge table ([[Lounge]]), open-topped so what's in it shows from the game camera, with "LOST & FOUND" on it. Hovering names it and what's in it. Nobody comments on it.
 - Every item, no exceptions: thrown off any railing, or held when the player goes into the water (a jump, or the sinking). A death out of the water (the shot) resets what they hold as now.
 - It waits there loop after loop until taken; taken, it's an ordinary item again, back where it starts after the next reset unless it goes in again. Only the player takes from the box.
 - `gun_overboard` comes to mean the gun is in the box: taking it out clears it, and the shooting is back ([[Smoker - the gun]]).
@@ -23,7 +23,7 @@ Build the lost-and-found box and the rule behind it ([[GDD#The loop]]): whatever
 
 ### As built (under review)
 
-- `ferry/props/lost_property.tscn` and `.gd`: the box, an open carton placeholder with "LOST PROPERTY" on its camera side, on `WallTable1` in the lounge (the right wall, nearest the back). It has a slot per item (cup, gun, chip), each a take that shows only while its item is in the box. Hovering it reads "Lost property: Cup, Coin".
+- `ferry/props/lost_property.tscn` and `.gd`: the box, an open carton with a LOST & FOUND sign on its camera side, on `WallTable1` in the lounge (the right wall, nearest the back). It has a slot per item (cup, gun, chip), each a take that shows only while its item is in the box. Hovering it reads "Lost property: Cup, Coin".
 - Into the sea: thrown off a railing, or held in a jump or the sinking. The shot resets what's held. What goes in shows from the next loop, and after a debug jump too, since a jump is a reload.
 - One of each: an item in the box is `away` at its source (`Interactable`), so the counter's cup, the Groomsman's chip and the Smoker's pocket are empty while it's there.
 - `gun_overboard` is on while the gun is in the box: `LostProperty.put_in()` / `take_out()` keep it. A save from before the box with `gun_overboard` set reads the gun into the box. Ticking the flag in the debug panel (F2) doesn't put the gun in the box.

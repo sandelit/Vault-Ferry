@@ -13,7 +13,7 @@ Story 4.3 in [[The whole game in greybox]] (S). Build [[The scarf lock]].
 
 ### As built (under review)
 
-- It stands against the wall beside [[The Elder]], with the pomegranate on its lid: the same mark as on the watch and above the tally.
+- It stands against the wall beside [[The Elder]], with the ram on its lid: the same mark as on the watch and above the tally.
 - Three digits, the number of marks in the panel this loop, and one try. A wrong number jams it until the next loop, and rolling back with the watch doesn't clear it.
 - When it jams she says "One a crossing, dear." (placeholder)
 - Inside is the winding key.

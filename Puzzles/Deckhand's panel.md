@@ -53,8 +53,8 @@ The screwdriver also opens the motorhome's engine hatch. Turn the engine off, kn
   - **No screwdriver, no visit.** While the screwdriver is in the lost-and-found box or with the player, he can't open the panel, so every such loop stays calm, unless the player works the controls themselves.
   - Once the player can open the panel, they can work the controls themselves: thin the fog to see, thicken it to hide.
 - **The engine hum.** There's no engine; this is where it comes from.
-- **The tally.** The inside of the door is covered in scratched marks, hundreds of them, in bundles of five: four lines and a diagonal. A pomegranate is scratched above them. One more mark appears at every reset. Nobody is ever seen making it. It's the code to [[The scarf lock]].
-- **The watch.** A pocket watch, ticking, with a pomegranate on its case and a keyhole. It's what keeps the loop running.
+- **The tally.** The inside of the door is covered in scratched marks, hundreds of them, in bundles of five: four lines and a diagonal. A sleeping ram is scratched above them. One more mark appears at every reset. Nobody is ever seen making it. It's the code to [[The scarf lock]].
+- **The watch.** A pocket watch, ticking, with the same ram on its back and a keyhole. It's what keeps the loop running.
 
 ## The watch
 

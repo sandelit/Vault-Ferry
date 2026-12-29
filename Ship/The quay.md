@@ -31,7 +31,7 @@ A living person can get off here, before the crossing starts. The dead can't.
 
 ## What it looks like
 
-A placeholder: a slab, three lamps, a lane to queue in, a shed with lit windows, and the harbour lights in a row out to the left.
+A small concrete quay, 20 m wide, with water round it and one road out at the back: a landing for the ramp, a lane between barriers to queue in, three lamps, a ticket booth, a shelter and a sign that says FERRY 06:40. The harbour lights are in a row out to the left.
 
 ## Open
 

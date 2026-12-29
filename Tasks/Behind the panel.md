@@ -15,7 +15,7 @@ Story 4.1 in [[The whole game in greybox]] (M). Build [[Deckhand's panel]] up to
 
 - **Two ways to the screwdriver:** off the table while he mops, or on the car deck in the final minute, where it slides across to the low side as the ship leans. Held as she sinks, it's in the lost-and-found box next loop.
 - Drag it onto the panel and the plate comes off, for the rest of the loop (`panel_opened`). Inside, up close, with the clock held:
-- **The tally:** bundles of five, ten to a row, the newest mark bright, a pomegranate above. One more every loop.
+- **The tally:** bundles of five, ten to a row, the newest mark bright, a ram above. One more every loop.
 - **The weather:** turn it up or down for this loop.
 - Watching him from hiding teaches `deckhand_panel_seen`, and there's something to ask him about. He doesn't answer.
 - The marks start at 214 on the game's first loop.

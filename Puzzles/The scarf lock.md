@@ -25,7 +25,7 @@ The watch in the [[Deckhand's panel]] needs a key. The Elder's chest is locked w
 
 ## The connection
 
-The same pomegranate is on the watch, on the chest and above the tally in the panel. The keyhole says they need a key, the mark on the watch says it's in her chest, and the mark above the tally says that's the number. The chest is in the lounge from loop one, so the player has walked past the mark many times.
+The same sleeping ram is on the watch, on the chest and above the tally in the panel. The keyhole says they need a key, the mark on the watch says it's in her chest, and the mark above the tally says that's the number. The chest is in the lounge from loop one, so the player has walked past the mark many times.
 
 It's Hades' fruit, here the logo of her yarn brand. It's also on her wool's label and knitted into one stripe of the scarf. The same drawing everywhere.
 
