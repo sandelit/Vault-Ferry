@@ -51,7 +51,7 @@ The screwdriver also opens the motorhome's engine hatch. Turn the engine off, kn
 - **The weather controls.** Labelled knobs and sliders: fog, wind, rain, swell, maybe sun. He turns them up once a loop; from then on the weather worsens. The storm isn't weather, it's dialled in by hand.
   - **If he's in sight of the player, or never opens the panel, the weather doesn't worsen that loop.** The fog stays thin and the sea stays calm: a clear loop is what [[The fake ending]] needs, but it also loses "the look is the clock". A player who happens to be in sight at that second gets a calm loop without meaning to, which is an early clue.
   - **No screwdriver, no visit.** While the screwdriver is in the lost-and-found box or with the player, he can't open the panel, so every such loop stays calm, unless the player works the controls themselves.
-  - Once the player can open the panel, they can work the controls themselves: thin the fog to see, thicken it to hide.
+  - Once the player can open the panel, they can work the controls themselves: thin the fog to see, thicken it to hide. Once the ship has started to lean, it's too late to turn the storm down.
 - **The engine hum.** There's no engine; this is where it comes from.
 - **The tally.** The inside of the door is covered in scratched marks, hundreds of them, in bundles of five: four lines and a diagonal. A sleeping ram is scratched above them. One more mark appears at every reset. Nobody is ever seen making it. It's the code to [[The scarf lock]].
 - **The watch.** A pocket watch, ticking, with the same ram on its back and a keyhole. It's what keeps the loop running.
