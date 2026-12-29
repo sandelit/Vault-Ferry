@@ -84,7 +84,7 @@ New capsule: [[The Joyrider]].
 
 ## Notes
 
-- In the game's code, each epic is on its own branch, `feature/epic-2` to `feature/epic-6`, each made from the one before.
+- In the game's code, all of it is on `main`.
 
 ### Claude's calls, for Thomas to check
 
