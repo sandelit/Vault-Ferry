@@ -69,7 +69,7 @@ New capsule: [[The Joyrider]].
 - [ ] **5.1 A morning without coffee** (M). The pot can be taken before the start, and not before act 3 is over. *Done when* losing it costs the loop but not the game.
 - [ ] **5.2 [[The silent morning, step by step]]** ([[The silent morning]]) (L). What's right carries over, with a debug switch for all in one. Henrik stays if the player stands beside him. *Done when* Thomas has played it both ways and picked one.
 - [ ] **5.3 [[The last sinking]]** (S). *Done when* it starts by itself once everything is right.
-- [ ] **5.4 The last loop** (M). [[GDD#Ending]]. *Done when* I can walk the whole ship and see everyone.
+- [ ] **5.4 [[The last loop]]** (M). [[GDD#Ending]]. *Done when* I can walk the whole ship and see everyone.
 - [ ] **5.5 The jump** (M). *Done when*, even in capsules, it feels like a dream and not like dying.
 
 ## Epic 6: one full run
@@ -133,3 +133,5 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **5.2** Henrik's step only works in a storm, when the ship leans.
 - **5.3** The last sinking needs the storm. On a calm loop nobody gathers.
 - **5.3** The player can be anywhere on the ship when it goes down.
+- **5.4** The last loop never ends by itself. The player walks around as long as they like.
+- **5.4** Karin waits at the railing. She doesn't come along round the ship.
