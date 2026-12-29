@@ -74,7 +74,7 @@ New capsule: [[The Joyrider]].
 
 ## Epic 6: one full run
 
-- [ ] **6.1 A test plays the whole game** (M, for us), from a new game to the credits.
+- [ ] **6.1 [[A test plays the whole game]]** (M, for us), from a new game to the credits.
 - [ ] **6.2 Odd orders** (M, for us): never getting rid of the gun, skipping the docking, sending the Hiker home early. *Done when* none is a dead end.
 - [ ] **6.3 Someone else plays it all.** Where they get stuck, where they lose interest, how long it takes.
 
@@ -84,7 +84,7 @@ New capsule: [[The Joyrider]].
 
 ## Notes
 
-- In the game's code, each epic is on its own branch, `feature/epic-2` to `feature/epic-5`, each made from the one before.
+- In the game's code, each epic is on its own branch, `feature/epic-2` to `feature/epic-6`, each made from the one before.
 
 ### Claude's calls, for Thomas to check
 
@@ -137,3 +137,4 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **5.4** Karin waits at the railing. She doesn't come along round the ship.
 - **5.5** **The jump:** does it feel like a dream? The fall is 17 seconds, and the whole ending about 70.
 - **5.5** After the credits, Continue starts the last loop again.
+- **6.1** The screwdriver: carried down with the ship, there's no storm the next loop unless the player starts it. The last sinking needs one.
