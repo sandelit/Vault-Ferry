@@ -67,8 +67,8 @@ New capsule: [[The Joyrider]].
 ## Epic 5: the silent morning and the ending
 
 - [ ] **5.1 A morning without coffee** (M). The pot can be taken before the start, and not before act 3 is over. *Done when* losing it costs the loop but not the game.
-- [ ] **5.2 [[The silent morning]]** (L). What's right carries over, with a debug switch for all in one. Henrik stays if the player stands beside him. *Done when* Thomas has played it both ways and picked one.
-- [ ] **5.3 The last sinking** (S). *Done when* it starts by itself once everything is right.
+- [ ] **5.2 [[The silent morning, step by step]]** ([[The silent morning]]) (L). What's right carries over, with a debug switch for all in one. Henrik stays if the player stands beside him. *Done when* Thomas has played it both ways and picked one.
+- [ ] **5.3 [[The last sinking]]** (S). *Done when* it starts by itself once everything is right.
 - [ ] **5.4 The last loop** (M). [[GDD#Ending]]. *Done when* I can walk the whole ship and see everyone.
 - [ ] **5.5 The jump** (M). *Done when*, even in capsules, it feels like a dream and not like dying.
 
@@ -128,3 +128,8 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **4.5** The Hiker only talks in the queue once you've met your brother awake, and tells the car story again there.
 - **4.5** Every loop is silent until there's a wake-up song, so his leaving can't be heard yet.
 - **5.1** The pot can be left in the lost-and-found box for good. She can't pour as long as it's there.
+- **5.2** **The silent morning: play it both ways** (the switch is in the F2 panel) and pick one.
+- **5.2** If she pours again they forget, but what was right counts again once the pot is back in the box.
+- **5.2** Henrik's step only works in a storm, when the ship leans.
+- **5.3** The last sinking needs the storm. On a calm loop nobody gathers.
+- **5.3** The player can be anywhere on the ship when it goes down.
