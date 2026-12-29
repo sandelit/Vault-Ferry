@@ -75,7 +75,7 @@ New capsule: [[The Joyrider]].
 ## Epic 6: one full run
 
 - [ ] **6.1 [[A test plays the whole game]]** (M, for us), from a new game to the credits.
-- [ ] **6.2 Odd orders** (M, for us): never getting rid of the gun, skipping the docking, sending the Hiker home early. *Done when* none is a dead end.
+- [ ] **6.2 [[Odd orders]]** (M, for us): never getting rid of the gun, skipping the docking, sending the Hiker home early. *Done when* none is a dead end.
 - [ ] **6.3 Someone else plays it all.** Where they get stuck, where they lose interest, how long it takes.
 
 ## Left for after
@@ -138,3 +138,4 @@ What wasn't decided when it was built, so Claude picked the simplest version. Ea
 - **5.5** **The jump:** does it feel like a dream? The fall is 17 seconds, and the whole ending about 70.
 - **5.5** After the credits, Continue starts the last loop again.
 - **6.1** The screwdriver: carried down with the ship, there's no storm the next loop unless the player starts it. The last sinking needs one.
+- **6.2** If the Hiker goes home without his glove, it stays in the lost-and-found box for good.

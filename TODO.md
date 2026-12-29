@@ -20,6 +20,7 @@ Each card is a note in `Tasks/`. A card's place in its column is its priority: c
 
 ## Under review
 
+- [[Odd orders]]
 - [[A test plays the whole game]]
 - [[Models for the greybox]]
 - [[The jump]]
