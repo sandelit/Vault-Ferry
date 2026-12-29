@@ -19,8 +19,8 @@ Large but claustrophobic: dark at the front, open at the rear, with the rear ram
 
 ## Objects and hooks
 
-- **Hiding boxes.** Hide and watch, with a second camera view.
-- **The hidden wall panel.** See [[Deckhand's panel]].
+- **Hiding boxes.** A messy pile of crates near the bow. Hide and watch, with a second camera view from behind them.
+- **The hidden wall panel,** in the wall at the very front of the ship. See [[Deckhand's panel]].
 - **The quiet spot,** where the engine hum goes silent and something ticks in the wall. See [[The quiet spot]].
 - **The Joyrider's car:** half a ticket on the windscreen ([[The two halves]]), and the music he won't turn off ([[The song]]). Noise route B is parked ([[Noise]]).
 - **The motorhome:** the idling engine and its hatch, the boarding slip, the stopped clock on the dashboard. See [[The tickets]] and [[Deckhand's panel]].

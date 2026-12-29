@@ -86,4 +86,3 @@ A room is two halves paired by name (see [[Tech notes#Importing the ship]]): its
 
 - **Isolated rooms' windows** look onto the void. The glass glows with the loop clock's fog colour (art pass, see [[The art test's look on the ship]]). Real views out are in [[Ideas#The ship's look|Ideas]].
 - Shadows on the car deck as the decks above fade out. Hidden geometry stops casting shadows.
-- The hiding-box second camera on the car deck: does it follow the same rules?
